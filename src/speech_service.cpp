@@ -5038,6 +5038,9 @@ QVariantMap speech_service::translations() const {
     // speech widget
     map.insert(QStringLiteral("say_smth"),
                QCoreApplication::translate("SpeechWidget", "Say something..."));
+    map.insert(QStringLiteral("say_smth_click_when_done"),
+               QCoreApplication::translate(
+                   "SpeechWidget", "Say something...(click when done)"));
     map.insert(QStringLiteral("press_say_smth"),
                tr("Press and say something..."));
     map.insert(QStringLiteral("click_say_smth"),

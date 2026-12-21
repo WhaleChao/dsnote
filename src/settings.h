@@ -9,6 +9,7 @@
 #define SETTINGS_H
 
 #include <QFont>
+#include <QJsonObject>
 #include <QObject>
 #include <QSettings>
 #include <QString>
@@ -880,6 +881,17 @@ class settings : public QSettings, public singleton<settings> {
     friend std::ostream &operator<<(
         std::ostream &os, const portal_appearance_t &portal_appearance);
 
+    struct trans_rule_t {
+        trans_rule_flags_t flags = trans_rule_flags_t::TransRuleNone;
+        trans_rule_type_t type = trans_rule_type_t::TransRuleTypeNone;
+        QString name;
+        QString pattern;
+        QString replace;
+        QString langs;
+        QString test_text;
+    };
+    static const unsigned int TRANS_RULE_V_SIZE = 7;
+
     settings();
 
     static launch_mode_t launch_mode;
@@ -1043,7 +1055,8 @@ class settings : public QSettings, public singleton<settings> {
     void set_tts_tag_mode(tts_tag_mode_t value);
     bool subtitles_support() const;
     void set_subtitles_support(bool value);
-    QVariantList trans_rules() const;
+    QVariantList trans_rules();
+    std::vector<trans_rule_t> trans_rules_parsed();
     void set_trans_rules(const QVariantList &value);
     QVariantList tts_voice_prompts() const;
     QStringList tts_voice_prompt_names() const;
@@ -1140,6 +1153,15 @@ class settings : public QSettings, public singleton<settings> {
     }
     QQuickImageProvider *get_icon_provider() { return m_icon_provider.get(); }
 #endif
+    static QVariantList trans_rule_to_vrule(const QJsonObject &jrule);
+    static std::optional<settings::trans_rule_t> trans_rule_from_json(
+        const QJsonObject &jrule);
+    static QJsonObject trans_rule_to_jrule(const QVariantList &vrule);
+    static QJsonObject trans_rule_to_json(const trans_rule_t &rule);
+    static QVariantList trans_rules_from_json_file(const QString &file_path);
+    static /*success=*/bool trans_rules_to_json_file(
+        const QString &file_path, const QVariantList &vrules);
+    void update_trans_rule(int index, const trans_rule_t &rule);
 
     // service
     QString models_dir() const;
@@ -1332,8 +1354,13 @@ class settings : public QSettings, public singleton<settings> {
 #undef Xfalse
 
    private:
+    static constexpr auto *JSON_OBJECT_TYPE_KEY = "obj_type";
+    static constexpr auto *JSON_OBJECT_TYPE_TRANS_RULE = "trans_rule";
+
     inline static const QString settings_filename =
         QStringLiteral("settings.conf");
+    inline static const QString rules_settings_filename =
+        QStringLiteral("rules.json");
     inline static const QString default_qt_style =
         QStringLiteral("org.kde.desktop");
     inline static const QString default_qt_style_fallback =
@@ -1356,6 +1383,7 @@ class settings : public QSettings, public singleton<settings> {
         system_flags_t::SystemNone;
     bool m_native_style = false;
     bool m_kde = false;
+    QVariantList m_trans_rules;
     QStringList m_available_qt_styles;
 #ifdef USE_SFOS
     std::unique_ptr<icon_provider> m_icon_provider;
@@ -1367,14 +1395,20 @@ class settings : public QSettings, public singleton<settings> {
     SETTINGS_PROPERTY_TABLE
 #undef X
 
+    static QString settings_dir();
     static QString settings_filepath();
+    static QString rules_settings_filepath();
     void set_restart_required(bool value);
     void enforce_num_threads() const;
     void add_error_flags(error_flags_t new_flag);
     void update_addon_flags();
     void update_system_flags();
     static QVariantList make_default_trans_rules();
+    static QVariantList trans_rule_to_vrule(const trans_rule_t &trans_rule);
+    static std::optional<settings::trans_rule_t> trans_rule_from_vrule(
+        const QVariantList &vrule);
     void trans_rule_set_flag(int index, unsigned int mask, bool enabled);
+    void migrate_trans_rules_to_json_file();
     static QVariantList make_default_tts_voice_prompts();
     int tts_index_of_voice_prompt(const QString &name) const;
     QString tts_name_of_voice_prompt(const QString &name) const;

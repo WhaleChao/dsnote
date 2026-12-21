@@ -15,6 +15,10 @@
 #include <QFile>
 #include <QFileInfo>
 #include <QGuiApplication>
+#include <QJsonArray>
+#include <QJsonDocument>
+#include <QJsonObject>
+#include <QJsonParseError>
 #include <QRegularExpression>
 #include <QStandardPaths>
 #include <QVariant>
@@ -385,6 +389,9 @@ settings::settings() : QSettings{settings_filepath(), QSettings::NativeFormat} {
             break;
         case launch_mode_t::app:
         case launch_mode_t::app_standalone:
+            // staring from 4.9.2, trans-rules are stored in json file
+            migrate_trans_rules_to_json_file();
+
             // remove qml cache
             QDir{QStandardPaths::writableLocation(
                      QStandardPaths::CacheLocation) +
@@ -503,15 +510,22 @@ QString settings::logger_file(launch_mode_t launch_mode) {
 SETTINGS_PROPERTY_TABLE
 #undef X
 
-QString settings::settings_filepath() {
+QString settings::settings_dir() {
     QDir conf_dir{
         QStandardPaths::writableLocation(QStandardPaths::ConfigLocation)};
     conf_dir.mkpath(QCoreApplication::organizationName() + QDir::separator() +
                     QCoreApplication::applicationName());
     return conf_dir.absolutePath() + QDir::separator() +
            QCoreApplication::organizationName() + QDir::separator() +
-           QCoreApplication::applicationName() + QDir::separator() +
-           settings_filename;
+           QCoreApplication::applicationName() + QDir::separator();
+}
+
+QString settings::settings_filepath() {
+    return settings_dir() + settings_filename;
+}
+
+QString settings::rules_settings_filepath() {
+    return settings_dir() + rules_settings_filename;
 }
 
 QString settings::models_dir() const {
@@ -2981,19 +2995,103 @@ QVariantList settings::make_default_trans_rules() {
     return rules;
 }
 
-QVariantList settings::trans_rules() const {
-    if (contains(QStringLiteral("trans_rules"))) {
-        return value(QStringLiteral("trans_rules"), {}).toList();
+QVariantList settings::trans_rules() {
+    if (!m_trans_rules.isEmpty()) {
+        return m_trans_rules;
     }
 
-    return make_default_trans_rules();
+    if (!QFileInfo::exists(rules_settings_filepath())) {
+        m_trans_rules = make_default_trans_rules();
+        return m_trans_rules;
+    }
+
+    m_trans_rules = trans_rules_from_json_file(rules_settings_filepath());
+    return m_trans_rules;
+}
+
+std::vector<settings::trans_rule_t> settings::trans_rules_parsed() {
+    std::vector<trans_rule_t> parsed_rules;
+    auto vrules = trans_rules();
+    parsed_rules.reserve(vrules.size());
+
+    for (const auto& vrule : vrules) {
+        auto rule = trans_rule_from_vrule(vrule.toList());
+        if (rule) {
+            parsed_rules.push_back(std::move(rule.value()));
+        }
+    }
+
+    return parsed_rules;
+}
+
+QVariantList settings::trans_rule_to_vrule(const trans_rule_t& trans_rule) {
+    QVariantList vrule{
+        /*[0] flags=*/static_cast<std::underlying_type_t<trans_rule_flags_t>>(
+            trans_rule.flags),
+        /*[1] type=*/
+        static_cast<std::underlying_type_t<settings::trans_rule_type_t>>(
+            trans_rule.type),
+        /*[2] name=*/trans_rule.name,
+        /*[3] pattern=*/trans_rule.pattern,
+        /*[4] replace=*/trans_rule.replace,
+        /*[5] langs=*/trans_rule.langs,
+        /*[6] test_text=*/trans_rule.test_text,
+    };
+
+    if (vrule.size() != TRANS_RULE_V_SIZE) {
+        LOGF("invalid vrule size");
+    }
+
+    return vrule;
+}
+
+std::optional<settings::trans_rule_t> settings::trans_rule_from_vrule(
+    const QVariantList& vrule) {
+    if (vrule.size() != TRANS_RULE_V_SIZE) {
+        return std::nullopt;
+    }
+
+    return trans_rule_t{
+        .flags =
+            static_cast<settings::trans_rule_flags_t>(vrule.at(0).toUInt()),
+        .type = static_cast<settings::trans_rule_type_t>(vrule.at(1).toUInt()),
+        .name = vrule.at(2).toString(),
+        .pattern = vrule.at(3).toString(),
+        .replace = vrule.at(4).toString(),
+        .langs = vrule.at(5).toString().trimmed(),
+        .test_text = vrule.at(6).toString(),
+    };
 }
 
 void settings::set_trans_rules(const QVariantList& value) {
     if (trans_rules() != value) {
-        setValue(QStringLiteral("trans_rules"), value);
+        trans_rules_to_json_file(rules_settings_filepath(), value);
+        m_trans_rules = value;
         emit trans_rules_changed();
     }
+}
+
+void settings::update_trans_rule(int index, const trans_rule_t& rule) {
+    auto rules = trans_rules();
+    if (index >= rules.size()) {
+        qWarning() << "invalid trans rule index";
+        return;
+    }
+
+    auto vrule = trans_rule_to_vrule(rule);
+    if (vrule.empty()) {
+        return;
+    }
+
+    if (index < 0) {
+        // new rule
+        rules.push_back(vrule);
+    } else {
+        // update existing rule
+        rules[index] = vrule;
+    }
+
+    set_trans_rules(rules);
 }
 
 void settings::trans_rule_set_flag(int index, unsigned int mask, bool enabled) {
@@ -3010,6 +3108,185 @@ void settings::trans_rule_set_flag(int index, unsigned int mask, bool enabled) {
         rules[index] = l;
         set_trans_rules(rules);
     }
+}
+
+void settings::migrate_trans_rules_to_json_file() {
+    if (contains(QStringLiteral("trans_rules"))) {
+        auto trans_rules = value(QStringLiteral("trans_rules"), {}).toList();
+        if (trans_rules_to_json_file(rules_settings_filepath(), trans_rules)) {
+            qDebug() << "trans-rules migrated to json file successfully";
+            remove(QStringLiteral("trans_rules"));
+        } else {
+            qWarning() << "failed to migrate trans rules to json file";
+        }
+    }
+}
+
+QVariantList settings::trans_rule_to_vrule(const QJsonObject& jrule) {
+    auto rule = trans_rule_from_json(jrule);
+    return rule ? trans_rule_to_vrule(rule.value()) : QVariantList{};
+}
+
+std::optional<settings::trans_rule_t> settings::trans_rule_from_json(
+    const QJsonObject& jrule) {
+    trans_rule_t rule;
+
+    // check if json obj is a trans-rule type, for now it is just a warning
+    // as we don't have any other object types
+    if (jrule[JSON_OBJECT_TYPE_KEY].toString() != JSON_OBJECT_TYPE_TRANS_RULE) {
+        qWarning() << "json obj is not trans-rule type: obj-type="
+                   << jrule[JSON_OBJECT_TYPE_KEY].toString();
+    }
+
+    rule.flags = static_cast<trans_rule_flags_t>([&] {
+        unsigned int flags = 0;
+        auto jflags = jrule["flags"].toArray();
+        for (const auto& jflag : jflags) {
+            auto sflag = jflag.toString();
+            if (false) {
+            }
+#define X(name, name_str, value, ...)                                        \
+    else if (sflag.compare(QStringLiteral(name_str), Qt::CaseInsensitive) == \
+             0) {                                                            \
+        flags |= value;                                                      \
+    }
+            TRANS_RULE_FLAGS_TABLE
+#undef X
+        }
+        return flags;
+    }());
+    rule.type = static_cast<trans_rule_type_t>([&] {
+        auto stype = jrule["type"].toString();
+#define X(name, name_str, value, ...)                                        \
+    if (stype.compare(QStringLiteral(name_str), Qt::CaseInsensitive) == 0) { \
+        return settings::trans_rule_type_t::name;                            \
+    }
+        TRANS_RULE_TYPE_TABLE
+#undef X
+        return settings::trans_rule_type_t::TransRuleTypeNone;
+    }());
+    rule.name = jrule["name"].toString();
+    rule.pattern = jrule["pattern"].toString();
+    rule.replace = jrule["replace"].toString();
+    rule.langs = jrule["langs"].toString();
+    rule.test_text = jrule["test_text"].toString();
+
+    // rule verification
+    if (rule.pattern.isEmpty()) {
+        qWarning() << "trans rule pattern is empty";
+        return std::nullopt;
+    }
+    if (rule.type == settings::trans_rule_type_t::TransRuleTypeNone) {
+        qWarning() << "imported trans rule type is invalid";
+        return std::nullopt;
+    }
+    if ((rule.type == settings::trans_rule_type_t::TransRuleTypeMatchRe ||
+         rule.type == settings::trans_rule_type_t::TransRuleTypeReplaceRe) &&
+        !QRegularExpression{rule.pattern}.isValid()) {
+        qWarning() << "imported trans rule re pattern is invalid:"
+                   << rule.pattern;
+        return std::nullopt;
+    }
+
+    return rule;
+}
+
+QJsonObject settings::trans_rule_to_jrule(const QVariantList& vrule) {
+    auto rule = trans_rule_from_vrule(vrule);
+    return rule ? trans_rule_to_json(rule.value()) : QJsonObject{};
+}
+
+QJsonObject settings::trans_rule_to_json(const trans_rule_t& rule) {
+    QJsonObject jrule;
+
+    jrule["flags"] = [&] {
+        QJsonArray jflags;
+#define X(name, name_str, value, ...) \
+    if (rule.flags & settings::trans_rule_flags_t::name) jflags << name_str;
+        TRANS_RULE_FLAGS_TABLE
+#undef X
+        return jflags;
+    }();
+    jrule["type"] = [&] {
+        switch (rule.type) {
+#define X(name, name_str, value, ...)       \
+    case settings::trans_rule_type_t::name: \
+        return name_str;
+            TRANS_RULE_TYPE_TABLE
+#undef X
+        }
+        return "";
+    }();
+    jrule["name"] = rule.name;
+    jrule["pattern"] = rule.pattern;
+    jrule["replace"] = rule.replace;
+    jrule["langs"] = rule.langs;
+    jrule["test_text"] = rule.test_text;
+
+    // set json obj type
+    jrule[JSON_OBJECT_TYPE_KEY] = JSON_OBJECT_TYPE_TRANS_RULE;
+
+    return jrule;
+}
+
+QVariantList settings::trans_rules_from_json_file(const QString& file_path) {
+    QVariantList vrules;
+
+    QFile file{file_path};
+    if (!file.open(QIODevice::ReadOnly)) {
+        qWarning() << "failed to read trans rules from file:" << file_path;
+        return vrules;
+    }
+
+    QJsonParseError jerror;
+    auto jdoc = QJsonDocument::fromJson(file.readAll(), &jerror);
+    if (jerror.error != QJsonParseError::NoError) {
+        qWarning() << "failed to parse json:" << jerror.errorString();
+        return vrules;
+    }
+
+    if (!jdoc.isArray()) {
+        qWarning() << "json is not array";
+        return vrules;
+    }
+
+    auto jarr = jdoc.array();
+    for (const auto& jrule : jarr) {
+        auto vrule = trans_rule_to_vrule(jrule.toObject());
+        if (!vrule.empty()) {
+            vrules.push_back(vrule);
+        }
+    }
+
+    return vrules;
+}
+
+bool settings::trans_rules_to_json_file(const QString& file_path,
+                                        const QVariantList& vrules) {
+    QJsonArray jrules;
+
+    for (const auto& vrule : vrules) {
+        auto vl = vrule.toList();
+        if (vl.size() < 6) {
+            continue;
+        }
+
+        auto jrule = trans_rule_to_jrule(vl);
+        if (jrule.isEmpty()) {
+            qWarning() << "invalid trans rule:" << vl;
+        } else {
+            jrules.push_back(jrule);
+        }
+    }
+
+    QFile file{file_path};
+    if (!file.open(QIODevice::WriteOnly)) {
+        qWarning() << "failed to write trans rules to file:" << file_path;
+        return false;
+    }
+
+    file.write(QJsonDocument(jrules).toJson());
+    return true;
 }
 
 void settings::trans_rule_set_target_stt(int index, bool enabled) {

@@ -959,7 +959,7 @@ settings::trans_rule_flags_t dsnote_app::apply_trans_rule(
         }
     }
 
-    return rule_matches ? (rule.flags | trans_rule_flags_t::TransRuleMatched)
+    return rule_matches ? rule.flags | trans_rule_flags_t::TransRuleMatched
                         : trans_rule_flags_t::TransRuleNone;
 }
 
@@ -967,49 +967,41 @@ dsnote_app::trans_rule_result_t dsnote_app::transform_text(
     QString &text, transform_text_target_t target, const QString &lang) {
     trans_rule_result_t result;
 
-    for (const auto &vrule : settings::instance()->trans_rules()) {
-        auto vl = vrule.toList();
-        if (vl.size() < 6) continue;
-
-        auto flags =
-            static_cast<settings::trans_rule_flags_t>(vl.at(0).toUInt());
-
+    for (auto &rule : settings::instance()->trans_rules_parsed()) {
         switch (target) {
             case transform_text_target_t::stt:
-                if ((flags &
+                if ((rule.flags &
                      settings::trans_rule_flags_t::TransRuleTargetStt) == 0)
                     continue;
                 break;
             case transform_text_target_t::tts:
-                if ((flags &
+                if ((rule.flags &
                      settings::trans_rule_flags_t::TransRuleTargetTts) == 0)
                     continue;
                 break;
         }
 
-        auto langs = vl.at(5).toString().trimmed();
         if (lang.isEmpty()) {
-            if (!langs.isEmpty()) {
+            if (!rule.langs.isEmpty()) {
                 // rule for specific language but tts lang is unknown
                 continue;
             }
         } else {
-            if (!langs.isEmpty() &&
-                !langs.contains(lang, Qt::CaseInsensitive)) {
+            if (!rule.langs.isEmpty() &&
+                !rule.langs.contains(lang, Qt::CaseInsensitive)) {
                 // rule for different language
                 continue;
             }
         }
 
-        auto actions = apply_trans_rule(
-            text, {
-                      .flags = flags,
-                      .type = static_cast<settings::trans_rule_type_t>(
-                          vl.at(1).toUInt()),
-                      .name = vl.at(2).toString(),
-                      .pattern = vl.at(3).toString(),
-                      .replace = vl.at(4).toString(),
-                  });
+        auto actions =
+            apply_trans_rule(text, {
+                                       .flags = rule.flags,
+                                       .type = rule.type,
+                                       .name = std::move(rule.name),
+                                       .pattern = std::move(rule.pattern),
+                                       .replace = std::move(rule.replace),
+                                   });
 
         result.action_flags |= actions;
     }
@@ -1049,10 +1041,15 @@ bool dsnote_app::trans_rule_re_pattern_valid(const QString &pattern) const {
 }
 
 bool dsnote_app::trans_rule_json_str_valid(const QString &json_str) const {
+    if (json_str.isEmpty()) {
+        return false;
+    }
+
     QJsonParseError error;
     auto doc = QJsonDocument::fromJson(json_str.toUtf8(), &error);
     if (error.error != QJsonParseError::ParseError::NoError) {
-        qDebug() << "failed to parse trans rule json:" << error.errorString();
+        qDebug() << "failed to parse trans rule json:" << error.errorString()
+                 << json_str;
         return false;
     }
 
@@ -1075,29 +1072,19 @@ void dsnote_app::update_trans_rule(int index, unsigned int flags,
                                    unsigned int type,
                                    const QString &test_text) {
     if (pattern.isEmpty()) {
-        // qWarning() << "invalid trans rule";
         return;
     }
 
-    auto rules = settings::instance()->trans_rules();
-    if (index >= rules.size()) {
-        qWarning() << "invalid trans rule index";
-        return;
-    }
-
-    auto vrule = trans_rule_to_vrule(flags, /*name=*/name, /*pattern=*/pattern,
-                                     /*replace=*/replace, /*langs=*/langs, type,
-                                     test_text);
-
-    if (index < 0) {
-        // new rule
-        rules.push_back(vrule);
-    } else {
-        // update existing rule
-        rules[index] = vrule;
-    }
-
-    settings::instance()->set_trans_rules(rules);
+    settings::instance()->update_trans_rule(
+        index, {
+                   .flags = static_cast<settings::trans_rule_flags_t>(flags),
+                   .type = static_cast<settings::trans_rule_type_t>(type),
+                   .name = name,
+                   .pattern = pattern,
+                   .replace = replace,
+                   .langs = langs.trimmed(),
+                   .test_text = test_text,
+               });
 }
 
 QString dsnote_app::trans_rules_test_text() const {
@@ -1111,144 +1098,20 @@ void dsnote_app::set_trans_rules_test_text(const QString &text) {
     }
 }
 
-QJsonObject dsnote_app::trans_rule_to_jrule(const QVariantList &vrule) {
-    QJsonObject jrule;
-
-    if (vrule.size() < 6) {
-        return jrule;
-    }
-
-    jrule["flags"] = [&] {
-        auto flags =
-            static_cast<settings::trans_rule_flags_t>(vrule.at(0).toUInt());
-        QJsonArray jflags;
-#define X(name, name_str, value, ...) \
-    if (flags & settings::trans_rule_flags_t::name) jflags << name_str;
-        TRANS_RULE_FLAGS_TABLE
-#undef X
-        return jflags;
-    }();
-    jrule["type"] = [&] {
-        auto type =
-            static_cast<settings::trans_rule_type_t>(vrule.at(1).toUInt());
-        switch (type) {
-#define X(name, name_str, value, ...)       \
-    case settings::trans_rule_type_t::name: \
-        return name_str;
-            TRANS_RULE_TYPE_TABLE
-#undef X
-        }
-        return "";
-    }();
-    jrule["name"] = vrule.at(2).toString();
-    jrule["pattern"] = vrule.at(3).toString();
-    jrule["replace"] = vrule.at(4).toString();
-    jrule["langs"] = vrule.at(5).toString();
-    jrule["test_text"] = vrule.at(6).toString();
-
-    // set json obj type
-    jrule[JSON_OBJECT_TYPE_KEY] = JSON_OBJECT_TYPE_TRANS_RULE;
-
-    return jrule;
-}
-
-QVariantList dsnote_app::trans_rule_to_vrule(
-    unsigned int flags, const QString &name, const QString &pattern,
-    const QString &replace, const QString &langs, unsigned int type,
-    const QString &test_text) {
-    return {
-        /*[0] flags=*/flags,
-        /*[1] type=*/
-        static_cast<std::underlying_type_t<settings::trans_rule_type_t>>(type),
-        /*[2] name=*/name,
-        /*[3] pattern=*/pattern,
-        /*[4] replace=*/replace,
-        /*[5] langs=*/langs,
-        /*[6] test_text=*/test_text,
-    };
-}
-
-QVariantList dsnote_app::trans_rule_to_vrule(const QJsonObject &jrule) {
-    QVariantList vrule;
-
-    // check if json obj is a trans-rule type, for now it is just a warning
-    // as we don't have any other object types
-    if (jrule[JSON_OBJECT_TYPE_KEY].toString() != JSON_OBJECT_TYPE_TRANS_RULE) {
-        qWarning() << "json obj is not trans-rule type: obj-type="
-                   << jrule[JSON_OBJECT_TYPE_KEY].toString();
-    }
-
-    auto flags = [&] {
-        unsigned int flags = 0;
-        auto jflags = jrule["flags"].toArray();
-        for (const auto &jflag : jflags) {
-            auto sflag = jflag.toString();
-            if (false) {
-            }
-#define X(name, name_str, value, ...)                                        \
-    else if (sflag.compare(QStringLiteral(name_str), Qt::CaseInsensitive) == \
-             0) {                                                            \
-        flags |= value;                                                      \
-    }
-            TRANS_RULE_FLAGS_TABLE
-#undef X
-        }
-        return flags;
-    }();
-    auto type = [&] {
-        auto stype = jrule["type"].toString();
-#define X(name, name_str, value, ...)                                        \
-    if (stype.compare(QStringLiteral(name_str), Qt::CaseInsensitive) == 0) { \
-        return settings::trans_rule_type_t::name;                            \
-    }
-        TRANS_RULE_TYPE_TABLE
-#undef X
-        return settings::trans_rule_type_t::TransRuleTypeNone;
-    }();
-    auto name = jrule["name"].toString();
-    auto pattern = jrule["pattern"].toString();
-    auto replace = jrule["replace"].toString();
-    auto langs = jrule["langs"].toString();
-    auto test_text = jrule["test_text"].toString();
-
-    // rule verification
-    if (pattern.isEmpty()) {
-        qWarning() << "trans rule pattern is empty";
-        return vrule;
-    }
-    if (type == settings::trans_rule_type_t::TransRuleTypeNone) {
-        qWarning() << "imported trans rule type is invalid";
-        return vrule;
-    }
-    if ((type == settings::trans_rule_type_t::TransRuleTypeMatchRe ||
-         type == settings::trans_rule_type_t::TransRuleTypeReplaceRe) &&
-        !QRegularExpression{pattern}.isValid()) {
-        qWarning() << "imported trans rule re pattern is invalid:" << pattern;
-        return vrule;
-    }
-
-    vrule = {
-        /*[0] flags=*/flags,
-        /*[1] type=*/
-        static_cast<std::underlying_type_t<settings::trans_rule_type_t>>(type),
-        /*[2] name=*/name,
-        /*[3] pattern=*/pattern,
-        /*[4] replace=*/replace,
-        /*[5] langs=*/langs,
-        /*[6] test_text=*/test_text,
-    };
-
-    return vrule;
-}
-
 QString dsnote_app::trans_rule_to_json_str(
     unsigned int flags, const QString &name, const QString &pattern,
     const QString &replace, const QString &langs, unsigned int type,
     const QString &test_text) const {
-    auto jrule = trans_rule_to_jrule(trans_rule_to_vrule(
-        /*flags=*/flags, /*name=*/name, /*pattern=*/pattern,
-        /*replace=*/replace,
-        /*langs=*/langs, /*type=*/type, /*test_text=*/test_text));
+    auto jrule = settings::trans_rule_to_json({
+        .flags = static_cast<settings::trans_rule_flags_t>(flags),
+        .type = static_cast<settings::trans_rule_type_t>(type),
+        .name = name,
+        .pattern = pattern,
+        .replace = replace,
+        .langs = langs,
+        .test_text = test_text,
+    });
+
     if (jrule.isEmpty()) {
         qWarning() << "can't make json rule";
         return {};
@@ -1261,7 +1124,7 @@ void dsnote_app::export_trans_rule(const QVariantList &indexes,
                                    const QString &file_path) {
     auto rules = settings::instance()->trans_rules();
 
-    QJsonArray jrules;
+    QVariantList vrules_to_export;
 
     for (const auto &vindex : indexes) {
         int idx = vindex.toInt();
@@ -1269,37 +1132,22 @@ void dsnote_app::export_trans_rule(const QVariantList &indexes,
             qWarning() << "invalid trans rule index:" << idx;
             continue;
         }
-
-        auto vl = rules.at(idx).toList();
-        if (vl.size() < 6) {
-            qWarning() << "invalid trans rule at index:" << idx;
-            continue;
-        }
-
-        auto jrule = trans_rule_to_jrule(vl);
-        if (jrule.isEmpty()) {
-            qWarning() << "invalid trans rule at index:" << idx;
-        } else {
-            jrules.push_back(jrule);
-        }
+        vrules_to_export.push_back(rules.at(idx));
     }
 
-    if (jrules.empty()) {
+    if (vrules_to_export.empty()) {
         qWarning() << "no trans rules to export created";
         emit error(dsnote_app::ErrorExportFileGeneral);
         return;
     }
 
-    QFile file{file_path};
-    if (!file.open(QIODevice::WriteOnly)) {
-        qWarning() << "failed to write trans rules to file:" << file_path;
+    if (!settings::trans_rules_to_json_file(file_path, vrules_to_export)) {
+        qWarning() << "failed to export trans rules to file:" << file_path;
         emit error(dsnote_app::ErrorExportFileGeneral);
         return;
     }
 
-    file.write(QJsonDocument(jrules).toJson());
-
-    qDebug() << "trans rules exported successfully:" << jrules.size()
+    qDebug() << "trans rules exported successfully:" << vrules_to_export.size()
              << file_path;
     emit trans_rule_export_done();
 }
@@ -1325,58 +1173,29 @@ QVariantList dsnote_app::trans_rule_from_json_str(
         return vrule;
     }
 
-    vrule = trans_rule_to_vrule(doc.object());
-    if (vrule.empty() || vrule.size() < 6) {
+    vrule = settings::trans_rule_to_vrule(doc.object());
+    if (vrule.empty()) {
         qDebug() << "trans rule json is invalid: " << json_str;
     }
 
     return vrule;
 }
 
-void dsnote_app::import_trans_rule(const QString &file_path) {
-    QFile file{file_path};
-    if (!file.open(QIODevice::ReadOnly)) {
-        qWarning() << "failed to read trans rules from file:" << file_path;
-        emit error(dsnote_app::ErrorImportFileGeneral);
-        return;
-    }
-
-    QJsonParseError jerror;
-    auto jdoc = QJsonDocument::fromJson(file.readAll(), &jerror);
-    if (jerror.error != QJsonParseError::NoError) {
-        qWarning() << "failed to parse json:" << jerror.errorString();
-        emit error(dsnote_app::ErrorImportFileGeneral);
-        return;
-    }
-
-    if (!jdoc.isArray()) {
-        qWarning() << "json is not array";
-        emit error(dsnote_app::ErrorImportFileGeneral);
-        return;
-    }
-
-    auto vrules = settings::instance()->trans_rules();
-
-    auto old_rules_count = vrules.size();
-
-    auto jarr = jdoc.array();
-    for (const auto &jrule : jarr) {
-        auto vrule = trans_rule_to_vrule(jrule.toObject());
-        if (!vrule.empty()) {
-            vrules.push_back(vrule);
-        }
-    }
-
-    auto imported_rules_count = vrules.size() - old_rules_count;
-    if (imported_rules_count < 1) {
+void dsnote_app::import_trans_rules(const QString &file_path) {
+    auto imported_vrules = settings::trans_rules_from_json_file(file_path);
+    if (imported_vrules.empty()) {
         qWarning() << "failed to import any trans rules from file:"
                    << file_path;
         emit error(dsnote_app::ErrorImportFileGeneral);
         return;
     }
 
+    auto vrules = settings::instance()->trans_rules();
+    vrules.append(imported_vrules);
+
     qDebug() << "trans rules imported successfully:" << file_path
-             << imported_rules_count;
+             << imported_vrules.size();
+
     settings::instance()->set_trans_rules(vrules);
     emit trans_rule_import_done();
 }

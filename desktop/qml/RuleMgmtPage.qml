@@ -121,7 +121,7 @@ DialogPage {
     }
 
     function importRules(filePath) {
-        app.import_trans_rule(filePath)
+        app.import_trans_rules(filePath)
     }
 
     Component {

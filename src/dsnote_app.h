@@ -506,7 +506,7 @@ class dsnote_app : public QObject {
         const QString &test_text) const;
     Q_INVOKABLE QVariantList
     trans_rule_from_json_str(const QString &json_str) const;
-    Q_INVOKABLE void import_trans_rule(const QString &file_path);
+    Q_INVOKABLE void import_trans_rules(const QString &file_path);
     Q_INVOKABLE bool trans_rule_re_pattern_valid(const QString &pattern) const;
     Q_INVOKABLE bool trans_rule_json_str_valid(const QString &json_str) const;
     [[nodiscard]] Q_INVOKABLE QVariantList available_stt_models_info() const;
@@ -1160,12 +1160,6 @@ class dsnote_app : public QObject {
         const QString &action_text_format_str, bool from_url, bool for_stt);
     downloader::data_t download_content(
         const QUrl &url, const QString &expected_content_type_pattern = {});
-    static QJsonObject trans_rule_to_jrule(const QVariantList &vrule);
-    static QVariantList trans_rule_to_vrule(
-        unsigned int flags, const QString &name, const QString &pattern,
-        const QString &replace, const QString &langs, unsigned int type,
-        const QString &test_text);
-    static QVariantList trans_rule_to_vrule(const QJsonObject &jrule);
     QVariant fa_feature_value(const QString &name) const;
     void handle_pending_stt_request();
     bool handle_stt_echo(const QString &text_to_echo);
