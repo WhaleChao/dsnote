@@ -579,10 +579,17 @@ modules:
       - -DGGML_CUDA=OFF
       - -DGGML_HIP=OFF 
       - -DGGML_VULKAN=ON
-      - -DGGML_OPENCL=ON
       - -DBUILD_SHARED_LIBS=ON
       - -DWHISPER_BUILD_TESTS=OFF
       - -DWHISPER_BUILD_EXAMPLES=OFF
+    build-options:
+      arch:
+        x86_64:
+          config-opts:
+            - -DGGML_OPENCL=ON
+        aarch64:
+          config-opts:
+            - -DGGML_OPENCL=OFF
     sources:
       - type: archive
         url: https://github.com/ggml-org/whisper.cpp/archive/refs/tags/v1.9.1.tar.gz
@@ -648,8 +655,8 @@ modules:
       - -DCMAKE_BUILD_TYPE=Release
     sources:
       - type: archive
-        url: https://github.com/abb128/april-asr/archive/3308e68442664552de593957cad0fa443ea183dd.zip
-        sha256: 0640fc16a43018afb1db9f17e93f545d7ac1f07e4bc47ba318d2c7311bef2df5
+        url: https://github.com/abb128/april-asr/archive/8b52f65dd3fbfa58064de85ab78237335b9de911.zip
+        sha256: 4500dc2231290e899d0e249317819c97cfbde2d9a6f240000d12603ae264b09f
 
   - name: html2md
     buildsystem: cmake-ninja
