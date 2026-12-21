@@ -919,7 +919,7 @@ speech_service::choose_model_config_by_id(
         });
 
     if (it != models.cend()) {
-        const auto model = *it;
+        const auto &model = *it;
         config.emplace();
         switch (engine_type) {
             case engine_t::stt: {
@@ -4079,7 +4079,7 @@ int speech_service::stt_start_listen(speech_mode_t mode, QString lang,
     m_current_task = {
         .id = next_task_id(),
         .engine = engine_t::stt,
-        .model_id = restart_stt_engine(mode, lang, out_lang,
+        .model_id = restart_stt_engine(mode, /*model_id=*/lang, out_lang,
                                        /*transcribe_file=*/false, options),
         .speech_mode = mode,
         .out_lang = out_lang,
