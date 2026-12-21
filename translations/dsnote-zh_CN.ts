@@ -22,7 +22,7 @@
         <location filename="../sfos/qml/AboutPage.qml" line="58"/>
         <location filename="../desktop/qml/AboutPage.qml" line="58"/>
         <source>Changes</source>
-        <translation>更新</translation>
+        <translation>更新记录</translation>
     </message>
     <message>
         <location filename="../sfos/qml/AboutPage.qml" line="64"/>
@@ -49,15 +49,15 @@
         <translation>使用的库</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/AboutPage.qml" line="51"/>
-        <source>Note taking, reading and translating with Speech to Text, Text to Speech and Machine Translation</source>
-        <translation>使用语音转文本、文本转语音和机器翻译进行笔记记录、朗读和翻译</translation>
-    </message>
-    <message>
         <location filename="../desktop/qml/AboutPage.qml" line="17"/>
         <location filename="../desktop/qml/AboutPage.qml" line="63"/>
         <source>About</source>
         <translation>关于</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/AboutPage.qml" line="51"/>
+        <source>Note taking, reading and translating with Speech to Text, Text to Speech and Machine Translation</source>
+        <translation>使用语音转文本、文本转语音和机器翻译进行笔记记录、朗读和翻译</translation>
     </message>
     <message>
         <location filename="../desktop/qml/AboutPage.qml" line="67"/>
@@ -141,7 +141,7 @@
         <location filename="../sfos/qml/ChangelogPage.qml" line="28"/>
         <location filename="../desktop/qml/ChangelogPage.qml" line="14"/>
         <source>Changes</source>
-        <translation>更新</translation>
+        <translation>更新记录</translation>
     </message>
     <message>
         <location filename="../sfos/qml/ChangelogPage.qml" line="32"/>
@@ -155,25 +155,25 @@
         <location filename="../sfos/qml/ChangelogPage.qml" line="284"/>
         <location filename="../sfos/qml/ChangelogPage.qml" line="331"/>
         <location filename="../desktop/qml/ChangelogPage.qml" line="17"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="158"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="170"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="193"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="214"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="243"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="342"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="358"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="448"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="474"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="546"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="640"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="740"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="836"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="853"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="907"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="943"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="971"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="986"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="1011"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="159"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="171"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="194"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="215"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="244"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="343"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="359"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="449"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="475"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="547"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="641"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="741"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="837"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="854"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="908"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="944"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="972"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="987"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="1012"/>
         <source>Version %1</source>
         <translation>版本 %1</translation>
     </message>
@@ -187,26 +187,26 @@
         <location filename="../sfos/qml/ChangelogPage.qml" line="321"/>
         <location filename="../sfos/qml/ChangelogPage.qml" line="369"/>
         <location filename="../desktop/qml/ChangelogPage.qml" line="117"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="162"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="186"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="218"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="311"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="350"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="412"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="465"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="526"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="608"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="714"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="766"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="857"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="947"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="163"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="187"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="219"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="312"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="351"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="413"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="466"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="527"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="609"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="715"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="767"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="858"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="948"/>
         <source>Translator</source>
         <translation>翻译器</translation>
     </message>
     <message>
         <location filename="../sfos/qml/ChangelogPage.qml" line="98"/>
         <source>Libraries</source>
-        <translation type="unfinished">库</translation>
+        <translation>库</translation>
     </message>
     <message>
         <location filename="../sfos/qml/ChangelogPage.qml" line="73"/>
@@ -217,21 +217,21 @@
         <location filename="../sfos/qml/ChangelogPage.qml" line="315"/>
         <location filename="../sfos/qml/ChangelogPage.qml" line="357"/>
         <location filename="../desktop/qml/ChangelogPage.qml" line="93"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="182"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="197"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="232"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="281"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="407"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="515"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="587"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="691"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="793"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="880"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="921"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="961"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="975"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="995"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="1015"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="183"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="198"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="233"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="282"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="408"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="516"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="588"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="692"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="794"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="881"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="922"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="962"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="976"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="996"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="1016"/>
         <source>Text to Speech</source>
         <translation>文本转语音</translation>
     </message>
@@ -240,22 +240,12 @@
         <location filename="../sfos/qml/ChangelogPage.qml" line="110"/>
         <location filename="../sfos/qml/ChangelogPage.qml" line="237"/>
         <location filename="../desktop/qml/ChangelogPage.qml" line="21"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="174"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="247"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="346"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="362"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="175"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="248"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="347"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="363"/>
         <source>General</source>
         <translation>通用</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="37"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="315"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="418"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="460"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="618"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="744"/>
-        <source>Accessibility</source>
-        <translation>可访问性</translation>
     </message>
     <message>
         <location filename="../sfos/qml/ChangelogPage.qml" line="53"/>
@@ -266,29 +256,23 @@
         <location filename="../sfos/qml/ChangelogPage.qml" line="298"/>
         <location filename="../sfos/qml/ChangelogPage.qml" line="352"/>
         <location filename="../desktop/qml/ChangelogPage.qml" line="57"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="178"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="203"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="228"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="258"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="389"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="485"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="578"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="668"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="770"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="840"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="861"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="911"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="979"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="1002"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="1019"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="179"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="204"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="229"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="259"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="390"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="486"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="579"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="669"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="771"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="841"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="862"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="912"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="980"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="1003"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="1020"/>
         <source>Speech to Text</source>
         <translation>语音转文本</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="725"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="818"/>
-        <source>Other</source>
-        <translation>其他</translation>
     </message>
     <message>
         <location filename="../sfos/qml/ChangelogPage.qml" line="45"/>
@@ -300,27 +284,43 @@
         <location filename="../sfos/qml/ChangelogPage.qml" line="288"/>
         <location filename="../sfos/qml/ChangelogPage.qml" line="335"/>
         <location filename="../desktop/qml/ChangelogPage.qml" line="129"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="236"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="252"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="373"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="456"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="478"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="550"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="655"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="755"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="891"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="936"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="955"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="990"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="237"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="253"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="374"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="457"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="479"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="551"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="656"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="756"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="892"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="937"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="956"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="991"/>
         <source>User Interface</source>
         <translation>用户界面</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="37"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="316"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="419"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="461"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="619"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="745"/>
+        <source>Accessibility</source>
+        <translation>可访问性</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="726"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="819"/>
+        <source>Other</source>
+        <translation>其他</translation>
     </message>
 </context>
 <context>
     <name>DialogPage</name>
     <message>
         <location filename="../desktop/qml/DialogPage.qml" line="81"/>
-        <location filename="../src/speech_service.cpp" line="5007"/>
+        <location filename="../src/speech_service.cpp" line="5036"/>
         <source>Close</source>
         <translation>关闭</translation>
     </message>
@@ -346,14 +346,10 @@
 <context>
     <name>ExportFilePage</name>
     <message>
-        <source>Export to a file</source>
-        <translation type="vanished">导出到文件</translation>
-    </message>
-    <message>
         <location filename="../sfos/qml/ExportFilePage.qml" line="55"/>
         <location filename="../desktop/qml/ExportFilePage.qml" line="36"/>
         <source>Export to file</source>
-        <translation type="unfinished"></translation>
+        <translation>导出到文件</translation>
     </message>
     <message>
         <location filename="../sfos/qml/ExportFilePage.qml" line="62"/>
@@ -523,14 +519,14 @@
         <location filename="../sfos/qml/ExportFilePage.qml" line="374"/>
         <location filename="../desktop/qml/ExportFilePage.qml" line="514"/>
         <source>Write track number, title, artist and album tags to audio file.</source>
-        <translation>将曲目编号、标题、艺术家和专辑标签写入音频文件。</translation>
+        <translation>将音轨号、标题、艺术家和专辑标签写入音频文件。</translation>
     </message>
     <message>
         <location filename="../sfos/qml/ExportFilePage.qml" line="385"/>
         <location filename="../sfos/qml/ExportFilePage.qml" line="386"/>
         <location filename="../desktop/qml/ExportFilePage.qml" line="522"/>
         <source>Track number</source>
-        <translation>曲目编号</translation>
+        <translation>音轨号</translation>
     </message>
     <message>
         <location filename="../sfos/qml/ExportFilePage.qml" line="398"/>
@@ -708,21 +704,7 @@
     <message>
         <location filename="../desktop/qml/GpuComboBox.qml" line="71"/>
         <source>Advanced</source>
-        <translation type="unfinished">高级功能</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/GpuComboBox.qml" line="80"/>
-        <source>This engine can be slow when using %1.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/GpuComboBox.qml" line="81"/>
-        <source>Disable hardware acceleration if you observe problems.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Other</source>
-        <translation type="vanished">其他</translation>
+        <translation>高级功能</translation>
     </message>
     <message>
         <location filename="../desktop/qml/GpuComboBox.qml" line="72"/>
@@ -730,12 +712,14 @@
         <translation>覆盖 GPU 版本</translation>
     </message>
     <message>
-        <source>Tip: %1 acceleration is most effective when processing long sentences with large models.</source>
-        <translation type="vanished">提示：当处理长句子和大模型时，%1 加速最为有效。</translation>
+        <location filename="../desktop/qml/GpuComboBox.qml" line="80"/>
+        <source>This engine can be slow when using %1.</source>
+        <translation>当使用 %1 时，该引擎可能会非常缓慢。</translation>
     </message>
     <message>
-        <source>For short sentences, better results can be obtained with %1 or without hardware acceleration enabled.</source>
-        <translation type="vanished">对于短句子，使用 %1 或不启用硬件加速可以获得更好的结果。</translation>
+        <location filename="../desktop/qml/GpuComboBox.qml" line="81"/>
+        <source>Disable hardware acceleration if you observe problems.</source>
+        <translation>如果您发现问题，请尝试禁用硬件加速。</translation>
     </message>
     <message>
         <location filename="../desktop/qml/GpuComboBox.qml" line="87"/>
@@ -814,35 +798,35 @@
         <location filename="../desktop/qml/ImportUrlDialog.qml" line="18"/>
         <location filename="../desktop/qml/ImportUrlDialog.qml" line="44"/>
         <source>Import from URL</source>
-        <translation type="unfinished"></translation>
+        <translation>从 URL 导入</translation>
     </message>
     <message>
         <location filename="../sfos/qml/ImportUrlDialog.qml" line="47"/>
         <location filename="../desktop/qml/ImportUrlDialog.qml" line="75"/>
         <source>Enter URL</source>
-        <translation type="unfinished"></translation>
+        <translation>输入 URL</translation>
     </message>
     <message>
         <location filename="../sfos/qml/ImportUrlDialog.qml" line="48"/>
         <source>URL</source>
-        <translation type="unfinished"></translation>
+        <translation>URL</translation>
     </message>
     <message>
         <location filename="../sfos/qml/ImportUrlDialog.qml" line="51"/>
         <location filename="../desktop/qml/ImportUrlDialog.qml" line="84"/>
         <source>The URL must be of HTTP or HTTPS type and should point to text content.</source>
-        <translation type="unfinished"></translation>
+        <translation>该 URL 必须是 HTTP 或 HTTPS 协议类型，并且应该指向文本内容。</translation>
     </message>
     <message>
         <location filename="../sfos/qml/ImportUrlDialog.qml" line="75"/>
         <location filename="../desktop/qml/ImportUrlDialog.qml" line="90"/>
         <source>When importing an HTML, extract only the readable text</source>
-        <translation type="unfinished"></translation>
+        <translation>导入 HTML 时，只提取可读的文本</translation>
     </message>
     <message>
         <location filename="../desktop/qml/ImportUrlDialog.qml" line="57"/>
         <source>Cancel</source>
-        <translation type="unfinished">取消</translation>
+        <translation>取消</translation>
     </message>
 </context>
 <context>
@@ -867,7 +851,7 @@
     <message>
         <location filename="../desktop/qml/LangFilteringWidget.qml" line="34"/>
         <source>Type to search</source>
-        <translation>键入以搜索</translation>
+        <translation>输入搜索内容</translation>
     </message>
     <message>
         <location filename="../desktop/qml/LangFilteringWidget.qml" line="48"/>
@@ -939,6 +923,11 @@
         <translation>模型类型</translation>
     </message>
     <message>
+        <location filename="../desktop/qml/LangsPage.qml" line="332"/>
+        <source>Go back</source>
+        <translation>返回</translation>
+    </message>
+    <message>
         <location filename="../desktop/qml/LangsPage.qml" line="350"/>
         <source>Close</source>
         <translation>关闭</translation>
@@ -963,14 +952,29 @@
         <translation>实验性</translation>
     </message>
     <message>
+        <location filename="../desktop/qml/LangsPage.qml" line="568"/>
+        <source>This model is experimental and may not work well.</source>
+        <translation>该模型是实验性的，可能效果不佳。</translation>
+    </message>
+    <message>
         <location filename="../desktop/qml/LangsPage.qml" line="607"/>
         <source>Show model details</source>
         <translation>显示模型详情</translation>
     </message>
     <message>
+        <location filename="../desktop/qml/LangsPage.qml" line="630"/>
+        <source>Download</source>
+        <translation>下载</translation>
+    </message>
+    <message>
         <location filename="../desktop/qml/LangsPage.qml" line="638"/>
         <source>Enable</source>
         <translation>启用</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/LangsPage.qml" line="646"/>
+        <source>Delete</source>
+        <translation>删除</translation>
     </message>
     <message>
         <location filename="../desktop/qml/LangsPage.qml" line="654"/>
@@ -981,26 +985,6 @@
         <location filename="../desktop/qml/LangsPage.qml" line="662"/>
         <source>Cancel</source>
         <translation>取消</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/LangsPage.qml" line="646"/>
-        <source>Delete</source>
-        <translation>删除</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/LangsPage.qml" line="326"/>
-        <source>Go back</source>
-        <translation>返回</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/LangsPage.qml" line="568"/>
-        <source>This model is experimental and may not work well.</source>
-        <translation>该模型是实验性的，可能效果不佳。</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/LangsPage.qml" line="630"/>
-        <source>Download</source>
-        <translation>下载</translation>
     </message>
     <message>
         <location filename="../sfos/qml/LangsPage.qml" line="147"/>
@@ -1040,91 +1024,63 @@
     <message>
         <location filename="../sfos/qml/MainToolBar.qml" line="38"/>
         <location filename="../desktop/qml/MainToolBar.qml" line="133"/>
-        <location filename="../desktop/qml/MainToolBar.qml" line="382"/>
+        <location filename="../desktop/qml/MainToolBar.qml" line="385"/>
         <source>Import from file</source>
-        <translation type="unfinished"></translation>
+        <translation>从文件导入</translation>
     </message>
     <message>
         <location filename="../sfos/qml/MainToolBar.qml" line="47"/>
         <location filename="../desktop/qml/MainToolBar.qml" line="149"/>
         <source>Import from URL</source>
-        <translation type="unfinished"></translation>
+        <translation>从 URL 导入</translation>
     </message>
     <message>
         <location filename="../sfos/qml/MainToolBar.qml" line="55"/>
         <location filename="../desktop/qml/MainToolBar.qml" line="161"/>
         <source>Export to file</source>
-        <translation type="unfinished"></translation>
+        <translation>导出到文件</translation>
     </message>
     <message>
         <location filename="../sfos/qml/MainToolBar.qml" line="63"/>
         <source>Share</source>
-        <translation type="unfinished"></translation>
+        <translation>分享</translation>
     </message>
     <message>
         <location filename="../sfos/qml/MainToolBar.qml" line="64"/>
         <source>Share note</source>
-        <translation type="unfinished"></translation>
+        <translation>分享笔记</translation>
     </message>
     <message>
         <location filename="../sfos/qml/MainToolBar.qml" line="70"/>
         <location filename="../desktop/qml/MainToolBar.qml" line="177"/>
         <source>Export translation to file</source>
-        <translation type="unfinished"></translation>
+        <translation>将译文导出到文件</translation>
     </message>
     <message>
         <location filename="../sfos/qml/MainToolBar.qml" line="79"/>
         <location filename="../sfos/qml/MainToolBar.qml" line="80"/>
         <source>Share translation</source>
-        <translation type="unfinished"></translation>
+        <translation>分享译文</translation>
     </message>
     <message>
         <location filename="../sfos/qml/MainToolBar.qml" line="87"/>
         <source>Switch languages</source>
-        <translation type="unfinished">切换语言</translation>
+        <translation>切换语言</translation>
     </message>
     <message>
         <location filename="../sfos/qml/MainToolBar.qml" line="101"/>
         <source>Toggle Hanzi/Pinyin</source>
-        <translation type="unfinished"></translation>
+        <translation>切换 汉字/拼音</translation>
     </message>
     <message>
         <location filename="../sfos/qml/MainToolBar.qml" line="119"/>
         <source>Cancelling...</source>
-        <translation type="unfinished">正在取消...</translation>
+        <translation>正在取消...</translation>
     </message>
     <message>
         <location filename="../sfos/qml/MainToolBar.qml" line="119"/>
         <source>Cancel</source>
-        <translation type="unfinished">取消</translation>
-    </message>
-    <message>
-        <source>Import from a file</source>
-        <translation type="vanished">从文件导入</translation>
-    </message>
-    <message>
-        <source>Export to a file</source>
-        <translation type="vanished">导出到文件</translation>
-    </message>
-    <message>
-        <source>Export the translation to a file</source>
-        <translation type="vanished">将翻译导出到文件</translation>
-    </message>
-    <message>
-        <source>Mode: %1</source>
-        <translation type="vanished">模式：%1</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/MainToolBar.qml" line="356"/>
-        <location filename="../desktop/qml/MainToolBar.qml" line="365"/>
-        <source>Translator</source>
-        <translation>翻译器</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/MainToolBar.qml" line="339"/>
-        <location filename="../desktop/qml/MainToolBar.qml" line="348"/>
-        <source>Notepad</source>
-        <translation>记事本</translation>
+        <translation>取消</translation>
     </message>
     <message>
         <location filename="../sfos/qml/MainToolBar.qml" line="26"/>
@@ -1139,6 +1095,16 @@
         <translation>关于 %1</translation>
     </message>
     <message>
+        <location filename="../desktop/qml/MainToolBar.qml" line="50"/>
+        <source>Open Menu</source>
+        <translation>打开菜单</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/MainToolBar.qml" line="55"/>
+        <source>Menu</source>
+        <translation>菜单</translation>
+    </message>
+    <message>
         <location filename="../desktop/qml/MainToolBar.qml" line="93"/>
         <source>Quit</source>
         <translation>退出</translation>
@@ -1148,16 +1114,6 @@
         <location filename="../desktop/qml/MainToolBar.qml" line="120"/>
         <source>File</source>
         <translation>文件</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/MainToolBar.qml" line="50"/>
-        <source>Open Menu</source>
-        <translation>打开菜单</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/MainToolBar.qml" line="55"/>
-        <source>Menu</source>
-        <translation>菜单</translation>
     </message>
     <message>
         <location filename="../desktop/qml/MainToolBar.qml" line="140"/>
@@ -1218,39 +1174,73 @@
         <translation>规则</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/MainToolBar.qml" line="384"/>
+        <location filename="../desktop/qml/MainToolBar.qml" line="342"/>
+        <location filename="../desktop/qml/MainToolBar.qml" line="351"/>
+        <source>Notepad</source>
+        <translation>记事本</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/MainToolBar.qml" line="359"/>
+        <location filename="../desktop/qml/MainToolBar.qml" line="368"/>
+        <source>Translator</source>
+        <translation>翻译器</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/MainToolBar.qml" line="387"/>
         <source>All supported files</source>
         <translation>所有支持的文件</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/MainToolBar.qml" line="385"/>
+        <location filename="../desktop/qml/MainToolBar.qml" line="388"/>
         <source>All files</source>
         <translation>所有文件</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="5002"/>
+        <location filename="../src/speech_service.cpp" line="5031"/>
         <source>Speech to Text model</source>
         <translation type="unfinished">语音转文本模型</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="5005"/>
+        <location filename="../src/speech_service.cpp" line="5034"/>
         <source>Text to Speech model</source>
         <translation type="unfinished">文本转语音模型</translation>
     </message>
 </context>
 <context>
-    <name>MainToolbar</name>
-    <message>
-        <source>Speech to Text model</source>
-        <translation type="obsolete">语音转文本模型</translation>
-    </message>
-    <message>
-        <source>Text to Speech model</source>
-        <translation type="obsolete">文本转语音模型</translation>
-    </message>
-</context>
-<context>
     <name>ModelFilteringWidget</name>
+    <message>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="117"/>
+        <source>Type to search</source>
+        <translation>输入搜索内容</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="133"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="139"/>
+        <source>Clear text</source>
+        <translation>清除文本</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="164"/>
+        <source>Filter options for models</source>
+        <translation>模型筛选选项</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="170"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="175"/>
+        <source>Hide filter options</source>
+        <translation>隐藏筛选选项</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="170"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="175"/>
+        <source>Show filter options</source>
+        <translation>显示筛选选项</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="215"/>
+        <source>Filtering by model type</source>
+        <translation>按模型类型筛选</translation>
+    </message>
     <message>
         <location filename="../desktop/qml/ModelFilteringWidget.qml" line="219"/>
         <source>Model type</source>
@@ -1276,28 +1266,6 @@
         <location filename="../desktop/qml/ModelFilteringWidget.qml" line="311"/>
         <source>Other</source>
         <translation>其他</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="170"/>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="175"/>
-        <source>Hide filter options</source>
-        <translation>隐藏筛选选项</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="164"/>
-        <source>Filter options for models</source>
-        <translation>模型筛选选项</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="170"/>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="175"/>
-        <source>Show filter options</source>
-        <translation>显示筛选选项</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="215"/>
-        <source>Filtering by model type</source>
-        <translation>按模型类型筛选</translation>
     </message>
     <message>
         <location filename="../desktop/qml/ModelFilteringWidget.qml" line="240"/>
@@ -1456,17 +1424,6 @@
         <source>Select to show only models with selected capabilities.</source>
         <translation>选择仅显示具有选定功能的模型。</translation>
     </message>
-    <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="117"/>
-        <source>Type to search</source>
-        <translation>键入以搜索</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="133"/>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="139"/>
-        <source>Clear text</source>
-        <translation>清除文本</translation>
-    </message>
 </context>
 <context>
     <name>ModelInfoPage</name>
@@ -1588,6 +1545,11 @@
         <translation>模型卡</translation>
     </message>
     <message>
+        <location filename="../desktop/qml/ModelInfoPage.qml" line="289"/>
+        <source>Total download size</source>
+        <translation>总下载大小</translation>
+    </message>
+    <message>
         <location filename="../desktop/qml/ModelInfoPage.qml" line="302"/>
         <source>License</source>
         <translation>许可证</translation>
@@ -1596,11 +1558,6 @@
         <location filename="../desktop/qml/ModelInfoPage.qml" line="320"/>
         <source>Show license</source>
         <translation>显示许可证</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/ModelInfoPage.qml" line="289"/>
-        <source>Total download size</source>
-        <translation>总下载大小</translation>
     </message>
     <message>
         <location filename="../desktop/qml/ModelInfoPage.qml" line="329"/>
@@ -1623,7 +1580,7 @@
     <message>
         <location filename="../sfos/qml/ModelItem.qml" line="55"/>
         <source>Set as default for this language</source>
-        <translation>设为此语言的默认值</translation>
+        <translation>设置为该语言的默认值</translation>
     </message>
     <message>
         <location filename="../sfos/qml/ModelItem.qml" line="65"/>
@@ -1678,24 +1635,24 @@
     <name>Notepad</name>
     <message>
         <location filename="../sfos/qml/Notepad.qml" line="78"/>
-        <location filename="../desktop/qml/Notepad.qml" line="91"/>
+        <location filename="../desktop/qml/Notepad.qml" line="122"/>
         <source>Type here or press %1 to make a note...</source>
-        <translation>在此处输入或按 %1 创建笔记...</translation>
+        <translation>在此处输入或点击 %1 按钮创建笔记...</translation>
     </message>
     <message>
         <location filename="../sfos/qml/Notepad.qml" line="79"/>
         <location filename="../sfos/qml/Notepad.qml" line="154"/>
-        <location filename="../desktop/qml/Notepad.qml" line="92"/>
-        <location filename="../desktop/qml/Notepad.qml" line="171"/>
-        <location filename="../desktop/qml/Notepad.qml" line="192"/>
+        <location filename="../desktop/qml/Notepad.qml" line="123"/>
+        <location filename="../desktop/qml/Notepad.qml" line="197"/>
+        <location filename="../desktop/qml/Notepad.qml" line="218"/>
         <source>Listen</source>
         <translation>听写</translation>
     </message>
     <message>
         <location filename="../sfos/qml/Notepad.qml" line="121"/>
-        <location filename="../desktop/qml/Notepad.qml" line="117"/>
+        <location filename="../desktop/qml/Notepad.qml" line="146"/>
         <source>Inline timestamps</source>
-        <translation type="unfinished"></translation>
+        <translation>内联时间戳</translation>
     </message>
     <message>
         <location filename="../sfos/qml/Notepad.qml" line="127"/>
@@ -1717,7 +1674,7 @@
     </message>
     <message>
         <location filename="../sfos/qml/Notepad.qml" line="143"/>
-        <location filename="../desktop/qml/Notepad.qml" line="157"/>
+        <location filename="../desktop/qml/Notepad.qml" line="183"/>
         <source>No Speech to Text model</source>
         <translation>没有语音转文本模型</translation>
     </message>
@@ -1728,7 +1685,7 @@
     </message>
     <message>
         <location filename="../sfos/qml/Notepad.qml" line="177"/>
-        <location filename="../desktop/qml/Notepad.qml" line="207"/>
+        <location filename="../desktop/qml/Notepad.qml" line="233"/>
         <source>No Text to Speech model</source>
         <translation>没有文本转语音模型</translation>
     </message>
@@ -1739,78 +1696,78 @@
     </message>
     <message>
         <location filename="../sfos/qml/Notepad.qml" line="191"/>
-        <location filename="../desktop/qml/Notepad.qml" line="271"/>
-        <location filename="../desktop/qml/Notepad.qml" line="279"/>
+        <location filename="../desktop/qml/Notepad.qml" line="297"/>
+        <location filename="../desktop/qml/Notepad.qml" line="305"/>
         <source>Read</source>
         <translation>朗读</translation>
     </message>
     <message>
         <location filename="../sfos/qml/Notepad.qml" line="117"/>
-        <location filename="../desktop/qml/Notepad.qml" line="115"/>
+        <location filename="../desktop/qml/Notepad.qml" line="144"/>
         <source>Plain text</source>
         <translation>纯文本</translation>
     </message>
     <message>
         <location filename="../sfos/qml/Notepad.qml" line="119"/>
-        <location filename="../desktop/qml/Notepad.qml" line="116"/>
+        <location filename="../desktop/qml/Notepad.qml" line="145"/>
         <source>SRT Subtitles</source>
         <translation>SRT 字幕</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Notepad.qml" line="80"/>
+        <location filename="../desktop/qml/Notepad.qml" line="110"/>
         <source>Notepad</source>
         <translation>记事本</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Notepad.qml" line="156"/>
+        <location filename="../desktop/qml/Notepad.qml" line="182"/>
         <source>Speech to Text model</source>
         <translation>语音转文本模型</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Notepad.qml" line="158"/>
+        <location filename="../desktop/qml/Notepad.qml" line="184"/>
         <source>Translate to English</source>
         <translation>翻译成英语</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Notepad.qml" line="203"/>
+        <location filename="../desktop/qml/Notepad.qml" line="229"/>
         <source>This model requires a voice profile.</source>
         <translation>该模型需要一个语音配置文件。</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Notepad.qml" line="204"/>
-        <source>Voice profiles</source>
-        <translation>语音配置文件</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/Notepad.qml" line="205"/>
-        <source>Voice profile</source>
-        <translation>语音配置文件</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/Notepad.qml" line="208"/>
-        <source>No voice profile</source>
-        <translation>没有语音配置文件</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/Notepad.qml" line="204"/>
-        <source>Text to Speech model</source>
-        <translation>文本转语音模型</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/Notepad.qml" line="204"/>
+        <location filename="../desktop/qml/Notepad.qml" line="230"/>
         <source>Create one in %1.</source>
         <translation>在 %1 中创建。</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Notepad.qml" line="206"/>
+        <location filename="../desktop/qml/Notepad.qml" line="230"/>
+        <source>Voice profiles</source>
+        <translation>语音配置文件</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/Notepad.qml" line="230"/>
+        <source>Text to Speech model</source>
+        <translation>文本转语音模型</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/Notepad.qml" line="231"/>
+        <source>Voice profile</source>
+        <translation>语音配置文件</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/Notepad.qml" line="232"/>
         <source>Speech speed</source>
         <translation>语音速度</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/Notepad.qml" line="234"/>
+        <source>No voice profile</source>
+        <translation>没有语音配置文件</translation>
     </message>
 </context>
 <context>
     <name>NotesPage</name>
     <message>
-        <location filename="../src/speech_service.cpp" line="4995"/>
+        <location filename="../src/speech_service.cpp" line="5024"/>
         <source>No language has been set.</source>
         <translation type="unfinished">未设置语言。</translation>
     </message>
@@ -1820,7 +1777,7 @@
     <message>
         <location filename="../desktop/qml/PackFilteringWidget.qml" line="34"/>
         <source>Type to search</source>
-        <translation>键入以搜索</translation>
+        <translation>输入搜索内容</translation>
     </message>
     <message>
         <location filename="../desktop/qml/PackFilteringWidget.qml" line="51"/>
@@ -1829,38 +1786,16 @@
     </message>
 </context>
 <context>
-    <name>PackItem</name>
-    <message>
-        <source>Set as default for this language</source>
-        <translation type="vanished">设为此语言的默认值</translation>
-    </message>
-    <message>
-        <source>Enable</source>
-        <translation type="vanished">启用</translation>
-    </message>
-    <message>
-        <source>Download</source>
-        <translation type="vanished">下载</translation>
-    </message>
-    <message>
-        <source>Disable</source>
-        <translation type="vanished">禁用</translation>
-    </message>
-    <message>
-        <source>Delete</source>
-        <translation type="vanished">删除</translation>
-    </message>
-    <message>
-        <source>Cancel</source>
-        <translation type="vanished">取消</translation>
-    </message>
-</context>
-<context>
     <name>RuleEditPage</name>
     <message>
         <location filename="../desktop/qml/RuleEditPage.qml" line="35"/>
         <source>Edit rule</source>
         <translation>编辑规则</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="35"/>
+        <source>Create a new rule</source>
+        <translation>创建新规则</translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleEditPage.qml" line="44"/>
@@ -1879,6 +1814,11 @@
         <translation>模式用于在文本中找到匹配项，并将其替换为其他文本。</translation>
     </message>
     <message>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="186"/>
+        <source>A simple pattern is just plain text.</source>
+        <translation>简单的模式就是纯文本。</translation>
+    </message>
+    <message>
         <location filename="../desktop/qml/RuleEditPage.qml" line="187"/>
         <source>To define a more advanced pattern, you can use a regular expression.</source>
         <translation>使用正则表达式可以定义更高级的模式。</translation>
@@ -1887,49 +1827,6 @@
         <location filename="../desktop/qml/RuleEditPage.qml" line="194"/>
         <source>When defining a regular expression pattern, you can use tags for the following character classes:</source>
         <translation>当定义正则表达式模式时，可以使用标签来表示以下字符类别：</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="224"/>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="406"/>
-        <source>Replacement text</source>
-        <translation>替换文本</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="314"/>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="316"/>
-        <source>Type here to see how the rule changes the text.</source>
-        <translation>请在此处输入以查看规则如何更改文本。</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="324"/>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="326"/>
-        <source>Text after applying the rule.</source>
-        <translation>应用规则之后的文本。</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="324"/>
-        <source>Red color means that pattern doesn&apos;t match the text.</source>
-        <translation>红色表示模式与文本不匹配。</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="365"/>
-        <source>Pattern type</source>
-        <translation>模式类型</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="367"/>
-        <source>Type of a pattern.</source>
-        <translation>模式的类型。</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="380"/>
-        <source>Replace</source>
-        <translation>替换</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="35"/>
-        <source>Create a new rule</source>
-        <translation>创建新规则</translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleEditPage.qml" line="196"/>
@@ -1967,6 +1864,11 @@
         <translation>匹配非单词字符。</translation>
     </message>
     <message>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="210"/>
+        <source>Here are some examples of regular expression patterns:</source>
+        <translation>以下是一些正则表达式模式的示例：</translation>
+    </message>
+    <message>
         <location filename="../desktop/qml/RuleEditPage.qml" line="212"/>
         <source>Matches %1, %2 and %3.</source>
         <translation>匹配 %1，%2 和 %3。</translation>
@@ -1982,19 +1884,15 @@
         <translation>捕获任何以句号结尾的单词。</translation>
     </message>
     <message>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="224"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="406"/>
+        <source>Replacement text</source>
+        <translation>替换文本</translation>
+    </message>
+    <message>
         <location filename="../desktop/qml/RuleEditPage.qml" line="229"/>
         <source>A replacement text is inserted instead of the text matched by the pattern.</source>
         <translation>匹配该模式的文本将被替换。</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="186"/>
-        <source>A simple pattern is just plain text.</source>
-        <translation>简单的模式就是纯文本。</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="210"/>
-        <source>Here are some examples of regular expression patterns:</source>
-        <translation>以下是一些正则表达式模式的示例：</translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleEditPage.qml" line="230"/>
@@ -2034,7 +1932,7 @@
     <message>
         <location filename="../desktop/qml/RuleEditPage.qml" line="269"/>
         <source>Switch to the JSON representation of the rule.</source>
-        <translation type="unfinished"></translation>
+        <translation>切换到该规则的 JSON 表示形式。</translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleEditPage.qml" line="278"/>
@@ -2047,14 +1945,46 @@
         <translation>取消</translation>
     </message>
     <message>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="314"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="316"/>
+        <source>Type here to see how the rule changes the text.</source>
+        <translation>请在此处输入以查看规则如何更改文本。</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="324"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="326"/>
+        <source>Text after applying the rule.</source>
+        <translation>应用规则之后的文本。</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="324"/>
+        <source>Red color means that pattern doesn&apos;t match the text.</source>
+        <translation>红色表示模式与文本不匹配。</translation>
+    </message>
+    <message>
         <location filename="../desktop/qml/RuleEditPage.qml" line="345"/>
         <source>Case sensitive</source>
         <translation>区分大小写</translation>
     </message>
     <message>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="365"/>
+        <source>Pattern type</source>
+        <translation>模式类型</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="367"/>
+        <source>Type of a pattern.</source>
+        <translation>模式的类型。</translation>
+    </message>
+    <message>
         <location filename="../desktop/qml/RuleEditPage.qml" line="368"/>
         <source>You can simply replace the found text or replace the text with a regular expression.</source>
         <translation>您可以简单地替换找到的文本，或使用正则表达式进行替换。</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="380"/>
+        <source>Replace</source>
+        <translation>替换</translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleEditPage.qml" line="381"/>
@@ -2122,12 +2052,12 @@
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="33"/>
         <source>Select rules to export</source>
-        <translation type="unfinished"></translation>
+        <translation>选择要导出的规则</translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="34"/>
         <source>Select rules to delete</source>
-        <translation type="unfinished"></translation>
+        <translation>选择要删除的规则</translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="36"/>
@@ -2160,7 +2090,7 @@
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="148"/>
         <source>Text transformation is performed automatically in the background when text is received from the Speech to Text engine (%1) or before text is sent to the Text to Speech engine (%2).</source>
-        <translation>当语音转文本引擎 (%1) 接收文本时，或向文本转语音引擎 (%2) 发送文本之前，文本转换将自动在后台进行。</translation>
+        <translation>当从语音转文本引擎 (%1) 接收到文本时，或在将文本发送给文本转语音引擎 (%2) 之前，文本转换会在后台自动进行。</translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="149"/>
@@ -2205,51 +2135,51 @@
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="192"/>
         <source>Export</source>
-        <translation type="unfinished">导出</translation>
+        <translation>导出</translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="198"/>
         <source>Select rules and export to file</source>
-        <translation type="unfinished"></translation>
+        <translation>选择规则并导出到文件</translation>
     </message>
     <message numerus="yes">
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="207"/>
         <source>Export %n selected rule(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>导出 %n 条选定的规则</numerusform>
         </translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="216"/>
         <source>Import</source>
-        <translation type="unfinished"></translation>
+        <translation>导入</translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="222"/>
         <source>Import rules from file</source>
-        <translation type="unfinished"></translation>
+        <translation>从文件导入规则</translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="230"/>
         <source>Delete multiple</source>
-        <translation type="unfinished"></translation>
+        <translation>批量删除</translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="236"/>
         <source>Select and delete multiple rules at once</source>
-        <translation type="unfinished"></translation>
+        <translation>一次选择并删除多条规则</translation>
     </message>
     <message numerus="yes">
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="245"/>
         <source>Delete %n selected rule(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>删除 %n 条选定的规则</numerusform>
         </translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="254"/>
         <source>Cancel</source>
-        <translation type="unfinished">取消</translation>
+        <translation>取消</translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="264"/>
@@ -2311,121 +2241,121 @@
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="495"/>
         <source>Save File</source>
-        <translation type="unfinished">保存文件</translation>
+        <translation>保存文件</translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="497"/>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="511"/>
         <source>All supported files</source>
-        <translation type="unfinished">所有支持的文件</translation>
+        <translation>所有支持的文件类型</translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="498"/>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="512"/>
         <source>All files</source>
-        <translation type="unfinished">所有文件</translation>
+        <translation>所有文件</translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="509"/>
         <source>Open file</source>
-        <translation type="unfinished">打开文件</translation>
+        <translation>打开文件</translation>
     </message>
 </context>
 <context>
     <name>ScrollTextArea</name>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="145"/>
-        <source>Read selection</source>
-        <translation>朗读选定内容</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="145"/>
-        <source>Read All</source>
-        <translation>朗读全部</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="159"/>
-        <source>Read from cursor position</source>
-        <translation>从光标位置朗读</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="172"/>
-        <source>Read to cursor position</source>
-        <translation>朗读到光标位置</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="190"/>
-        <source>Translate selection</source>
-        <translation>翻译选定内容</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="190"/>
-        <source>Translate All</source>
-        <translation>翻译全部</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="206"/>
-        <source>Translate from cursor position</source>
-        <translation>从光标位置翻译</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="221"/>
-        <source>Translate to cursor position</source>
-        <translation>翻译到光标位置</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="113"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="115"/>
         <source>Insert control tag</source>
         <translation>插入控制标签</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="255"/>
-        <source>Text format</source>
-        <translation>文本格式</translation>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="147"/>
+        <source>Read selection</source>
+        <translation>朗读选定内容</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="255"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="147"/>
+        <source>Read All</source>
+        <translation>朗读全部</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="161"/>
+        <source>Read from cursor position</source>
+        <translation>从光标位置朗读</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="174"/>
+        <source>Read to cursor position</source>
+        <translation>朗读到光标位置</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="192"/>
+        <source>Translate selection</source>
+        <translation>翻译选定内容</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="192"/>
+        <source>Translate All</source>
+        <translation>翻译全部</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="208"/>
+        <source>Translate from cursor position</source>
+        <translation>从光标位置翻译</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="223"/>
+        <source>Translate to cursor position</source>
+        <translation>翻译到光标位置</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="271"/>
         <source>The text format may be incorrect!</source>
         <translation>文本格式可能不正确！</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="269"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="271"/>
+        <source>Text format</source>
+        <translation>文本格式</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="285"/>
         <source>Text formats</source>
         <translation>文本格式</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="281"/>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="288"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="297"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="304"/>
         <source>Toggle Hanzi/Pinyin</source>
-        <translation type="unfinished"></translation>
+        <translation>切换 汉字/拼音</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="296"/>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="303"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="312"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="319"/>
         <source>Copy</source>
         <translation>复制</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="311"/>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="318"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="327"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="334"/>
         <source>Paste</source>
         <translation>粘贴</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="326"/>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="333"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="342"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="349"/>
         <source>Clear</source>
         <translation>清除</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="341"/>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="353"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="357"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="369"/>
         <source>Undo</source>
         <translation>撤销</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="361"/>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="368"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="377"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="384"/>
         <source>Redo</source>
         <translation>重做</translation>
     </message>
@@ -2435,7 +2365,7 @@
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="30"/>
         <location filename="../desktop/qml/SettingsPage.qml" line="20"/>
-        <location filename="../src/speech_service.cpp" line="5031"/>
+        <location filename="../src/speech_service.cpp" line="5060"/>
         <source>Settings</source>
         <translation>设置</translation>
     </message>
@@ -2455,13 +2385,13 @@
         <location filename="../sfos/qml/SettingsPage.qml" line="49"/>
         <location filename="../desktop/qml/SettingsUiPage.qml" line="49"/>
         <source>Language</source>
-        <translation type="unfinished"></translation>
+        <translation>语言</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="53"/>
         <location filename="../desktop/qml/SettingsUiPage.qml" line="54"/>
         <source>English</source>
-        <translation type="unfinished">英语</translation>
+        <translation>英语</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="61"/>
@@ -2526,18 +2456,6 @@
         <translation>指定将新文本添加到笔记中的位置。</translation>
     </message>
     <message>
-        <source>Subtitles support</source>
-        <translation type="vanished">字幕支持</translation>
-    </message>
-    <message>
-        <source>Enable support for subtitles.</source>
-        <translation type="vanished">启用字幕支持。</translation>
-    </message>
-    <message>
-        <source>When this option is enabled, options related to subtitles are visible in the user interface.</source>
-        <translation type="vanished">当启用该选项时，在用户界面中将显示与字幕相关的选项。</translation>
-    </message>
-    <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="161"/>
         <location filename="../sfos/qml/SettingsPage.qml" line="261"/>
         <location filename="../desktop/qml/SettingsSttPage.qml" line="47"/>
@@ -2579,7 +2497,7 @@
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="222"/>
         <source>Speech will be automatically translated into English.</source>
-        <translation>语音将自动翻译成英语。</translation>
+        <translation>语音内容将自动翻译成英语。</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="215"/>
@@ -2601,39 +2519,25 @@
         <translation>语音转文本</translation>
     </message>
     <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="756"/>
+        <location filename="../desktop/qml/SettingsGeneralPage.qml" line="127"/>
+        <source>When importing an HTML, extract only the readable text</source>
+        <translation>导入 HTML 时，只提取可读的文本</translation>
+    </message>
+    <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="119"/>
         <source>Subtitles and inline timestamps support</source>
-        <translation type="unfinished"></translation>
+        <translation>支持字幕和内联时间戳</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="120"/>
         <source>Enable support for subtitles and inline timestamps.</source>
-        <translation type="unfinished"></translation>
+        <translation>启用对字幕和内联时间戳的支持。</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="121"/>
         <source>When this option is enabled, options related to subtitles and inline timestamps are visible in the user interface.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="128"/>
-        <source>Keep content below camera cutout</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="139"/>
-        <source>Don&apos;t add extra padding</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="140"/>
-        <source>Add extra padding</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="151"/>
-        <source>Controls whether extra padding is added to keep content below the camera cutout (the notch at the top of the screen).</source>
-        <translation type="unfinished"></translation>
+        <translation>当此选项启用时，与字幕和内联时间戳相关的选项将显示在用户界面中。</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="181"/>
@@ -2653,7 +2557,7 @@
         <location filename="../desktop/qml/SettingsSttPage.qml" line="49"/>
         <location filename="../desktop/qml/SettingsSttPage.qml" line="51"/>
         <location filename="../desktop/qml/SettingsSttPage.qml" line="53"/>
-        <location filename="../desktop/qml/Translator.qml" line="588"/>
+        <location filename="../desktop/qml/Translator.qml" line="616"/>
         <source>Listen</source>
         <translation>听写</translation>
     </message>
@@ -2668,33 +2572,6 @@
         <location filename="../desktop/qml/SettingsSttPage.qml" line="52"/>
         <source>After clicking on the %1 button, listening is always turn on.</source>
         <translation>点击 %1 按钮后，听写模式将始终开启。</translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="237"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="103"/>
-        <source>To read translated text, enable the %1 option in Translator settings.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="237"/>
-        <location filename="../sfos/qml/SettingsPage.qml" line="238"/>
-        <location filename="../sfos/qml/SettingsPage.qml" line="697"/>
-        <location filename="../sfos/qml/SettingsPage.qml" line="705"/>
-        <location filename="../desktop/qml/SettingsMntPage.qml" line="35"/>
-        <location filename="../desktop/qml/SettingsMntPage.qml" line="40"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="103"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="104"/>
-        <location filename="../desktop/qml/Translator.qml" line="579"/>
-        <source>Echo translation</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="238"/>
-        <location filename="../sfos/qml/SettingsPage.qml" line="705"/>
-        <location filename="../desktop/qml/SettingsMntPage.qml" line="40"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="104"/>
-        <source>When both options are on, %1 takes precedence.</source>
-        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="244"/>
@@ -2715,198 +2592,39 @@
         <translation>暂停听写，直到音频处理完成。</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="290"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="142"/>
-        <source>Use Pinyin</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="294"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="143"/>
-        <source>When transcribing Chinese, use Pinyin instead of Chinese characters.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="447"/>
-        <source>Inline timestamp</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="454"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="225"/>
-        <source>Timestamp interval</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="557"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="62"/>
-        <source>Normalized volume</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="574"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="64"/>
-        <source>Adjusts final playback volume after normalization.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="575"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="65"/>
-        <source>Set below 100% to reduce loudness.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="591"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="77"/>
-        <source>Insert custom pause between sentences</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="595"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="78"/>
-        <source>Override default TTS engine sentence pauses with a custom silence duration.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="596"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="79"/>
-        <source>This option has no effect when %1 is disabled.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="609"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="86"/>
-        <source>Sentence pause duration</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="671"/>
-        <location filename="../desktop/qml/SettingsPage.qml" line="79"/>
-        <location filename="../desktop/qml/SettingsPage.qml" line="119"/>
-        <source>Translator</source>
-        <translation type="unfinished">翻译器</translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="677"/>
-        <location filename="../desktop/qml/SettingsMntPage.qml" line="23"/>
-        <source>Translate as you type</source>
-        <translation type="unfinished">实时翻译</translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="686"/>
-        <location filename="../desktop/qml/SettingsMntPage.qml" line="28"/>
-        <source>Clean up the text</source>
-        <translation type="unfinished">清理文本</translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="690"/>
-        <location filename="../desktop/qml/SettingsMntPage.qml" line="29"/>
-        <source>Remove duplicate whitespaces and extra line breaks in the text before translation.</source>
-        <translation type="unfinished">在翻译前去除文本中的重复空格和多余换行。</translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="691"/>
-        <location filename="../desktop/qml/SettingsMntPage.qml" line="30"/>
-        <source>If the input text is incorrectly formatted, this option may improve the translation quality.</source>
-        <translation type="unfinished">如果输入文本格式不正确，该选项可能会提高翻译质量。</translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="701"/>
-        <location filename="../desktop/qml/SettingsMntPage.qml" line="36"/>
-        <location filename="../desktop/qml/Translator.qml" line="587"/>
-        <source>When text is inserted using Speech to Text (%1 button), it is translated to the chosen language and immediately read aloud using the selected Text to Speech model.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="703"/>
-        <location filename="../desktop/qml/SettingsMntPage.qml" line="38"/>
-        <source>This option works in Translator only. To echo text before translation, enable the %1 option in Speech to Text settings.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="709"/>
-        <location filename="../desktop/qml/SettingsMntPage.qml" line="52"/>
-        <source>Voice options in translator mode</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="719"/>
-        <location filename="../sfos/qml/SettingsPage.qml" line="720"/>
-        <location filename="../desktop/qml/SettingsMntPage.qml" line="64"/>
-        <location filename="../desktop/qml/SettingsMntPage.qml" line="65"/>
-        <source>Show %1 option</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="719"/>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="107"/>
-        <location filename="../desktop/qml/SettingsMntPage.qml" line="64"/>
-        <source>Read</source>
-        <translation type="unfinished">朗读</translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="721"/>
-        <source>Show both options</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="734"/>
-        <location filename="../desktop/qml/SettingsMntPage.qml" line="53"/>
-        <source>Choose which voice options appear in translator mode.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="740"/>
-        <location filename="../desktop/qml/SettingsMntPage.qml" line="45"/>
-        <source>Translate to Pinyin</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="744"/>
-        <location filename="../desktop/qml/SettingsMntPage.qml" line="46"/>
-        <source>When translating into Chinese, use Pinyin instead of Chinese characters.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="750"/>
         <source>Other</source>
         <translation>其他</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="756"/>
-        <location filename="../desktop/qml/SettingsGeneralPage.qml" line="127"/>
-        <source>When importing an HTML, extract only the readable text</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="776"/>
         <location filename="../desktop/qml/SettingsGeneralPage.qml" line="170"/>
         <source>Clear cache</source>
-        <translation type="unfinished"></translation>
+        <translation>清除缓存</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="783"/>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="86"/>
         <source>Unload model after inactivity</source>
-        <translation type="unfinished"></translation>
+        <translation>不活动后卸载模型</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="784"/>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="87"/>
         <source>Automatically unload the model from memory after a period of inactivity.</source>
-        <translation type="unfinished"></translation>
+        <translation>在一段时间不活动后，模型将自动从内存中卸载。</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="785"/>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="88"/>
         <source>This frees up memory, but the model will need to reload the next time it&apos;s used.</source>
-        <translation type="unfinished"></translation>
+        <translation>这会释放内存，但下次使用时模型需要重新加载。</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="793"/>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="103"/>
         <source>Unload all models</source>
-        <translation type="unfinished"></translation>
+        <translation>卸载所有模型</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="798"/>
@@ -2933,41 +2651,6 @@
         <translation>设为默认</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="823"/>
-        <source>Reset tips and hints</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="825"/>
-        <source>Resetting tips and hints</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="832"/>
-        <location filename="../desktop/qml/SettingsGeneralPage.qml" line="197"/>
-        <source>Log to file</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="833"/>
-        <location filename="../desktop/qml/SettingsGeneralPage.qml" line="198"/>
-        <source>Writes diagnostic logs to a file.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="834"/>
-        <location filename="../desktop/qml/SettingsGeneralPage.qml" line="199"/>
-        <source>Helps with troubleshooting.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="835"/>
-        <location filename="../desktop/qml/SettingsGeneralPage.qml" line="200"/>
-        <location filename="../desktop/qml/SettingsGeneralPage.qml" line="206"/>
-        <source>Logs are saved to: %1</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="477"/>
         <location filename="../desktop/qml/SettingsPage.qml" line="78"/>
         <location filename="../desktop/qml/SettingsPage.qml" line="114"/>
@@ -2980,28 +2663,11 @@
         <translation>语音速度</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsPage.qml" line="27"/>
-        <source>Restart the application to apply changes.</source>
-        <translation>重启程序以应用更改。</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsPage.qml" line="81"/>
-        <location filename="../desktop/qml/SettingsPage.qml" line="129"/>
-        <source>Advanced</source>
-        <translation>高级功能</translation>
-    </message>
-    <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="35"/>
         <location filename="../desktop/qml/SettingsPage.qml" line="76"/>
         <location filename="../desktop/qml/SettingsPage.qml" line="104"/>
         <source>User Interface</source>
         <translation>用户界面</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsPage.qml" line="80"/>
-        <location filename="../desktop/qml/SettingsPage.qml" line="124"/>
-        <source>Accessibility</source>
-        <translation>可访问性</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="505"/>
@@ -3080,7 +2746,7 @@
         <location filename="../sfos/qml/SettingsPage.qml" line="766"/>
         <location filename="../desktop/qml/SettingsGeneralPage.qml" line="165"/>
         <source>When closing, delete all cached audio files.</source>
-        <translation>关闭时，删除所有缓存音频文件。</translation>
+        <translation>关闭时，删除所有缓存的音频文件。</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="278"/>
@@ -3115,16 +2781,69 @@
         <translation>回声模式</translation>
     </message>
     <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="128"/>
+        <source>Keep content below camera cutout</source>
+        <translation>将内容保持在相机裁切区域下方</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="139"/>
+        <source>Don&apos;t add extra padding</source>
+        <translation>不要添加额外的填充</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="140"/>
+        <source>Add extra padding</source>
+        <translation>添加额外的填充</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="151"/>
+        <source>Controls whether extra padding is added to keep content below the camera cutout (the notch at the top of the screen).</source>
+        <translation>控制是否添加额外填充，以确保内容不会被摄像头开孔（即屏幕顶部的刘海）遮挡。</translation>
+    </message>
+    <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="236"/>
         <location filename="../desktop/qml/SettingsSttPage.qml" line="102"/>
         <source>After processing, the decoded text will be immediately read out using the currently set Text to Speech model.</source>
         <translation>处理完成后，已解码的文本将立即使用当前设置的文本转语音模型进行朗读。</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsPage.qml" line="75"/>
-        <location filename="../desktop/qml/SettingsPage.qml" line="99"/>
-        <source>General</source>
-        <translation>通用</translation>
+        <location filename="../sfos/qml/SettingsPage.qml" line="237"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="103"/>
+        <source>To read translated text, enable the %1 option in Translator settings.</source>
+        <translation>如需朗读翻译后的文本，请在翻译器设置中启用 %1 选项。</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="237"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="238"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="697"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="705"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="35"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="40"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="103"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="104"/>
+        <location filename="../desktop/qml/Translator.qml" line="607"/>
+        <source>Echo translation</source>
+        <translation>回声翻译</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="238"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="705"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="40"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="104"/>
+        <source>When both options are on, %1 takes precedence.</source>
+        <translation>当两个选项都开启时，%1 具有优先权。</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="290"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="142"/>
+        <source>Use Pinyin</source>
+        <translation>使用拼音</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="294"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="143"/>
+        <source>When transcribing Chinese, use Pinyin instead of Chinese characters.</source>
+        <translation>在转录中文时，使用拼音代替汉字。</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="348"/>
@@ -3156,7 +2875,7 @@
         <location filename="../sfos/qml/SettingsPage.qml" line="387"/>
         <location filename="../desktop/qml/SettingsSttPage.qml" line="167"/>
         <source>Break text lines</source>
-        <translation>换行</translation>
+        <translation>文本换行</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="397"/>
@@ -3169,6 +2888,17 @@
         <location filename="../desktop/qml/SettingsSttPage.qml" line="193"/>
         <source>Maximum line length</source>
         <translation>最大行长度</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="447"/>
+        <source>Inline timestamp</source>
+        <translation>内联时间戳</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="454"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="225"/>
+        <source>Timestamp interval</source>
+        <translation>时间戳间隔</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="515"/>
@@ -3239,10 +2969,338 @@
         <translation>如果观察到问题，请禁用该选项。</translation>
     </message>
     <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="557"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="62"/>
+        <source>Normalized volume</source>
+        <translation>标准化音量</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="574"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="64"/>
+        <source>Adjusts final playback volume after normalization.</source>
+        <translation>在标准化处理后调整最终播放音量。</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="575"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="65"/>
+        <source>Set below 100% to reduce loudness.</source>
+        <translation>设置为低于 100% 以降低音量。</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="591"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="77"/>
+        <source>Insert custom pause between sentences</source>
+        <translation>在句子之间插入自定义停顿</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="595"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="78"/>
+        <source>Override default TTS engine sentence pauses with a custom silence duration.</source>
+        <translation>使用自定义的静音时长来覆盖默认 TTS 引擎的句子停顿。</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="596"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="79"/>
+        <source>This option has no effect when %1 is disabled.</source>
+        <translation>当 %1 被禁用时，该选项无效。</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="609"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="86"/>
+        <source>Sentence pause duration</source>
+        <translation>句子停顿时长</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="671"/>
+        <location filename="../desktop/qml/SettingsPage.qml" line="79"/>
+        <location filename="../desktop/qml/SettingsPage.qml" line="119"/>
+        <source>Translator</source>
+        <translation>翻译器</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="677"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="23"/>
+        <source>Translate as you type</source>
+        <translation>实时翻译</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="686"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="28"/>
+        <source>Clean up the text</source>
+        <translation>清理文本</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="690"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="29"/>
+        <source>Remove duplicate whitespaces and extra line breaks in the text before translation.</source>
+        <translation>在翻译前去除文本中的重复空格和多余换行。</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="691"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="30"/>
+        <source>If the input text is incorrectly formatted, this option may improve the translation quality.</source>
+        <translation>如果输入的文本格式不正确，该选项可能会提高翻译质量。</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="701"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="36"/>
+        <location filename="../desktop/qml/Translator.qml" line="615"/>
+        <source>When text is inserted using Speech to Text (%1 button), it is translated to the chosen language and immediately read aloud using the selected Text to Speech model.</source>
+        <translation>当使用语音转文本模型 (%1 按钮) 插入文本时，该文本会被翻译成所选语言，并立即使用选定的文本转语音模型进行朗读。</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="703"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="38"/>
+        <source>This option works in Translator only. To echo text before translation, enable the %1 option in Speech to Text settings.</source>
+        <translation>该选项仅在翻译器中有效。如需回声朗读翻译前的文本，请在语音转文本设置中启用 %1 选项。</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="709"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="52"/>
+        <source>Voice options in translator mode</source>
+        <translation>翻译模式下的语音选项</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="719"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="720"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="64"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="65"/>
+        <source>Show %1 option</source>
+        <translation>显示 %1 选项</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="719"/>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="107"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="64"/>
+        <source>Read</source>
+        <translation>朗读</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="721"/>
+        <source>Show both options</source>
+        <translation>显示两个选项</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="734"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="53"/>
+        <source>Choose which voice options appear in translator mode.</source>
+        <translation>选择在翻译模式下显示哪些语音选项。</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="740"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="45"/>
+        <source>Translate to Pinyin</source>
+        <translation>翻译成拼音</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="744"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="46"/>
+        <source>When translating into Chinese, use Pinyin instead of Chinese characters.</source>
+        <translation>在翻译成中文时，使用拼音代替汉字。</translation>
+    </message>
+    <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="765"/>
         <location filename="../desktop/qml/SettingsGeneralPage.qml" line="158"/>
         <source>Clear cache on close</source>
         <translation>关闭时清除缓存</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="832"/>
+        <location filename="../desktop/qml/SettingsGeneralPage.qml" line="197"/>
+        <source>Log to file</source>
+        <translation>日志写入文件</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="833"/>
+        <location filename="../desktop/qml/SettingsGeneralPage.qml" line="198"/>
+        <source>Writes diagnostic logs to a file.</source>
+        <translation>将诊断日志写入文件。</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="834"/>
+        <location filename="../desktop/qml/SettingsGeneralPage.qml" line="199"/>
+        <source>Helps with troubleshooting.</source>
+        <translation>有助于故障排除。</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="835"/>
+        <location filename="../desktop/qml/SettingsGeneralPage.qml" line="200"/>
+        <location filename="../desktop/qml/SettingsGeneralPage.qml" line="206"/>
+        <source>Logs are saved to: %1</source>
+        <translation>日志保存在：%1</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="823"/>
+        <source>Reset tips and hints</source>
+        <translation>重置提示和建议</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="825"/>
+        <source>Resetting tips and hints</source>
+        <translation>正在重置提示和建议</translation>
+    </message>
+    <message>
+        <location filename="../src/settings.h" line="126"/>
+        <source>Start listening</source>
+        <translation>开始听写</translation>
+    </message>
+    <message>
+        <location filename="../src/settings.h" line="129"/>
+        <source>Start listening, always translate</source>
+        <translation>开始听写，并始终进行翻译</translation>
+    </message>
+    <message>
+        <location filename="../src/settings.h" line="133"/>
+        <source>Start listening, text to active window</source>
+        <translation>开始听写，并将文本插入到活动窗口</translation>
+    </message>
+    <message>
+        <location filename="../src/settings.h" line="138"/>
+        <source>Start listening, always translate, text to active window</source>
+        <translation>开始听写，始终进行翻译，并将文本插入到活动窗口</translation>
+    </message>
+    <message>
+        <location filename="../src/settings.h" line="143"/>
+        <source>Start listening, text to clipboard</source>
+        <translation>开始听写，并将文本复制到剪贴板</translation>
+    </message>
+    <message>
+        <location filename="../src/settings.h" line="148"/>
+        <source>Start listening, always translate, text to clipboard</source>
+        <translation>开始听写，始终进行翻译，并将文本复制到剪贴板</translation>
+    </message>
+    <message>
+        <location filename="../src/settings.h" line="153"/>
+        <source>Stop listening</source>
+        <translation>停止听写</translation>
+    </message>
+    <message>
+        <location filename="../src/settings.h" line="156"/>
+        <source>Start reading</source>
+        <translation>开始朗读</translation>
+    </message>
+    <message>
+        <location filename="../src/settings.h" line="159"/>
+        <source>Start reading text from clipboard</source>
+        <translation>从剪贴板开始朗读文本</translation>
+    </message>
+    <message>
+        <location filename="../src/settings.h" line="163"/>
+        <source>Start reading text selected in active window</source>
+        <translation>开始朗读当前活动窗口中选定的文本</translation>
+    </message>
+    <message>
+        <location filename="../src/settings.h" line="167"/>
+        <source>Pause/Resume reading</source>
+        <translation>暂停/继续朗读</translation>
+    </message>
+    <message>
+        <location filename="../src/settings.h" line="169"/>
+        <source>Cancel</source>
+        <translation>取消</translation>
+    </message>
+    <message>
+        <location filename="../src/settings.h" line="172"/>
+        <source>Switch to next STT model</source>
+        <translation>切换到下一个 STT 模型</translation>
+    </message>
+    <message>
+        <location filename="../src/settings.h" line="178"/>
+        <source>Switch to previous STT model</source>
+        <translation>切换到上一个 STT 模型</translation>
+    </message>
+    <message>
+        <location filename="../src/settings.h" line="175"/>
+        <source>Switch to next TTS model</source>
+        <translation>切换到下一个 TTS 模型</translation>
+    </message>
+    <message>
+        <location filename="../src/settings.h" line="182"/>
+        <source>Switch to previous TTS model</source>
+        <translation>切换到上一个 TTS 模型</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="52"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="138"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="72"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="75"/>
+        <location filename="../desktop/qml/SettingsUiPage.qml" line="53"/>
+        <location filename="../desktop/qml/SettingsUiPage.qml" line="134"/>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="255"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="119"/>
+        <source>Pause listening while processing</source>
+        <translation>在处理时暂停听写</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="260"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="121"/>
+        <source>This option can be useful when %1 is %2.</source>
+        <translation>该选项在 %1 为 %2 时非常有用。</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="190"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="444"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="692"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="878"/>
+        <source>Profile</source>
+        <translation>配置文件</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="211"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="445"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="693"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="879"/>
+        <source>Profiles allow you to change the processing parameters in the engine.</source>
+        <translation>配置文件允许您更改引擎中的处理参数。</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="212"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="446"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="694"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="880"/>
+        <source>You can set the parameters to get the fastest processing (%1) or the highest accuracy (%2).</source>
+        <translation>您可以设置参数以获取最快的处理速度（%1）或最高的准确率（%2）。</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="199"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="213"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="447"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="461"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="695"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="709"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="881"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="895"/>
+        <source>Best performance</source>
+        <translation>最佳性能</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="200"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="214"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="448"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="462"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="696"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="710"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="882"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="896"/>
+        <source>Best quality</source>
+        <translation>最佳质量</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="268"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="128"/>
+        <location filename="../src/speech_service.cpp" line="5063"/>
+        <source>Play tone when starting and stopping listening</source>
+        <translation>启动和停止听写时，播放提示音</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="272"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="129"/>
+        <source>Play an audible tone when starting and stopping listening.</source>
+        <translation>在启动和停止听写时，将发出声音提示。</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="33"/>
@@ -3290,100 +3348,20 @@
         <translation>全局键盘快捷键</translation>
     </message>
     <message>
-        <location filename="../src/settings.h" line="123"/>
-        <source>Start listening</source>
-        <translation>开始听写</translation>
-    </message>
-    <message>
-        <location filename="../src/settings.h" line="126"/>
-        <source>Start listening, always translate</source>
-        <translation>开始听写，并始终进行翻译</translation>
-    </message>
-    <message>
-        <location filename="../src/settings.h" line="130"/>
-        <source>Start listening, text to active window</source>
-        <translation>开始听写，并将文本插入活动窗口</translation>
-    </message>
-    <message>
-        <location filename="../src/settings.h" line="135"/>
-        <source>Start listening, always translate, text to active window</source>
-        <translation>开始听写，并始终进行翻译，将文本插入活动窗口</translation>
-    </message>
-    <message>
-        <location filename="../src/settings.h" line="140"/>
-        <source>Start listening, text to clipboard</source>
-        <translation>开始听写，并将文本复制到剪贴板</translation>
-    </message>
-    <message>
-        <location filename="../src/settings.h" line="145"/>
-        <source>Start listening, always translate, text to clipboard</source>
-        <translation>开始听写，并始终进行翻译，将文本复制到剪贴板</translation>
-    </message>
-    <message>
-        <location filename="../src/settings.h" line="150"/>
-        <source>Stop listening</source>
-        <translation>停止听写</translation>
-    </message>
-    <message>
-        <location filename="../src/settings.h" line="153"/>
-        <source>Start reading</source>
-        <translation>开始朗读</translation>
-    </message>
-    <message>
-        <location filename="../src/settings.h" line="156"/>
-        <source>Start reading text from clipboard</source>
-        <translation>从剪贴板开始朗读文本</translation>
-    </message>
-    <message>
-        <location filename="../src/settings.h" line="160"/>
-        <source>Start reading text selected in active window</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../src/settings.h" line="164"/>
-        <source>Pause/Resume reading</source>
-        <translation>暂停/继续朗读</translation>
-    </message>
-    <message>
-        <location filename="../src/settings.h" line="166"/>
-        <source>Cancel</source>
-        <translation>取消</translation>
-    </message>
-    <message>
-        <location filename="../src/settings.h" line="169"/>
-        <source>Switch to next STT model</source>
-        <translation>切换到下一个 STT 模型</translation>
-    </message>
-    <message>
-        <location filename="../src/settings.h" line="175"/>
-        <source>Switch to previous STT model</source>
-        <translation>切换到上一个 STT 模型</translation>
-    </message>
-    <message>
-        <location filename="../src/settings.h" line="172"/>
-        <source>Switch to next TTS model</source>
-        <translation>切换到下一个 TTS 模型</translation>
-    </message>
-    <message>
-        <location filename="../src/settings.h" line="179"/>
-        <source>Switch to previous TTS model</source>
-        <translation>切换到上一个 TTS 模型</translation>
-    </message>
-    <message>
         <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="99"/>
         <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="107"/>
         <source>Hold behavior for %1 shortcuts</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 快捷键的长按行为</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="100"/>
         <source>Hold the shortcut key to start listening, release it to stop.</source>
-        <translation type="unfinished"></translation>
+        <translation>长按快捷键开始听写，在松开时停止。</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="108"/>
         <source>Hold the shortcut key to start reading, release it to cancel.</source>
-        <translation type="unfinished"></translation>
+        <translation>长按快捷键开始朗读，在松开时停止。</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="113"/>
@@ -3418,17 +3396,17 @@
     <message>
         <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="133"/>
         <source>Starts listening and always translate decoded text.</source>
-        <translation>开始听写并始终翻译解码后的文本。</translation>
+        <translation>开始听写，并始终翻译解码后的文本。</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="134"/>
         <source>Starts listening. The decoded text is inserted into the active window.</source>
-        <translation>开始听写，解码后的文本将插入到当前活动的窗口中。</translation>
+        <translation>开始听写，解码后的文本将插入到活动窗口。</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="135"/>
         <source>Starts listening. The decoded text is translated and inserted into the active window.</source>
-        <translation>开始听写，解码后的文本将被翻译并插入到当前活动的窗口中。</translation>
+        <translation>开始听写，解码后的文本将被翻译并插入到活动窗口中。</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="136"/>
@@ -3448,7 +3426,7 @@
     <message>
         <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="139"/>
         <source>Transcribe a file specified by command-line %1 option.</source>
-        <translation type="unfinished"></translation>
+        <translation>转录由命令行参数 %1 指定的文件。</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="140"/>
@@ -3458,31 +3436,27 @@
     <message>
         <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="141"/>
         <source>Starts reading text from the clipboard.</source>
-        <translation>开始从剪贴板朗读文本。</translation>
+        <translation>从剪贴板开始朗读文本。</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="142"/>
         <source>Starts reading text from command-line %1 option.</source>
-        <translation type="unfinished"></translation>
+        <translation>从命令行参数 %1 开始朗读文本。</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="143"/>
         <source>Starts reading text from a file specified by command-line %1 option.</source>
-        <translation type="unfinished"></translation>
+        <translation>开始朗读由命令行参数 %1 指定的文件内容。</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="144"/>
         <source>Starts reading text of a web page specified by command-line %1 option.</source>
-        <translation type="unfinished"></translation>
+        <translation>开始朗读由命令行参数 %1 指定的网页文本。</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="145"/>
         <source>Start reading text selected in the active window.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Starts reading text from command-line option --text.</source>
-        <translation type="vanished">从命令行选项 --text 开始朗读文本。</translation>
+        <translation>开始朗读当前活动窗口中选定的文本。</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="146"/>
@@ -3563,8 +3537,9 @@
         <translation>附加功能的可用性</translation>
     </message>
     <message>
-        <source>CPU options</source>
-        <translation type="vanished">CPU 选项</translation>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="60"/>
+        <source>CPU and memory options</source>
+        <translation>CPU 和内存选项</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="64"/>
@@ -3583,14 +3558,34 @@
         <translation>设置最大同时运行的 CPU 线程数。</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="52"/>
-        <location filename="../sfos/qml/SettingsPage.qml" line="138"/>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="72"/>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="75"/>
-        <location filename="../desktop/qml/SettingsUiPage.qml" line="53"/>
-        <location filename="../desktop/qml/SettingsUiPage.qml" line="134"/>
-        <source>Auto</source>
-        <translation>自动</translation>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="95"/>
+        <source>Inactivity timeout</source>
+        <translation>不活动超时</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="97"/>
+        <source>After a specified number of seconds of inactivity, the model will be unloaded to free up memory.</source>
+        <translation>在指定秒数不活动后，模型将被卸载以释放内存。</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="98"/>
+        <source>Lower values save memory but slow down the next response, as model needs to be reloaded.</source>
+        <translation>较低的值可以节省内存，但会减慢下一次响应的速度，因为模型需要重新加载。</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="99"/>
+        <source>Higher values keep responses fast but hold memory longer.</source>
+        <translation>较高的值能保持响应速度，但会更长时间地占用内存。</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="108"/>
+        <source>Unloads all active models to free up memory.</source>
+        <translation>卸载所有正在运行的模型以释放内存。</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="109"/>
+        <source>Models will reload automatically when needed.</source>
+        <translation>模型在需要时会自动重新加载。</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="115"/>
@@ -3639,45 +3634,6 @@
         <translation>尝试在系统中查找与 %1 兼容的集成显卡。</translation>
     </message>
     <message>
-        <source>Try to find %1 compatible hardware in the system.</source>
-        <translation type="vanished">尝试在系统中查找与 %1 兼容的硬件。</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="60"/>
-        <source>CPU and memory options</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="95"/>
-        <source>Inactivity timeout</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="97"/>
-        <source>After a specified number of seconds of inactivity, the model will be unloaded to free up memory.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="98"/>
-        <source>Lower values save memory but slow down the next response, as model needs to be reloaded.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="99"/>
-        <source>Higher values keep responses fast but hold memory longer.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="108"/>
-        <source>Unloads all active models to free up memory.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="109"/>
-        <source>Models will reload automatically when needed.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="230"/>
         <source>Override GPU version</source>
         <translation>覆盖 GPU 版本</translation>
@@ -3714,8 +3670,8 @@
         <location filename="../desktop/qml/SettingsSttPage.qml" line="798"/>
         <location filename="../desktop/qml/SettingsSttPage.qml" line="824"/>
         <location filename="../desktop/qml/SettingsSttPage.qml" line="934"/>
-        <location filename="../desktop/qml/SpinBoxFormSetting.qml" line="42"/>
-        <location filename="../desktop/qml/TextFieldFormSetting.qml" line="29"/>
+        <location filename="../desktop/qml/SpinBoxFormSetting.qml" line="41"/>
+        <location filename="../desktop/qml/TextFieldFormSetting.qml" line="28"/>
         <source>Reset</source>
         <translation>重置</translation>
     </message>
@@ -3785,22 +3741,31 @@
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="316"/>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="324"/>
         <source>Disable detection of %1</source>
-        <translation type="unfinished"></translation>
+        <translation>禁用 %1 的检测</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="333"/>
         <source>Assume %1 is available</source>
-        <translation type="unfinished"></translation>
+        <translation>假设 %1 可用</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="339"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="348"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="381"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="388"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="400"/>
+        <source>Insert into active window</source>
+        <translation>插入到活动窗口</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="346"/>
         <source>Keystroke sending method</source>
-        <translation>按键发送方式</translation>
+        <translation>按键发送方法</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="347"/>
         <source>Simulated keystroke sending method used in %1.</source>
-        <translation>在 %1 中使用的模拟按键发送方式。</translation>
+        <translation>%1 中使用的模拟按键发送方法。</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="357"/>
@@ -3820,12 +3785,12 @@
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="387"/>
         <source>Compose file</source>
-        <translation>Compose 文件</translation>
+        <translation>组合文件</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="388"/>
         <source>X11 compose file used in %1.</source>
-        <translation>在 %1 中使用的 X11 compose 文件。</translation>
+        <translation>%1 中使用的 X11 组合文件。</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="399"/>
@@ -3840,57 +3805,57 @@
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="419"/>
         <source>If %1 uses a non-standard location for the socket file, use %2 environment variable to set the location of that file.</source>
-        <translation type="unfinished"></translation>
+        <translation>如果 %1 使用了非标准的套接字文件位置，请使用 %2 环境变量来指定该文件的位置。</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="421"/>
         <source>Detailed error message: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>详细错误信息：%1</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="428"/>
         <source>Text to window method</source>
-        <translation type="unfinished"></translation>
+        <translation>文本插入到窗口的方法</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="429"/>
         <source>Method used to insert recognized text into the active window.</source>
-        <translation type="unfinished"></translation>
+        <translation>将识别出的文本插入到当前活动窗口的方法。</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="440"/>
         <source>Simulate paste (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>模拟粘贴 (%1)</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="441"/>
         <source>Simulate paste in terminal (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>在终端中模拟粘贴 (%1)</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="442"/>
         <source>Simulate typing</source>
-        <translation type="unfinished"></translation>
+        <translation>模拟输入</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="460"/>
         <source>Text from window method</source>
-        <translation type="unfinished"></translation>
+        <translation>从窗口获取文本的方法</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="461"/>
         <source>Method used to get selected text from the active window.</source>
-        <translation type="unfinished"></translation>
+        <translation>从当前活动窗口获取选定文本的方法。</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="471"/>
         <source>Simulate copy (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>模拟复制 (%1)</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="472"/>
         <source>Simulate copy in terminal (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>在终端中模拟复制 (%1)</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="486"/>
@@ -3906,15 +3871,6 @@
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="494"/>
         <source>Method used to set global keyboard shortcuts.</source>
         <translation>用于设置全局键盘快捷键的方式。</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="339"/>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="348"/>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="381"/>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="388"/>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="400"/>
-        <source>Insert into active window</source>
-        <translation>插入到活动窗口</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsGeneralPage.qml" line="35"/>
@@ -3968,7 +3924,30 @@
     <message>
         <location filename="../desktop/qml/SettingsGeneralPage.qml" line="175"/>
         <source>Delete all cached audio files.</source>
-        <translation type="unfinished"></translation>
+        <translation>删除所有缓存的音频文件。</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsPage.qml" line="27"/>
+        <source>Restart the application to apply changes.</source>
+        <translation>请重启应用程序以使更改生效。</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsPage.qml" line="75"/>
+        <location filename="../desktop/qml/SettingsPage.qml" line="99"/>
+        <source>General</source>
+        <translation>通用</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsPage.qml" line="80"/>
+        <location filename="../desktop/qml/SettingsPage.qml" line="124"/>
+        <source>Accessibility</source>
+        <translation>可访问性</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsPage.qml" line="81"/>
+        <location filename="../desktop/qml/SettingsPage.qml" line="129"/>
+        <source>Advanced</source>
+        <translation>高级功能</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsSttPage.qml" line="27"/>
@@ -4013,16 +3992,54 @@
         <translation>要使 %1 工作，请下载 %2 模型。</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="255"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="119"/>
-        <source>Pause listening while processing</source>
-        <translation>在处理时暂停听写</translation>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="111"/>
+        <source>This option only works with %1, %2 and %3 models.</source>
+        <translation>此选项仅适用于 %1、%2 和 %3 模型。</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="260"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="121"/>
-        <source>This option can be useful when %1 is %2.</source>
-        <translation>该选项在 %1 为 %2 时非常有用。</translation>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="208"/>
+        <source>Inline timestamp settings</source>
+        <translation>内联时间戳设置</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="212"/>
+        <source>Template</source>
+        <translation>模板</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="219"/>
+        <source>Edit</source>
+        <translation>编辑</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="226"/>
+        <source>Minimum seconds between timestamps.</source>
+        <translation>时间戳之间的最小间隔秒数。</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="245"/>
+        <source>Edit Timestamp Template</source>
+        <translation>编辑时间戳模板</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="281"/>
+        <source>Available tokens:&lt;br&gt;&lt;b&gt;{hh}&lt;/b&gt; (hours), &lt;b&gt;{mm}&lt;/b&gt; (minutes), &lt;b&gt;{ss}&lt;/b&gt; (seconds), &lt;b&gt;{text}&lt;/b&gt; (transcribed text)</source>
+        <translation>可用标记：&lt;br&gt;&lt;b&gt;{hh}&lt;/b&gt; (小时), &lt;b&gt;{mm}&lt;/b&gt; (分钟), &lt;b&gt;{ss}&lt;/b&gt; (秒), &lt;b&gt;{text}&lt;/b&gt; (转录的文本)</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="296"/>
+        <source>Presets:</source>
+        <translation>预设：</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="301"/>
+        <source>Standard</source>
+        <translation>标准</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="306"/>
+        <source>Short</source>
+        <translation>简短</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsSttPage.qml" line="319"/>
@@ -4031,117 +4048,6 @@
         <location filename="../desktop/qml/SettingsTtsPage.qml" line="255"/>
         <source>Engine options</source>
         <translation>引擎选项</translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="190"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="444"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="692"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="878"/>
-        <source>Profile</source>
-        <translation>配置文件</translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="211"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="445"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="693"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="879"/>
-        <source>Profiles allow you to change the processing parameters in the engine.</source>
-        <translation>配置文件允许您更改引擎中的处理参数。</translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="212"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="446"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="694"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="880"/>
-        <source>You can set the parameters to get the fastest processing (%1) or the highest accuracy (%2).</source>
-        <translation>您可以设置参数以获取最快的处理速度（%1）或最高的准确率（%2）。</translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="199"/>
-        <location filename="../sfos/qml/SettingsPage.qml" line="213"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="447"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="461"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="695"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="709"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="881"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="895"/>
-        <source>Best performance</source>
-        <translation>最佳性能</translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="200"/>
-        <location filename="../sfos/qml/SettingsPage.qml" line="214"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="448"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="462"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="696"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="710"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="882"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="896"/>
-        <source>Best quality</source>
-        <translation>最佳质量</translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="268"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="128"/>
-        <location filename="../src/speech_service.cpp" line="5034"/>
-        <source>Play tone when starting and stopping listening</source>
-        <translation>启动和停止听写时，播放提示音</translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="272"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="129"/>
-        <source>Play an audible tone when starting and stopping listening.</source>
-        <translation>在启动和停止听写时，将发出声音提示。</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="111"/>
-        <source>This option only works with %1, %2 and %3 models.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="208"/>
-        <source>Inline timestamp settings</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="212"/>
-        <source>Template</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="219"/>
-        <source>Edit</source>
-        <translation type="unfinished">编辑</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="226"/>
-        <source>Minimum seconds between timestamps.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="245"/>
-        <source>Edit Timestamp Template</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="281"/>
-        <source>Available tokens:&lt;br&gt;&lt;b&gt;{hh}&lt;/b&gt; (hours), &lt;b&gt;{mm}&lt;/b&gt; (minutes), &lt;b&gt;{ss}&lt;/b&gt; (seconds), &lt;b&gt;{text}&lt;/b&gt; (transcribed text)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="296"/>
-        <source>Presets:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="301"/>
-        <source>Standard</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="306"/>
-        <source>Short</source>
-        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsSttPage.qml" line="449"/>
@@ -4229,13 +4135,13 @@
         <location filename="../desktop/qml/SettingsSttPage.qml" line="603"/>
         <location filename="../desktop/qml/SettingsSttPage.qml" line="783"/>
         <source>Temperature</source>
-        <translation type="unfinished"></translation>
+        <translation>温度</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsSttPage.qml" line="621"/>
         <location filename="../desktop/qml/SettingsSttPage.qml" line="801"/>
         <source>With a higher value the model produces more diverse, creative, and sometimes unpredictable outputs.</source>
-        <translation type="unfinished"></translation>
+        <translation>数值越高，模型生成的输出就越多样化、越富有创意，但有时也可能变得不可预测。</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsSttPage.qml" line="629"/>
@@ -4273,12 +4179,12 @@
     <message>
         <location filename="../desktop/qml/SettingsSttPage.qml" line="809"/>
         <source>Repetition Penalty</source>
-        <translation type="unfinished"></translation>
+        <translation>重复惩罚</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsSttPage.qml" line="827"/>
         <source>A higher value makes model less likely to repeat the same content.</source>
-        <translation type="unfinished"></translation>
+        <translation>较高的值会降低模型重复相同内容的可能性。</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsTtsPage.qml" line="23"/>
@@ -4304,7 +4210,7 @@
         <location filename="../desktop/qml/SettingsTtsPage.qml" line="101"/>
         <location filename="../desktop/qml/SettingsTtsPage.qml" line="110"/>
         <source>Control tags allow you to dynamically change the speed of synthesized text or add silence between sentences.</source>
-        <translation>控制标签允许您动态改变合成文本的速度或在句子之间添加静音。</translation>
+        <translation>控制标签允许您动态调整语音合成的速度，或是在句子之间插入静音。</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsTtsPage.qml" line="102"/>
@@ -4394,27 +4300,33 @@
     <message>
         <location filename="../desktop/qml/SettingsUiPage.qml" line="120"/>
         <source>User interface color appearance</source>
-        <translation type="unfinished"></translation>
+        <translation>用户界面的颜色外观</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsUiPage.qml" line="121"/>
         <source>Force dark or light color appearance.</source>
-        <translation type="unfinished"></translation>
+        <translation>强制使用深色或浅色外观。</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsUiPage.qml" line="122"/>
+        <location filename="../desktop/qml/SettingsUiPage.qml" line="166"/>
+        <source>Change if you observe problems with incorrect colors under a dark theme.</source>
+        <translation>如果在深色主题下观察到颜色错误，请更改此设置。</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsUiPage.qml" line="135"/>
         <source>Don&apos;t force any appearance</source>
-        <translation type="unfinished"></translation>
+        <translation>不强制使用任何外观</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsUiPage.qml" line="136"/>
         <source>Force dark appearance</source>
-        <translation type="unfinished"></translation>
+        <translation>强制使用深色外观</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsUiPage.qml" line="137"/>
         <source>Force light appearance</source>
-        <translation type="unfinished"></translation>
+        <translation>强制使用浅色外观</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsUiPage.qml" line="155"/>
@@ -4430,12 +4342,6 @@
         <location filename="../desktop/qml/SettingsUiPage.qml" line="165"/>
         <source>Application graphical interface style.</source>
         <translation>应用程序的图形界面风格。</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsUiPage.qml" line="122"/>
-        <location filename="../desktop/qml/SettingsUiPage.qml" line="166"/>
-        <source>Change if you observe problems with incorrect colors under a dark theme.</source>
-        <translation>如果在深色主题下观察到颜色错误，请更改此设置。</translation>
     </message>
 </context>
 <context>
@@ -4464,7 +4370,7 @@
 <context>
     <name>SpeechKeyboard</name>
     <message>
-        <location filename="../src/speech_service.cpp" line="5039"/>
+        <location filename="../src/speech_service.cpp" line="5068"/>
         <source>Confirm before inserting text</source>
         <translation type="unfinished"></translation>
     </message>
@@ -4480,7 +4386,7 @@
         <location filename="../sfos/qml/SpeechWidget.qml" line="48"/>
         <location filename="../desktop/qml/SpeechWidget.qml" line="123"/>
         <source>Downloading content...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在下载内容...</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SpeechWidget.qml" line="49"/>
@@ -4496,7 +4402,7 @@
     <message>
         <location filename="../sfos/qml/SpeechWidget.qml" line="52"/>
         <location filename="../desktop/qml/SpeechWidget.qml" line="127"/>
-        <location filename="../src/speech_service.cpp" line="5022"/>
+        <location filename="../src/speech_service.cpp" line="5051"/>
         <source>Getting ready, please wait...</source>
         <translation>准备中，请稍候...</translation>
     </message>
@@ -4510,32 +4416,18 @@
         <location filename="../sfos/qml/SpeechWidget.qml" line="55"/>
         <location filename="../desktop/qml/SpeechWidget.qml" line="135"/>
         <source>Importing from file...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在从文件导入...</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SpeechWidget.qml" line="57"/>
         <location filename="../desktop/qml/SpeechWidget.qml" line="138"/>
         <source>Exporting to file...</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SpeechWidget.qml" line="61"/>
-        <location filename="../desktop/qml/SpeechWidget.qml" line="149"/>
-        <source>Keep talking... (processing your last sentence while you talk)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Importing from a file...</source>
-        <translation type="vanished">正在从文件导入...</translation>
-    </message>
-    <message>
-        <source>Exporting to a file...</source>
-        <translation type="vanished">正在导出到文件...</translation>
+        <translation>正在导出到文件...</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SpeechWidget.qml" line="62"/>
         <location filename="../desktop/qml/SpeechWidget.qml" line="151"/>
-        <location filename="../src/speech_service.cpp" line="5019"/>
+        <location filename="../src/speech_service.cpp" line="5048"/>
         <source>Processing, please wait...</source>
         <translation>正在处理，请稍候...</translation>
     </message>
@@ -4548,9 +4440,9 @@
     <message>
         <location filename="../sfos/qml/SpeechWidget.qml" line="66"/>
         <location filename="../desktop/qml/SpeechWidget.qml" line="154"/>
-        <location filename="../src/speech_service.cpp" line="5011"/>
+        <location filename="../src/speech_service.cpp" line="5040"/>
         <source>Say something...</source>
-        <translation>说点什么吧…</translation>
+        <translation>说点什么吧...</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SpeechWidget.qml" line="67"/>
@@ -4567,20 +4459,27 @@
     <message>
         <location filename="../sfos/qml/SpeechWidget.qml" line="59"/>
         <location filename="../desktop/qml/SpeechWidget.qml" line="141"/>
-        <location filename="../src/speech_service.cpp" line="5025"/>
+        <location filename="../src/speech_service.cpp" line="5054"/>
         <source>Translating...</source>
         <translation>正在翻译...</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SpeechWidget.qml" line="47"/>
         <location filename="../desktop/qml/SpeechWidget.qml" line="121"/>
-        <location filename="../src/speech_service.cpp" line="5017"/>
+        <location filename="../src/speech_service.cpp" line="5046"/>
         <source>Busy...</source>
         <translation>忙碌中...</translation>
     </message>
     <message>
-        <source>Repairing the text...</source>
-        <translation type="vanished">正在修复文本...</translation>
+        <location filename="../desktop/qml/SpeechWidget.qml" line="129"/>
+        <source>Converting text...</source>
+        <translation>正在转换文本...</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SpeechWidget.qml" line="61"/>
+        <location filename="../desktop/qml/SpeechWidget.qml" line="149"/>
+        <source>Keep talking... (processing your last sentence while you talk)</source>
+        <translation>继续说话...（在您说话的同时，正在处理您刚才说的那句话）</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SpeechWidget.qml" line="227"/>
@@ -4595,44 +4494,30 @@
         <translation>暂停朗读</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SpeechWidget.qml" line="274"/>
-        <source>Stop</source>
-        <translation>停止</translation>
-    </message>
-    <message>
         <location filename="../desktop/qml/SpeechWidget.qml" line="263"/>
         <source>Stops listening. The already captured voice is decoded into text.</source>
         <translation>停止听写，已捕获的语音将被解码为文本。</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SpeechWidget.qml" line="129"/>
-        <source>Converting text...</source>
-        <translation type="unfinished"></translation>
+        <location filename="../desktop/qml/SpeechWidget.qml" line="274"/>
+        <source>Stop</source>
+        <translation>停止</translation>
     </message>
     <message>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="238"/>
         <location filename="../desktop/qml/SpeechWidget.qml" line="289"/>
-        <location filename="../desktop/qml/SpeechWidget.qml" line="307"/>
+        <location filename="../desktop/qml/SpeechWidget.qml" line="295"/>
         <source>Cancel</source>
         <translation>取消</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="5027"/>
+        <location filename="../src/speech_service.cpp" line="5056"/>
         <source>Keep talking...</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
     <name>StreamSelectionDialog</name>
-    <message>
-        <location filename="../desktop/qml/StreamSelectionDialog.qml" line="49"/>
-        <source>Import selected stream</source>
-        <translation>导入选定的流</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/StreamSelectionDialog.qml" line="64"/>
-        <source>Cancel</source>
-        <translation>取消</translation>
-    </message>
     <message>
         <location filename="../sfos/qml/StreamSelectionDialog.qml" line="54"/>
         <location filename="../desktop/qml/StreamSelectionDialog.qml" line="81"/>
@@ -4649,6 +4534,16 @@
         <location filename="../desktop/qml/StreamSelectionDialog.qml" line="100"/>
         <source>Speech to Text model has not been set up yet.</source>
         <translation>尚未设置语音转文本模型。</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/StreamSelectionDialog.qml" line="49"/>
+        <source>Import selected stream</source>
+        <translation>导入选定的流</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/StreamSelectionDialog.qml" line="64"/>
+        <source>Cancel</source>
+        <translation>取消</translation>
     </message>
 </context>
 <context>
@@ -4700,251 +4595,251 @@
 <context>
     <name>Translator</name>
     <message>
-        <location filename="../sfos/qml/Translator.qml" line="86"/>
+        <location filename="../sfos/qml/Translator.qml" line="93"/>
         <location filename="../desktop/qml/Translator.qml" line="26"/>
         <source>Translator model has not been set up yet.</source>
         <translation>尚未设置翻译模型。</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Translator.qml" line="87"/>
+        <location filename="../sfos/qml/Translator.qml" line="94"/>
         <location filename="../desktop/qml/Translator.qml" line="27"/>
         <source>Go to the %1 to download models for the languages you intend to use.</source>
         <translation>前往 %1 页面下载所需的语言模型。</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Translator.qml" line="88"/>
+        <location filename="../sfos/qml/Translator.qml" line="95"/>
         <location filename="../desktop/qml/Translator.qml" line="28"/>
         <source>Languages and Models</source>
         <translation>语言和模型</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Translator.qml" line="117"/>
-        <location filename="../desktop/qml/Translator.qml" line="138"/>
+        <location filename="../sfos/qml/Translator.qml" line="124"/>
+        <location filename="../desktop/qml/Translator.qml" line="176"/>
         <source>Type here text to translate from...</source>
         <translation>在此处输入要翻译的文本...</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Translator.qml" line="172"/>
-        <location filename="../desktop/qml/Translator.qml" line="167"/>
+        <location filename="../sfos/qml/Translator.qml" line="179"/>
+        <location filename="../desktop/qml/Translator.qml" line="203"/>
         <source>Inline timestamps</source>
-        <translation type="unfinished"></translation>
+        <translation>内联时间戳</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Translator.qml" line="191"/>
-        <location filename="../sfos/qml/Translator.qml" line="315"/>
-        <location filename="../desktop/qml/Translator.qml" line="214"/>
-        <location filename="../desktop/qml/Translator.qml" line="452"/>
+        <location filename="../sfos/qml/Translator.qml" line="198"/>
+        <location filename="../sfos/qml/Translator.qml" line="322"/>
+        <location filename="../desktop/qml/Translator.qml" line="245"/>
+        <location filename="../desktop/qml/Translator.qml" line="481"/>
         <source>No Translator model</source>
         <translation>没有翻译模型</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Translator.qml" line="195"/>
+        <location filename="../sfos/qml/Translator.qml" line="202"/>
         <source>Translate from</source>
         <translation>翻译自</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Translator.qml" line="207"/>
-        <location filename="../desktop/qml/Translator.qml" line="238"/>
-        <source>No Speech to Text model</source>
-        <translation type="unfinished">没有语音转文本模型</translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/Translator.qml" line="211"/>
-        <source>Speech to Text</source>
-        <translation type="unfinished">语音转文本</translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/Translator.qml" line="220"/>
-        <location filename="../sfos/qml/Translator.qml" line="393"/>
+        <location filename="../sfos/qml/Translator.qml" line="214"/>
         <location filename="../desktop/qml/Translator.qml" line="269"/>
-        <location filename="../desktop/qml/Translator.qml" line="297"/>
-        <location filename="../desktop/qml/Translator.qml" line="305"/>
-        <location filename="../desktop/qml/Translator.qml" line="310"/>
-        <source>Listen</source>
-        <translation type="unfinished">听写</translation>
+        <source>No Speech to Text model</source>
+        <translation>没有语音转文本模型</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Translator.qml" line="244"/>
-        <location filename="../sfos/qml/Translator.qml" line="331"/>
-        <location filename="../desktop/qml/Translator.qml" line="238"/>
-        <location filename="../desktop/qml/Translator.qml" line="474"/>
+        <location filename="../sfos/qml/Translator.qml" line="218"/>
+        <source>Speech to Text</source>
+        <translation>语音转文本</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/Translator.qml" line="227"/>
+        <location filename="../sfos/qml/Translator.qml" line="400"/>
+        <location filename="../desktop/qml/Translator.qml" line="300"/>
+        <location filename="../desktop/qml/Translator.qml" line="328"/>
+        <location filename="../desktop/qml/Translator.qml" line="336"/>
+        <location filename="../desktop/qml/Translator.qml" line="341"/>
+        <source>Listen</source>
+        <translation>听写</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/Translator.qml" line="251"/>
+        <location filename="../sfos/qml/Translator.qml" line="338"/>
+        <location filename="../desktop/qml/Translator.qml" line="269"/>
+        <location filename="../desktop/qml/Translator.qml" line="503"/>
         <source>No Text to Speech model</source>
         <translation>没有文本转语音模型</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Translator.qml" line="248"/>
-        <location filename="../sfos/qml/Translator.qml" line="335"/>
+        <location filename="../sfos/qml/Translator.qml" line="255"/>
+        <location filename="../sfos/qml/Translator.qml" line="342"/>
         <source>Text to Speech</source>
         <translation>文本转语音</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Translator.qml" line="258"/>
-        <location filename="../sfos/qml/Translator.qml" line="350"/>
-        <location filename="../sfos/qml/Translator.qml" line="393"/>
-        <location filename="../desktop/qml/Translator.qml" line="269"/>
-        <location filename="../desktop/qml/Translator.qml" line="297"/>
-        <location filename="../desktop/qml/Translator.qml" line="305"/>
-        <location filename="../desktop/qml/Translator.qml" line="310"/>
-        <location filename="../desktop/qml/Translator.qml" line="510"/>
-        <location filename="../desktop/qml/Translator.qml" line="519"/>
+        <location filename="../sfos/qml/Translator.qml" line="265"/>
+        <location filename="../sfos/qml/Translator.qml" line="357"/>
+        <location filename="../sfos/qml/Translator.qml" line="400"/>
+        <location filename="../desktop/qml/Translator.qml" line="300"/>
+        <location filename="../desktop/qml/Translator.qml" line="328"/>
+        <location filename="../desktop/qml/Translator.qml" line="336"/>
+        <location filename="../desktop/qml/Translator.qml" line="341"/>
+        <location filename="../desktop/qml/Translator.qml" line="539"/>
+        <location filename="../desktop/qml/Translator.qml" line="548"/>
         <source>Read</source>
         <translation>朗读</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Translator.qml" line="319"/>
+        <location filename="../sfos/qml/Translator.qml" line="326"/>
         <source>Translate to</source>
         <translation>翻译为</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Translator.qml" line="375"/>
+        <location filename="../sfos/qml/Translator.qml" line="382"/>
         <source>Cancel</source>
         <translation>取消</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Translator.qml" line="375"/>
-        <location filename="../desktop/qml/Translator.qml" line="333"/>
-        <location filename="../desktop/qml/Translator.qml" line="338"/>
-        <location filename="../desktop/qml/Translator.qml" line="343"/>
+        <location filename="../sfos/qml/Translator.qml" line="382"/>
+        <location filename="../desktop/qml/Translator.qml" line="364"/>
+        <location filename="../desktop/qml/Translator.qml" line="369"/>
+        <location filename="../desktop/qml/Translator.qml" line="374"/>
         <source>Translate</source>
         <translation>翻译</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Translator.qml" line="392"/>
-        <source>Click to show %1 and %2 options.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/Translator.qml" line="301"/>
-        <location filename="../sfos/qml/Translator.qml" line="375"/>
+        <location filename="../sfos/qml/Translator.qml" line="308"/>
+        <location filename="../sfos/qml/Translator.qml" line="382"/>
         <source>Cancelling...</source>
         <translation>正在取消...</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="548"/>
-        <source>Translate as you type</source>
-        <translation>实时翻译</translation>
+        <location filename="../sfos/qml/Translator.qml" line="399"/>
+        <source>Click to show %1 and %2 options.</source>
+        <translation>点击以显示 %1 和 %2 选项。</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="213"/>
-        <source>Pick the language to translate from.</source>
-        <translation>选择要翻译的源语言。</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/Translator.qml" line="363"/>
-        <source>Switch languages</source>
-        <translation>切换语言</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/Translator.qml" line="472"/>
-        <source>Create one in %1 menu</source>
-        <translation>在 %1 菜单中创建</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/Translator.qml" line="125"/>
-        <source>Text to translate from</source>
-        <translation>要翻译的文本</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/Translator.qml" line="233"/>
-        <source>Speech to Text model for language to translate from.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/Translator.qml" line="235"/>
-        <location filename="../desktop/qml/Translator.qml" line="471"/>
-        <source>This model requires a voice profile.</source>
-        <translation>此模型需要一个语音配置文件。</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/Translator.qml" line="236"/>
-        <source>Create one in %1.</source>
-        <translation>在 %1 中创建。</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/Translator.qml" line="236"/>
-        <location filename="../desktop/qml/Translator.qml" line="472"/>
-        <source>Voice profiles</source>
-        <translation>语音配置文件</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/Translator.qml" line="237"/>
-        <source>Text to Speech model for language to translate from.</source>
-        <translation>文本转语音模型, 用于要翻译的源语言。</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/Translator.qml" line="239"/>
-        <location filename="../desktop/qml/Translator.qml" line="475"/>
-        <source>No voice profile</source>
-        <translation>没有语音配置文件</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/Translator.qml" line="240"/>
-        <location filename="../desktop/qml/Translator.qml" line="476"/>
-        <source>Voice profile</source>
-        <translation>语音配置文件</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/Translator.qml" line="305"/>
-        <location filename="../desktop/qml/Translator.qml" line="310"/>
-        <source>Toggle %1/%2</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/Translator.qml" line="358"/>
-        <source>Replace the note with translated text and switch languages.</source>
-        <translation>用翻译后的文本替换笔记，并切换语言。</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/Translator.qml" line="370"/>
-        <source>Add</source>
-        <translation>添加</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/Translator.qml" line="377"/>
-        <source>Add the translated text to the note.</source>
-        <translation>将翻译后的文本添加到笔记中。</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/Translator.qml" line="405"/>
-        <source>Translated text</source>
-        <translation>翻译后的文本</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/Translator.qml" line="451"/>
-        <source>Pick the language to translate into.</source>
-        <translation>选择要翻译成的目标语言。</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/Translator.qml" line="473"/>
-        <source>Text to Speech model for language to translate into.</source>
-        <translation>文本转语音模型，用于要翻译成的目标语言。</translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/Translator.qml" line="164"/>
-        <location filename="../desktop/qml/Translator.qml" line="163"/>
+        <location filename="../sfos/qml/Translator.qml" line="171"/>
+        <location filename="../desktop/qml/Translator.qml" line="199"/>
         <source>Plain text</source>
         <translation>纯文本</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Translator.qml" line="170"/>
-        <location filename="../desktop/qml/Translator.qml" line="166"/>
+        <location filename="../sfos/qml/Translator.qml" line="177"/>
+        <location filename="../desktop/qml/Translator.qml" line="202"/>
         <source>SRT Subtitles</source>
         <translation>SRT 字幕</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="561"/>
+        <location filename="../desktop/qml/Translator.qml" line="162"/>
+        <source>Text to translate from</source>
+        <translation>要翻译的文本</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/Translator.qml" line="244"/>
+        <source>Pick the language to translate from.</source>
+        <translation>选择要翻译的源语言。</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/Translator.qml" line="264"/>
+        <source>Speech to Text model for language to translate from.</source>
+        <translation>语音转文本模型，用于要翻译的源语言。</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/Translator.qml" line="266"/>
+        <location filename="../desktop/qml/Translator.qml" line="500"/>
+        <source>This model requires a voice profile.</source>
+        <translation>此模型需要一个语音配置文件。</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/Translator.qml" line="267"/>
+        <source>Create one in %1.</source>
+        <translation>在 %1 中创建。</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/Translator.qml" line="267"/>
+        <location filename="../desktop/qml/Translator.qml" line="501"/>
+        <source>Voice profiles</source>
+        <translation>语音配置文件</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/Translator.qml" line="268"/>
+        <source>Text to Speech model for language to translate from.</source>
+        <translation>文本转语音模型，用于要翻译的源语言。</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/Translator.qml" line="270"/>
+        <location filename="../desktop/qml/Translator.qml" line="504"/>
+        <source>No voice profile</source>
+        <translation>没有语音配置文件</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/Translator.qml" line="271"/>
+        <location filename="../desktop/qml/Translator.qml" line="505"/>
+        <source>Voice profile</source>
+        <translation>语音配置文件</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/Translator.qml" line="336"/>
+        <location filename="../desktop/qml/Translator.qml" line="341"/>
+        <source>Toggle %1/%2</source>
+        <translation>切换 %1/%2</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/Translator.qml" line="389"/>
+        <source>Replace the note with translated text and switch languages.</source>
+        <translation>用翻译后的文本替换笔记，并切换语言。</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/Translator.qml" line="394"/>
+        <source>Switch languages</source>
+        <translation>切换语言</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/Translator.qml" line="401"/>
+        <source>Add</source>
+        <translation>添加</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/Translator.qml" line="408"/>
+        <source>Add the translated text to the note.</source>
+        <translation>将翻译后的文本添加到笔记中。</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/Translator.qml" line="436"/>
+        <source>Translated text</source>
+        <translation>翻译后的文本</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/Translator.qml" line="480"/>
+        <source>Pick the language to translate into.</source>
+        <translation>选择要翻译成的目标语言。</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/Translator.qml" line="501"/>
+        <source>Create one in %1 menu</source>
+        <translation>在 %1 菜单中创建</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/Translator.qml" line="502"/>
+        <source>Text to Speech model for language to translate into.</source>
+        <translation>文本转语音模型，用于要翻译成的目标语言。</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/Translator.qml" line="576"/>
+        <source>Translate as you type</source>
+        <translation>实时翻译</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/Translator.qml" line="589"/>
         <source>Clean up the text</source>
         <translation>清理文本</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="569"/>
+        <location filename="../desktop/qml/Translator.qml" line="597"/>
         <source>Remove duplicate whitespaces and extra line breaks in the text before translation.</source>
         <translation>在翻译前去除文本中的重复空格和多余换行。</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="570"/>
+        <location filename="../desktop/qml/Translator.qml" line="598"/>
         <source>If the input text is incorrectly formatted, this option may improve the translation quality.</source>
-        <translation>如果输入文本格式不正确，该选项可能会提高翻译质量。</translation>
+        <translation>如果输入的文本格式不正确，该选项可能会提高翻译质量。</translation>
     </message>
 </context>
 <context>
@@ -4980,32 +4875,29 @@
         <translation>取消</translation>
     </message>
     <message>
+        <location filename="../desktop/qml/VoiceAudioSampleEditPage.qml" line="148"/>
+        <source>Text spoken in audio sample</source>
+        <translation>音频样本中的文本</translation>
+    </message>
+    <message>
         <location filename="../desktop/qml/VoiceAudioSampleEditPage.qml" line="175"/>
         <source>Speech to Text model</source>
-        <translation type="unfinished">语音转文本模型</translation>
+        <translation>语音转文本模型</translation>
     </message>
     <message>
         <location filename="../desktop/qml/VoiceAudioSampleEditPage.qml" line="176"/>
         <source>No Speech to Text model</source>
-        <translation type="unfinished">没有语音转文本模型</translation>
+        <translation>没有语音转文本模型</translation>
     </message>
     <message>
         <location filename="../desktop/qml/VoiceAudioSampleEditPage.qml" line="188"/>
         <source>Transcribe audio to text using Speech to Text.</source>
-        <translation type="unfinished"></translation>
+        <translation>使用语音转文本功能将音频转录为文本。</translation>
     </message>
     <message>
         <location filename="../desktop/qml/VoiceAudioSampleEditPage.qml" line="193"/>
         <source>Transcribe audio</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Decode text from audio sample</source>
-        <translation type="vanished">从音频样本中解码文本</translation>
-    </message>
-    <message>
-        <source>Use the current active Speech to Text model to decode text from an audio sample.</source>
-        <translation type="vanished">使用当前活动的语音转文本模型解码音频样本中的文本。</translation>
+        <translation>转录音频</translation>
     </message>
     <message>
         <location filename="../desktop/qml/VoiceAudioSampleEditPage.qml" line="205"/>
@@ -5017,23 +4909,33 @@
         <source>This name is already taken</source>
         <translation>该名称已被占用</translation>
     </message>
-    <message>
-        <location filename="../desktop/qml/VoiceAudioSampleEditPage.qml" line="148"/>
-        <source>Text spoken in audio sample</source>
-        <translation>音频样本中的文本</translation>
-    </message>
 </context>
 <context>
     <name>VoiceImportPage</name>
     <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="155"/>
-        <source>Cancel</source>
-        <translation>取消</translation>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="73"/>
+        <source>Create a new audio sample</source>
+        <translation>创建新的音频样本</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="145"/>
-        <source>Create</source>
-        <translation>创建</translation>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="79"/>
+        <source>Audio sample</source>
+        <translation>音频样本</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="84"/>
+        <source>Audio sample lets you clone someone&apos;s voice.</source>
+        <translation>音频样本允许您克隆某人的声音。</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="85"/>
+        <source>It can be created by recording a audio sample directly from the microphone or by providing an audio file.</source>
+        <translation>它可以直接从麦克风录制音频样本，或者通过提供音频文件来创建。</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="86"/>
+        <source>The text spoken in the audio sample should also be provided.</source>
+        <translation>音频样本中的文本内容也应提供。</translation>
     </message>
     <message>
         <location filename="../desktop/qml/VoiceImportPage.qml" line="92"/>
@@ -5046,9 +4948,25 @@
         <translation>音频样本不宜过长。</translation>
     </message>
     <message>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="94"/>
+        <source>The duration from 10 to 30 seconds is good enough.</source>
+        <translation>10 到 30 秒的时长就足够了。</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="95"/>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="242"/>
+        <source>Use the range slider to clip the audio sample to the part containing speech.</source>
+        <translation>使用滑块范围工具来剪辑音频样本，只保留包含语音的部分。</translation>
+    </message>
+    <message>
         <location filename="../desktop/qml/VoiceImportPage.qml" line="96"/>
         <source>If you&apos;re not satisfied with voice cloning quality, try creating a few different audio samples and see which one gives you the best result.</source>
         <translation>如果您对语音克隆的质量不满意，可以尝试创建几个不同的音频样本，看看哪个能给您最好的结果。</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="97"/>
+        <source>More detailed instructions on the requirements for the audio sample can be found in the documentation for the specific TTS engine.</source>
+        <translation>有关音频样本要求的更多详细说明，请参阅特定 TTS 引擎的文档。</translation>
     </message>
     <message>
         <location filename="../desktop/qml/VoiceImportPage.qml" line="104"/>
@@ -5059,6 +4977,16 @@
         <location filename="../desktop/qml/VoiceImportPage.qml" line="132"/>
         <source>Help</source>
         <translation>帮助</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="145"/>
+        <source>Create</source>
+        <translation>创建</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="155"/>
+        <source>Cancel</source>
+        <translation>取消</translation>
     </message>
     <message>
         <location filename="../desktop/qml/VoiceImportPage.qml" line="181"/>
@@ -5073,11 +5001,12 @@
     <message>
         <location filename="../desktop/qml/VoiceImportPage.qml" line="202"/>
         <source>Use a voice sample recorded from a microphone.</source>
-        <translation>使用麦克风录制的语音样本。</translation>
+        <translation>使用从麦克风录制的语音样本。</translation>
     </message>
     <message>
-        <source>Import from a file</source>
-        <translation type="vanished">从文件导入</translation>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="211"/>
+        <source>Import from file</source>
+        <translation>从文件导入</translation>
     </message>
     <message>
         <location filename="../desktop/qml/VoiceImportPage.qml" line="216"/>
@@ -5093,6 +5022,21 @@
         <location filename="../desktop/qml/VoiceImportPage.qml" line="231"/>
         <source>Automatically normalize volume and remove non-speech noise in a microphone recording or imported audio file.</source>
         <translation>自动标准化音量，并从麦克风录音或导入的音频文件中去除非语音噪音。</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="315"/>
+        <source>Play</source>
+        <translation>播放</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="324"/>
+        <source>Stop</source>
+        <translation>停止</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="334"/>
+        <source>Duration: %1 seconds</source>
+        <translation>时长：%1 秒</translation>
     </message>
     <message>
         <location filename="../desktop/qml/VoiceImportPage.qml" line="348"/>
@@ -5118,67 +5062,6 @@
         <location filename="../desktop/qml/VoiceImportPage.qml" line="387"/>
         <source>This name is already taken</source>
         <translation>该名称已被占用</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="95"/>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="242"/>
-        <source>Use the range slider to clip the audio sample to the part containing speech.</source>
-        <translation>使用滑块范围工具来剪辑音频样本，只保留包含语音的部分。</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="73"/>
-        <source>Create a new audio sample</source>
-        <translation>创建新的音频样本</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="79"/>
-        <source>Audio sample</source>
-        <translation>音频样本</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="84"/>
-        <source>Audio sample lets you clone someone&apos;s voice.</source>
-        <translation>音频样本允许您克隆某人的声音。</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="85"/>
-        <source>It can be created by recording a audio sample directly from the microphone or by providing an audio file.</source>
-        <translation>它可以直接从麦克风录制音频样本，或者通过提供音频文件来创建。</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="324"/>
-        <source>Stop</source>
-        <translation>停止</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="315"/>
-        <source>Play</source>
-        <translation>播放</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="86"/>
-        <source>The text spoken in the audio sample should also be provided.</source>
-        <translation>音频样本中的文本内容也应提供。</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="94"/>
-        <source>The duration from 10 to 30 seconds is good enough.</source>
-        <translation>10 到 30 秒的时长就足够了。</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="97"/>
-        <source>More detailed instructions on the requirements for the audio sample can be found in the documentation for the specific TTS engine.</source>
-        <translation>有关音频样本要求的更多详细说明，请参阅特定 TTS 引擎的文档。</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="211"/>
-        <source>Import from file</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="334"/>
-        <source>Duration: %1 seconds</source>
-        <translation>时长：%1 秒</translation>
     </message>
     <message>
         <location filename="../desktop/qml/VoiceImportPage.qml" line="410"/>
@@ -5224,21 +5107,6 @@
         <translation>语音配置文件可以通过音频样本或文本描述来定义。</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="101"/>
-        <source>Voice Cloning</source>
-        <translation>语音克隆</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="111"/>
-        <source>Allows you to define different speaker characteristics, such as gender, mood or pace.</source>
-        <translation>允许您定义不同的说话者特征，例如性别、情绪或语速。</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="112"/>
-        <source>Voice Text Description</source>
-        <translation>语音文本描述</translation>
-    </message>
-    <message>
         <location filename="../desktop/qml/VoiceMgmtPage.qml" line="98"/>
         <location filename="../desktop/qml/VoiceMgmtPage.qml" line="166"/>
         <location filename="../desktop/qml/VoiceMgmtPage.qml" line="210"/>
@@ -5257,11 +5125,26 @@
         <translation>可用于支持 %1 的模型。</translation>
     </message>
     <message>
+        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="101"/>
+        <source>Voice Cloning</source>
+        <translation>语音克隆</translation>
+    </message>
+    <message>
         <location filename="../desktop/qml/VoiceMgmtPage.qml" line="109"/>
         <location filename="../desktop/qml/VoiceMgmtPage.qml" line="167"/>
         <location filename="../desktop/qml/VoiceMgmtPage.qml" line="223"/>
         <source>Text voice profile</source>
         <translation>文本语音配置文件</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="111"/>
+        <source>Allows you to define different speaker characteristics, such as gender, mood or pace.</source>
+        <translation>允许您定义不同的说话者特征，例如性别、情绪或语速。</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="112"/>
+        <source>Voice Text Description</source>
+        <translation>语音文本描述</translation>
     </message>
     <message>
         <location filename="../desktop/qml/VoiceMgmtPage.qml" line="240"/>
@@ -5330,36 +5213,6 @@
 <context>
     <name>VoicePromptEditPage</name>
     <message>
-        <location filename="../desktop/qml/VoicePromptEditPage.qml" line="68"/>
-        <source>Voice profile can be defined by text description.</source>
-        <translation>语音配置文件可以通过文本描述来定义。</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/VoicePromptEditPage.qml" line="69"/>
-        <source>A simple description could be, for example: %1</source>
-        <translation>例如，一个简单的描述可以是：%1</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/VoicePromptEditPage.qml" line="76"/>
-        <source>Tips:</source>
-        <translation>提示：</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/VoicePromptEditPage.qml" line="80"/>
-        <source>Use emotions: %1, %2, %3, %4</source>
-        <translation>使用情感：%1，%2，%3，%4</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/VoicePromptEditPage.qml" line="89"/>
-        <source>Currently, text voice profiles can be used only in %1 and %2 models.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/VoicePromptEditPage.qml" line="90"/>
-        <source>To learn more about how to create a good text description, check out the specific model&apos;s website.</source>
-        <translation>有关如何创建良好的文本描述，请访问特定模型的网站。</translation>
-    </message>
-    <message>
         <location filename="../desktop/qml/VoicePromptEditPage.qml" line="27"/>
         <source>Edit text voice profile</source>
         <translation>编辑文本语音配置文件</translation>
@@ -5375,9 +5228,29 @@
         <translation>文本语音配置文件</translation>
     </message>
     <message>
+        <location filename="../desktop/qml/VoicePromptEditPage.qml" line="68"/>
+        <source>Voice profile can be defined by text description.</source>
+        <translation>语音配置文件可以通过文本描述来定义。</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/VoicePromptEditPage.qml" line="69"/>
+        <source>A simple description could be, for example: %1</source>
+        <translation>例如，一个简单的描述可以是：%1</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/VoicePromptEditPage.qml" line="76"/>
+        <source>Tips:</source>
+        <translation>提示：</translation>
+    </message>
+    <message>
         <location filename="../desktop/qml/VoicePromptEditPage.qml" line="78"/>
         <source>Include the term %1 to generate the highest quality audio, and %2 for high levels of background noise.</source>
         <translation>使用术语 %1 以生成最高质量的音频，使用 %2 以获得高水平的背景噪音。</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/VoicePromptEditPage.qml" line="80"/>
+        <source>Use emotions: %1, %2, %3, %4</source>
+        <translation>使用情感：%1，%2，%3，%4</translation>
     </message>
     <message>
         <location filename="../desktop/qml/VoicePromptEditPage.qml" line="82"/>
@@ -5385,8 +5258,14 @@
         <translation>为了确保不同版本中的说话人一致性，请输入说话人姓名。</translation>
     </message>
     <message>
-        <source>Currently, text voice profiles can be used only in %1 models.</source>
-        <translation type="vanished">目前，文本语音配置文件仅适用于 %1 模型。</translation>
+        <location filename="../desktop/qml/VoicePromptEditPage.qml" line="89"/>
+        <source>Currently, text voice profiles can be used only in %1 and %2 models.</source>
+        <translation>到目前为止，文本语音配置文件仅适用于 %1 和 %2 模型。</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/VoicePromptEditPage.qml" line="90"/>
+        <source>To learn more about how to create a good text description, check out the specific model&apos;s website.</source>
+        <translation>有关如何创建良好的文本描述，请访问特定模型的网站。</translation>
     </message>
     <message>
         <location filename="../desktop/qml/VoicePromptEditPage.qml" line="119"/>
@@ -5424,7 +5303,7 @@
     <message>
         <location filename="../desktop/qml/VoiceRecordPage.qml" line="31"/>
         <source>Say something...</source>
-        <translation>说点什么吧…</translation>
+        <translation>说点什么吧...</translation>
     </message>
     <message>
         <location filename="../desktop/qml/VoiceRecordPage.qml" line="32"/>
@@ -5451,550 +5330,550 @@
 <context>
     <name>dsnote_app</name>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="5408"/>
+        <location filename="../src/dsnote_app.cpp" line="5425"/>
         <source>Audio</source>
         <translation>音频</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="5411"/>
+        <location filename="../src/dsnote_app.cpp" line="5428"/>
         <source>Video</source>
         <translation>视频</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="5414"/>
+        <location filename="../src/dsnote_app.cpp" line="5431"/>
         <source>Subtitles</source>
         <translation>字幕</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="5423"/>
+        <location filename="../src/dsnote_app.cpp" line="5440"/>
         <source>Unnamed stream</source>
         <translation>未命名流</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="5680"/>
+        <location filename="../src/dsnote_app.cpp" line="5697"/>
         <source>Show</source>
         <translation>显示</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="5906"/>
-        <location filename="../src/dsnote_app.cpp" line="5969"/>
+        <location filename="../src/dsnote_app.cpp" line="5923"/>
+        <location filename="../src/dsnote_app.cpp" line="5986"/>
         <source>Global keyboard shortcuts</source>
         <translation>全局键盘快捷键</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="5891"/>
-        <location filename="../src/dsnote_app.cpp" line="5975"/>
+        <location filename="../src/dsnote_app.cpp" line="5908"/>
+        <location filename="../src/dsnote_app.cpp" line="5992"/>
         <source>Insert text to active window</source>
-        <translation>在活动窗口中插入文本</translation>
+        <translation>将文本插入到活动窗口</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6655"/>
+        <location filename="../src/dsnote_app.cpp" line="6684"/>
         <source>Voice</source>
         <translation>语音</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6959"/>
-        <location filename="../src/dsnote_app.cpp" line="6984"/>
+        <location filename="../src/dsnote_app.cpp" line="6988"/>
+        <location filename="../src/dsnote_app.cpp" line="7013"/>
         <source>Auto</source>
         <translation>自动</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7043"/>
+        <location filename="../src/dsnote_app.cpp" line="7072"/>
         <source>English</source>
         <translation>英语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7044"/>
+        <location filename="../src/dsnote_app.cpp" line="7073"/>
         <source>Chinese</source>
         <translation>中文</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7045"/>
+        <location filename="../src/dsnote_app.cpp" line="7074"/>
         <source>German</source>
         <translation>德语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7046"/>
+        <location filename="../src/dsnote_app.cpp" line="7075"/>
         <source>Spanish</source>
         <translation>西班牙语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7047"/>
+        <location filename="../src/dsnote_app.cpp" line="7076"/>
         <source>Russian</source>
         <translation>俄语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7048"/>
+        <location filename="../src/dsnote_app.cpp" line="7077"/>
         <source>Korean</source>
         <translation>韩语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7049"/>
+        <location filename="../src/dsnote_app.cpp" line="7078"/>
         <source>French</source>
         <translation>法语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7050"/>
+        <location filename="../src/dsnote_app.cpp" line="7079"/>
         <source>Japanese</source>
         <translation>日语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7051"/>
+        <location filename="../src/dsnote_app.cpp" line="7080"/>
         <source>Portuguese</source>
         <translation>葡萄牙语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7052"/>
+        <location filename="../src/dsnote_app.cpp" line="7081"/>
         <source>Turkish</source>
         <translation>土耳其语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7053"/>
+        <location filename="../src/dsnote_app.cpp" line="7082"/>
         <source>Polish</source>
         <translation>波兰语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7054"/>
+        <location filename="../src/dsnote_app.cpp" line="7083"/>
         <source>Catalan</source>
         <translation>加泰罗尼亚语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7055"/>
+        <location filename="../src/dsnote_app.cpp" line="7084"/>
         <source>Dutch</source>
         <translation>荷兰语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7056"/>
+        <location filename="../src/dsnote_app.cpp" line="7085"/>
         <source>Arabic</source>
         <translation>阿拉伯语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7057"/>
+        <location filename="../src/dsnote_app.cpp" line="7086"/>
         <source>Swedish</source>
         <translation>瑞典语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7058"/>
+        <location filename="../src/dsnote_app.cpp" line="7087"/>
         <source>Italian</source>
         <translation>意大利语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7059"/>
+        <location filename="../src/dsnote_app.cpp" line="7088"/>
         <source>Indonesian</source>
         <translation>印度尼西亚语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7060"/>
+        <location filename="../src/dsnote_app.cpp" line="7089"/>
         <source>Hindi</source>
         <translation>印地语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7061"/>
+        <location filename="../src/dsnote_app.cpp" line="7090"/>
         <source>Finnish</source>
         <translation>芬兰语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7062"/>
+        <location filename="../src/dsnote_app.cpp" line="7091"/>
         <source>Vietnamese</source>
         <translation>越南语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7063"/>
+        <location filename="../src/dsnote_app.cpp" line="7092"/>
         <source>Hebrew</source>
         <translation>希伯来语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7064"/>
+        <location filename="../src/dsnote_app.cpp" line="7093"/>
         <source>Ukrainian</source>
         <translation>乌克兰语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7065"/>
+        <location filename="../src/dsnote_app.cpp" line="7094"/>
         <source>Greek</source>
         <translation>希腊语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7066"/>
+        <location filename="../src/dsnote_app.cpp" line="7095"/>
         <source>Malay</source>
         <translation>马来语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7067"/>
+        <location filename="../src/dsnote_app.cpp" line="7096"/>
         <source>Czech</source>
         <translation>捷克语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7068"/>
+        <location filename="../src/dsnote_app.cpp" line="7097"/>
         <source>Romanian</source>
         <translation>罗马尼亚语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7069"/>
+        <location filename="../src/dsnote_app.cpp" line="7098"/>
         <source>Danish</source>
         <translation>丹麦语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7070"/>
+        <location filename="../src/dsnote_app.cpp" line="7099"/>
         <source>Hungarian</source>
         <translation>匈牙利语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7071"/>
+        <location filename="../src/dsnote_app.cpp" line="7100"/>
         <source>Tamil</source>
         <translation>泰米尔语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7072"/>
+        <location filename="../src/dsnote_app.cpp" line="7101"/>
         <source>Norwegian</source>
         <translation>挪威语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7073"/>
+        <location filename="../src/dsnote_app.cpp" line="7102"/>
         <source>Thai</source>
         <translation>泰语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7074"/>
+        <location filename="../src/dsnote_app.cpp" line="7103"/>
         <source>Urdu</source>
         <translation>乌尔都语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7075"/>
+        <location filename="../src/dsnote_app.cpp" line="7104"/>
         <source>Croatian</source>
         <translation>克罗地亚语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7076"/>
+        <location filename="../src/dsnote_app.cpp" line="7105"/>
         <source>Bulgarian</source>
         <translation>保加利亚语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7077"/>
+        <location filename="../src/dsnote_app.cpp" line="7106"/>
         <source>Lithuanian</source>
         <translation>立陶宛语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7078"/>
+        <location filename="../src/dsnote_app.cpp" line="7107"/>
         <source>Latin</source>
         <translation>拉丁语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7079"/>
+        <location filename="../src/dsnote_app.cpp" line="7108"/>
         <source>Maori</source>
         <translation>毛利语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7080"/>
+        <location filename="../src/dsnote_app.cpp" line="7109"/>
         <source>Malayalam</source>
         <translation>马拉雅拉姆语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7081"/>
+        <location filename="../src/dsnote_app.cpp" line="7110"/>
         <source>Welsh</source>
         <translation>威尔士语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7082"/>
+        <location filename="../src/dsnote_app.cpp" line="7111"/>
         <source>Slovak</source>
         <translation>斯洛伐克语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7083"/>
+        <location filename="../src/dsnote_app.cpp" line="7112"/>
         <source>Telugu</source>
         <translation>泰卢固语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7084"/>
+        <location filename="../src/dsnote_app.cpp" line="7113"/>
         <source>Persian</source>
         <translation>波斯语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7085"/>
+        <location filename="../src/dsnote_app.cpp" line="7114"/>
         <source>Latvian</source>
         <translation>拉脱维亚语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7086"/>
+        <location filename="../src/dsnote_app.cpp" line="7115"/>
         <source>Bengali</source>
         <translation>孟加拉语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7087"/>
+        <location filename="../src/dsnote_app.cpp" line="7116"/>
         <source>Serbian</source>
         <translation>塞尔维亚语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7088"/>
+        <location filename="../src/dsnote_app.cpp" line="7117"/>
         <source>Azerbaijani</source>
         <translation>阿塞拜疆语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7089"/>
+        <location filename="../src/dsnote_app.cpp" line="7118"/>
         <source>Slovenian</source>
         <translation>斯洛文尼亚语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7090"/>
+        <location filename="../src/dsnote_app.cpp" line="7119"/>
         <source>Kannada</source>
         <translation>卡纳达语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7091"/>
+        <location filename="../src/dsnote_app.cpp" line="7120"/>
         <source>Estonian</source>
         <translation>爱沙尼亚语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7092"/>
+        <location filename="../src/dsnote_app.cpp" line="7121"/>
         <source>Macedonian</source>
         <translation>马其顿语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7093"/>
+        <location filename="../src/dsnote_app.cpp" line="7122"/>
         <source>Breton</source>
-        <translation>布雷顿语</translation>
+        <translation>布列塔尼语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7094"/>
+        <location filename="../src/dsnote_app.cpp" line="7123"/>
         <source>Basque</source>
         <translation>巴斯克语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7095"/>
+        <location filename="../src/dsnote_app.cpp" line="7124"/>
         <source>Icelandic</source>
         <translation>冰岛语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7096"/>
+        <location filename="../src/dsnote_app.cpp" line="7125"/>
         <source>Armenian</source>
         <translation>亚美尼亚语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7097"/>
+        <location filename="../src/dsnote_app.cpp" line="7126"/>
         <source>Nepali</source>
         <translation>尼泊尔语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7098"/>
+        <location filename="../src/dsnote_app.cpp" line="7127"/>
         <source>Mongolian</source>
         <translation>蒙古语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7099"/>
+        <location filename="../src/dsnote_app.cpp" line="7128"/>
         <source>Bosnian</source>
         <translation>波斯尼亚语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7100"/>
+        <location filename="../src/dsnote_app.cpp" line="7129"/>
         <source>Kazakh</source>
         <translation>哈萨克语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7101"/>
+        <location filename="../src/dsnote_app.cpp" line="7130"/>
         <source>Albanian</source>
         <translation>阿尔巴尼亚语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7102"/>
+        <location filename="../src/dsnote_app.cpp" line="7131"/>
         <source>Swahili</source>
         <translation>斯瓦希里语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7103"/>
+        <location filename="../src/dsnote_app.cpp" line="7132"/>
         <source>Galician</source>
         <translation>加利西亚语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7104"/>
+        <location filename="../src/dsnote_app.cpp" line="7133"/>
         <source>Marathi</source>
         <translation>马拉地语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7105"/>
+        <location filename="../src/dsnote_app.cpp" line="7134"/>
         <source>Punjabi</source>
         <translation>旁遮普语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7106"/>
+        <location filename="../src/dsnote_app.cpp" line="7135"/>
         <source>Sinhala</source>
         <translation>僧伽罗语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7107"/>
+        <location filename="../src/dsnote_app.cpp" line="7136"/>
         <source>Khmer</source>
         <translation>高棉语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7108"/>
+        <location filename="../src/dsnote_app.cpp" line="7137"/>
         <source>Shona</source>
         <translation>绍纳语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7109"/>
+        <location filename="../src/dsnote_app.cpp" line="7138"/>
         <source>Yoruba</source>
         <translation>约鲁巴语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7110"/>
+        <location filename="../src/dsnote_app.cpp" line="7139"/>
         <source>Somali</source>
         <translation>索马里语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7111"/>
+        <location filename="../src/dsnote_app.cpp" line="7140"/>
         <source>Afrikaans</source>
-        <translation>南非语</translation>
+        <translation>南非荷兰语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7112"/>
+        <location filename="../src/dsnote_app.cpp" line="7141"/>
         <source>Occitan</source>
         <translation>奥克语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7113"/>
+        <location filename="../src/dsnote_app.cpp" line="7142"/>
         <source>Georgian</source>
         <translation>格鲁吉亚语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7114"/>
+        <location filename="../src/dsnote_app.cpp" line="7143"/>
         <source>Belarusian</source>
         <translation>白俄罗斯语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7115"/>
+        <location filename="../src/dsnote_app.cpp" line="7144"/>
         <source>Tajik</source>
         <translation>塔吉克语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7116"/>
+        <location filename="../src/dsnote_app.cpp" line="7145"/>
         <source>Sindhi</source>
         <translation>信德语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7117"/>
+        <location filename="../src/dsnote_app.cpp" line="7146"/>
         <source>Gujarati</source>
         <translation>古吉拉特语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7118"/>
+        <location filename="../src/dsnote_app.cpp" line="7147"/>
         <source>Amharic</source>
         <translation>阿姆哈拉语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7119"/>
+        <location filename="../src/dsnote_app.cpp" line="7148"/>
         <source>Yiddish</source>
         <translation>意第绪语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7120"/>
+        <location filename="../src/dsnote_app.cpp" line="7149"/>
         <source>Lao</source>
         <translation>老挝语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7121"/>
+        <location filename="../src/dsnote_app.cpp" line="7150"/>
         <source>Uzbek</source>
         <translation>乌兹别克语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7122"/>
+        <location filename="../src/dsnote_app.cpp" line="7151"/>
         <source>Faroese</source>
         <translation>法罗语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7123"/>
+        <location filename="../src/dsnote_app.cpp" line="7152"/>
         <source>Haitian creole</source>
         <translation>海地克里奥尔语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7124"/>
+        <location filename="../src/dsnote_app.cpp" line="7153"/>
         <source>Pashto</source>
         <translation>普什图语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7125"/>
+        <location filename="../src/dsnote_app.cpp" line="7154"/>
         <source>Turkmen</source>
         <translation>土库曼语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7126"/>
+        <location filename="../src/dsnote_app.cpp" line="7155"/>
         <source>Nynorsk</source>
-        <translation>新挪威语</translation>
+        <translation>尼诺斯克语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7127"/>
+        <location filename="../src/dsnote_app.cpp" line="7156"/>
         <source>Maltese</source>
         <translation>马耳他语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7128"/>
+        <location filename="../src/dsnote_app.cpp" line="7157"/>
         <source>Sanskrit</source>
         <translation>梵语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7129"/>
+        <location filename="../src/dsnote_app.cpp" line="7158"/>
         <source>Luxembourgish</source>
         <translation>卢森堡语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7130"/>
+        <location filename="../src/dsnote_app.cpp" line="7159"/>
         <source>Myanmar</source>
         <translation>缅甸语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7131"/>
+        <location filename="../src/dsnote_app.cpp" line="7160"/>
         <source>Tibetan</source>
         <translation>藏语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7132"/>
+        <location filename="../src/dsnote_app.cpp" line="7161"/>
         <source>Tagalog</source>
-        <translation>塔加洛语</translation>
+        <translation>他加禄语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7133"/>
+        <location filename="../src/dsnote_app.cpp" line="7162"/>
         <source>Malagasy</source>
         <translation>马达加斯加语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7134"/>
+        <location filename="../src/dsnote_app.cpp" line="7163"/>
         <source>Assamese</source>
         <translation>阿萨姆语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7135"/>
+        <location filename="../src/dsnote_app.cpp" line="7164"/>
         <source>Tatar</source>
         <translation>鞑靼语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7136"/>
+        <location filename="../src/dsnote_app.cpp" line="7165"/>
         <source>Hawaiian</source>
         <translation>夏威夷语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7137"/>
+        <location filename="../src/dsnote_app.cpp" line="7166"/>
         <source>Lingala</source>
         <translation>林加拉语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7138"/>
+        <location filename="../src/dsnote_app.cpp" line="7167"/>
         <source>Hausa</source>
         <translation>豪萨语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7139"/>
+        <location filename="../src/dsnote_app.cpp" line="7168"/>
         <source>Bashkir</source>
         <translation>巴什基尔语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7140"/>
+        <location filename="../src/dsnote_app.cpp" line="7169"/>
         <source>Javanese</source>
         <translation>爪哇语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7141"/>
+        <location filename="../src/dsnote_app.cpp" line="7170"/>
         <source>Sundanese</source>
         <translation>巽他语</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="7142"/>
+        <location filename="../src/dsnote_app.cpp" line="7171"/>
         <source>Cantonese</source>
         <translation>广东话</translation>
     </message>
@@ -6003,19 +5882,15 @@
     <name>main</name>
     <message>
         <location filename="../sfos/qml/main.qml" line="455"/>
-        <location filename="../desktop/qml/main.qml" line="670"/>
+        <location filename="../desktop/qml/main.qml" line="685"/>
         <source>Error: Translator model has not been set up yet.</source>
         <translation>错误：尚未设置翻译模型。</translation>
     </message>
     <message>
         <location filename="../sfos/qml/main.qml" line="389"/>
-        <location filename="../desktop/qml/main.qml" line="566"/>
+        <location filename="../desktop/qml/main.qml" line="581"/>
         <source>The model download is complete!</source>
         <translation>模型下载已完成！</translation>
-    </message>
-    <message>
-        <source>To switch between %1 and %2 modes use option in pull-down menu.</source>
-        <translation type="vanished">要在 %1 和 %2 模式之间切换，请使用下拉菜单中的选项。</translation>
     </message>
     <message>
         <location filename="../sfos/qml/main.qml" line="194"/>
@@ -6032,327 +5907,323 @@
     <message>
         <location filename="../sfos/qml/main.qml" line="302"/>
         <source>Go to the %1 to download models for the languages you intend to use.</source>
-        <translation type="unfinished"></translation>
+        <translation>请前往 %1 下载您打算使用的语言模型。</translation>
     </message>
     <message>
         <location filename="../sfos/qml/main.qml" line="303"/>
         <source>Languages and Models</source>
-        <translation type="unfinished">语言和模型</translation>
+        <translation>语言和模型</translation>
     </message>
     <message>
         <location filename="../sfos/qml/main.qml" line="326"/>
         <source>Swipe left or right to switch between %1 and %2.</source>
-        <translation type="unfinished"></translation>
+        <translation>向左或向右滑动以在 %1 和 %2 之间切换。</translation>
     </message>
     <message>
         <location filename="../sfos/qml/main.qml" line="390"/>
-        <location filename="../desktop/qml/main.qml" line="567"/>
+        <location filename="../desktop/qml/main.qml" line="582"/>
         <source>Error: Couldn&apos;t download the model file.</source>
         <translation>错误：无法下载模型文件。</translation>
     </message>
     <message>
         <location filename="../sfos/qml/main.qml" line="395"/>
-        <location filename="../desktop/qml/main.qml" line="588"/>
+        <location filename="../desktop/qml/main.qml" line="603"/>
         <source>Copied!</source>
         <translation>已复制！</translation>
     </message>
     <message>
         <location filename="../sfos/qml/main.qml" line="396"/>
         <location filename="../sfos/qml/main.qml" line="397"/>
-        <location filename="../desktop/qml/main.qml" line="589"/>
-        <location filename="../desktop/qml/main.qml" line="590"/>
+        <location filename="../desktop/qml/main.qml" line="604"/>
+        <location filename="../desktop/qml/main.qml" line="605"/>
         <source>Import from the file is complete!</source>
         <translation>文件导入已完成！</translation>
     </message>
     <message>
         <location filename="../sfos/qml/main.qml" line="398"/>
         <location filename="../sfos/qml/main.qml" line="399"/>
-        <location filename="../desktop/qml/main.qml" line="591"/>
-        <location filename="../desktop/qml/main.qml" line="592"/>
+        <location filename="../desktop/qml/main.qml" line="606"/>
+        <location filename="../desktop/qml/main.qml" line="607"/>
         <source>Export to file is complete!</source>
         <translation>导出到文件已完成！</translation>
     </message>
     <message>
         <location filename="../sfos/qml/main.qml" line="400"/>
-        <location filename="../desktop/qml/main.qml" line="593"/>
+        <location filename="../desktop/qml/main.qml" line="608"/>
         <source>The text conversion is complete!</source>
-        <translation type="unfinished"></translation>
+        <translation>文本转换已完成！</translation>
     </message>
     <message>
         <location filename="../sfos/qml/main.qml" line="413"/>
-        <location filename="../desktop/qml/main.qml" line="625"/>
+        <location filename="../desktop/qml/main.qml" line="640"/>
         <source>Error: Audio file processing has failed.</source>
         <translation>错误：音频文件处理失败。</translation>
     </message>
     <message>
         <location filename="../sfos/qml/main.qml" line="416"/>
-        <location filename="../desktop/qml/main.qml" line="628"/>
+        <location filename="../desktop/qml/main.qml" line="643"/>
         <source>Error: Couldn&apos;t access Microphone.</source>
         <translation>错误：无法访问麦克风。</translation>
     </message>
     <message>
         <location filename="../sfos/qml/main.qml" line="419"/>
-        <location filename="../desktop/qml/main.qml" line="631"/>
+        <location filename="../desktop/qml/main.qml" line="646"/>
         <source>Error: Speech to Text engine initialization has failed.</source>
         <translation>错误：语音转文本引擎初始化失败。</translation>
     </message>
     <message>
         <location filename="../sfos/qml/main.qml" line="422"/>
-        <location filename="../desktop/qml/main.qml" line="634"/>
+        <location filename="../desktop/qml/main.qml" line="649"/>
         <source>Error: Text to Speech engine initialization has failed.</source>
         <translation>错误：文本转语音引擎初始化失败。</translation>
     </message>
     <message>
         <location filename="../sfos/qml/main.qml" line="425"/>
-        <location filename="../desktop/qml/main.qml" line="637"/>
+        <location filename="../desktop/qml/main.qml" line="652"/>
         <source>Error: Translation engine initialization has failed.</source>
         <translation>错误：翻译引擎初始化失败。</translation>
     </message>
     <message>
         <location filename="../sfos/qml/main.qml" line="440"/>
-        <location filename="../desktop/qml/main.qml" line="655"/>
+        <location filename="../desktop/qml/main.qml" line="670"/>
         <source>Error: Couldn&apos;t import. Failed to download the URL.</source>
-        <translation type="unfinished"></translation>
+        <translation>错误：无法导入。下载该 URL 失败。</translation>
     </message>
     <message>
         <location filename="../sfos/qml/main.qml" line="443"/>
-        <location filename="../desktop/qml/main.qml" line="658"/>
+        <location filename="../desktop/qml/main.qml" line="673"/>
         <source>Error: Couldn&apos;t import. The URL has no text content.</source>
-        <translation type="unfinished"></translation>
+        <translation>错误：无法导入。该 URL 不包含文本内容。</translation>
     </message>
     <message>
         <location filename="../sfos/qml/main.qml" line="446"/>
-        <location filename="../desktop/qml/main.qml" line="661"/>
+        <location filename="../desktop/qml/main.qml" line="676"/>
         <source>Error: Couldn&apos;t import the URL.</source>
-        <translation type="unfinished"></translation>
+        <translation>错误：无法导入该 URL。</translation>
     </message>
     <message>
         <location filename="../sfos/qml/main.qml" line="449"/>
-        <location filename="../desktop/qml/main.qml" line="664"/>
+        <location filename="../desktop/qml/main.qml" line="679"/>
         <source>Error: Speech to Text model has not been set up yet.</source>
         <translation>错误：尚未设置语音转文本模型。</translation>
     </message>
     <message>
         <location filename="../sfos/qml/main.qml" line="452"/>
-        <location filename="../desktop/qml/main.qml" line="667"/>
+        <location filename="../desktop/qml/main.qml" line="682"/>
         <source>Error: Text to Speech model has not been set up yet.</source>
         <translation>错误：尚未设置文本转语音模型。</translation>
     </message>
     <message>
         <location filename="../sfos/qml/main.qml" line="461"/>
-        <location filename="../desktop/qml/main.qml" line="676"/>
+        <location filename="../desktop/qml/main.qml" line="691"/>
         <source>Error: An unknown problem has occurred.</source>
         <translation>错误：发生了未知错误。</translation>
     </message>
     <message>
         <location filename="../sfos/qml/main.qml" line="428"/>
-        <location filename="../desktop/qml/main.qml" line="640"/>
+        <location filename="../desktop/qml/main.qml" line="655"/>
         <source>Error: Not all text has been translated.</source>
         <translation>错误：并非所有文本都已翻译。</translation>
     </message>
     <message>
         <location filename="../sfos/qml/main.qml" line="431"/>
-        <location filename="../desktop/qml/main.qml" line="646"/>
+        <location filename="../desktop/qml/main.qml" line="661"/>
         <source>Error: Couldn&apos;t export to the file.</source>
         <translation>错误：无法导出到文件。</translation>
     </message>
     <message>
         <location filename="../sfos/qml/main.qml" line="434"/>
-        <location filename="../desktop/qml/main.qml" line="649"/>
+        <location filename="../desktop/qml/main.qml" line="664"/>
         <source>Error: Couldn&apos;t import the file.</source>
         <translation>错误：无法导入文件。</translation>
     </message>
     <message>
         <location filename="../sfos/qml/main.qml" line="437"/>
-        <location filename="../desktop/qml/main.qml" line="652"/>
+        <location filename="../desktop/qml/main.qml" line="667"/>
         <source>Error: Couldn&apos;t import. The file does not contain audio or subtitles.</source>
         <translation>错误：无法导入，文件中不包含音频或字幕。</translation>
     </message>
     <message>
         <location filename="../sfos/qml/main.qml" line="458"/>
-        <location filename="../desktop/qml/main.qml" line="673"/>
+        <location filename="../desktop/qml/main.qml" line="688"/>
         <source>Error: Couldn&apos;t download a licence.</source>
         <translation>错误：无法下载许可证。</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="147"/>
+        <location filename="../desktop/qml/main.qml" line="160"/>
         <source>Getting ready, please wait...</source>
         <translation>准备中，请稍候...</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="149"/>
+        <location filename="../desktop/qml/main.qml" line="162"/>
         <source>Processing, please wait...</source>
         <translation>正在处理，请稍候...</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="151"/>
+        <location filename="../desktop/qml/main.qml" line="164"/>
         <source>Reading a note...</source>
         <translation>正在朗读笔记...</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="153"/>
+        <location filename="../desktop/qml/main.qml" line="166"/>
         <source>Reading is paused.</source>
         <translation>朗读已暂停。</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="156"/>
-        <location filename="../desktop/qml/main.qml" line="158"/>
+        <location filename="../desktop/qml/main.qml" line="169"/>
+        <location filename="../desktop/qml/main.qml" line="171"/>
         <source>Say something...</source>
-        <translation>说点什么吧…</translation>
+        <translation>说点什么吧...</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="239"/>
-        <location filename="../desktop/qml/main.qml" line="244"/>
-        <location filename="../desktop/qml/main.qml" line="250"/>
+        <location filename="../desktop/qml/main.qml" line="254"/>
+        <location filename="../desktop/qml/main.qml" line="259"/>
+        <location filename="../desktop/qml/main.qml" line="265"/>
         <source>Audio sample</source>
         <translation>音频样本</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="244"/>
+        <location filename="../desktop/qml/main.qml" line="259"/>
         <source>The selected model supports voice cloning. Create an %1 to clone someone&apos;s voice.</source>
         <translation>所选模型支持语音克隆。创建 %1 即可克隆某人的声音。</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="250"/>
-        <location filename="../desktop/qml/main.qml" line="270"/>
+        <location filename="../desktop/qml/main.qml" line="265"/>
+        <location filename="../desktop/qml/main.qml" line="285"/>
         <source>You can make a new %1 in the %2 menu.</source>
         <translation>您可以在 %2 菜单中创建新的 %1。</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="250"/>
-        <location filename="../desktop/qml/main.qml" line="270"/>
+        <location filename="../desktop/qml/main.qml" line="265"/>
+        <location filename="../desktop/qml/main.qml" line="285"/>
         <source>Voice profiles</source>
         <translation>语音配置文件</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="259"/>
-        <location filename="../desktop/qml/main.qml" line="270"/>
+        <location filename="../desktop/qml/main.qml" line="274"/>
+        <location filename="../desktop/qml/main.qml" line="285"/>
         <source>Text voice profile</source>
         <translation>文本语音配置文件</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="264"/>
+        <location filename="../desktop/qml/main.qml" line="279"/>
         <source>The selected model supports the voice characteristics defined in the text description.</source>
         <translation>所选模型支持文本描述中定义的语音特征。</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="293"/>
+        <location filename="../desktop/qml/main.qml" line="308"/>
         <source>Cancel</source>
         <translation>取消</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="294"/>
+        <location filename="../desktop/qml/main.qml" line="309"/>
         <source>Delete</source>
         <translation>删除</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="295"/>
+        <location filename="../desktop/qml/main.qml" line="310"/>
         <source>Download</source>
         <translation>下载</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="296"/>
+        <location filename="../desktop/qml/main.qml" line="311"/>
         <source>Read</source>
         <translation>朗读</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="297"/>
+        <location filename="../desktop/qml/main.qml" line="312"/>
         <source>Listen</source>
         <translation>听写</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="298"/>
+        <location filename="../desktop/qml/main.qml" line="313"/>
         <source>Enable</source>
         <translation>启用</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="299"/>
+        <location filename="../desktop/qml/main.qml" line="314"/>
         <source>Disable</source>
         <translation>禁用</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="300"/>
+        <location filename="../desktop/qml/main.qml" line="315"/>
         <source>Stop</source>
         <translation>停止</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="301"/>
+        <location filename="../desktop/qml/main.qml" line="316"/>
         <source>Start</source>
         <translation>开始</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="339"/>
+        <location filename="../desktop/qml/main.qml" line="354"/>
         <source>Both %1 and %2 GPU acceleration add-ons are installed, which is not optimal. Uninstall one of them.</source>
         <translation>已安装了 %1 和 %2 这两个 GPU 加速插件，这并不是最优选择。请卸载其中一个。</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="349"/>
-        <location filename="../desktop/qml/main.qml" line="360"/>
+        <location filename="../desktop/qml/main.qml" line="364"/>
+        <location filename="../desktop/qml/main.qml" line="375"/>
         <source>This version of %1 is not compatible with the installed %2 GPU acceleration add-on.</source>
         <translation>此版本的 %1 与已安装的 %2 GPU 加速插件不兼容。</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="352"/>
-        <location filename="../desktop/qml/main.qml" line="363"/>
+        <location filename="../desktop/qml/main.qml" line="367"/>
+        <location filename="../desktop/qml/main.qml" line="378"/>
         <source>The required version of the add-on is %1.</source>
         <translation>所需的插件版本是 %1。</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="381"/>
+        <location filename="../desktop/qml/main.qml" line="396"/>
         <source>Both %1 and %2 graphics cards have been detected.</source>
         <translation>检测到 %1 和 %2 显卡。</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="383"/>
+        <location filename="../desktop/qml/main.qml" line="398"/>
         <source>%1 graphics card has been detected.</source>
         <translation>检测到 %1 显卡。</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="385"/>
+        <location filename="../desktop/qml/main.qml" line="400"/>
         <source>To add GPU acceleration support, install the additional Flatpak add-on.</source>
         <translation>为了添加 GPU 加速支持，请安装额外的 Flatpak 插件。</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="388"/>
+        <location filename="../desktop/qml/main.qml" line="403"/>
         <source>Click to see instructions for installing the add-on.</source>
         <translation>点击查看插件安装说明。</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="390"/>
+        <location filename="../desktop/qml/main.qml" line="405"/>
         <source>Install</source>
         <translation>安装</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="410"/>
+        <location filename="../desktop/qml/main.qml" line="425"/>
         <source>To speed up processing, enable hardware acceleration in the settings.</source>
         <translation>为了加快处理速度，请在设置中启用硬件加速。</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="422"/>
+        <location filename="../desktop/qml/main.qml" line="437"/>
         <source>Most likely, %1 kernel module has not been fully initialized.</source>
         <translation>最可能的情况是，%1 内核模块尚未完成初始化。</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="423"/>
+        <location filename="../desktop/qml/main.qml" line="438"/>
         <source>Try executing %1 before running Speech Note.</source>
         <translation>尝试在运行 Speech Note 前执行 %1。</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="548"/>
+        <location filename="../desktop/qml/main.qml" line="563"/>
         <source>Restart the application to apply changes.</source>
-        <translation>重启程序以应用更改。</translation>
+        <translation>请重启应用程序以使更改生效。</translation>
     </message>
     <message>
-        <source>Text repair is complete!</source>
-        <translation type="vanished">文本修复已完成！</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/main.qml" line="603"/>
+        <location filename="../desktop/qml/main.qml" line="618"/>
         <source>Text copied to clipboard!</source>
         <translation>文本已复制到剪贴板！</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="643"/>
+        <location filename="../desktop/qml/main.qml" line="658"/>
         <source>Error: Couldn&apos;t repair the text.</source>
         <translation>错误：无法修复文本。</translation>
     </message>
@@ -6362,7 +6233,7 @@
     <message>
         <location filename="../src/models_manager.cpp" line="1414"/>
         <location filename="../src/models_manager.cpp" line="1423"/>
-        <location filename="../src/models_manager.cpp" line="2171"/>
+        <location filename="../src/models_manager.cpp" line="2161"/>
         <source>Auto detected</source>
         <translation>自动检测</translation>
     </message>
@@ -6415,96 +6286,96 @@
 <context>
     <name>speech_service</name>
     <message>
-        <location filename="../src/speech_service.cpp" line="3600"/>
+        <location filename="../src/speech_service.cpp" line="3622"/>
         <source>Punctuation restoration</source>
         <translation>标点符号恢复</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="3387"/>
-        <location filename="../src/speech_service.cpp" line="3510"/>
+        <location filename="../src/speech_service.cpp" line="3409"/>
+        <location filename="../src/speech_service.cpp" line="3532"/>
         <source>Japanese</source>
         <translation>日语</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="3391"/>
+        <location filename="../src/speech_service.cpp" line="3413"/>
         <source>Chinese</source>
         <translation>中文</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="3406"/>
-        <location filename="../src/speech_service.cpp" line="3409"/>
-        <location filename="../src/speech_service.cpp" line="3424"/>
         <location filename="../src/speech_service.cpp" line="3428"/>
-        <location filename="../src/speech_service.cpp" line="3443"/>
-        <location filename="../src/speech_service.cpp" line="3447"/>
-        <location filename="../src/speech_service.cpp" line="3459"/>
-        <location filename="../src/speech_service.cpp" line="3462"/>
-        <location filename="../src/speech_service.cpp" line="3476"/>
-        <location filename="../src/speech_service.cpp" line="3480"/>
-        <location filename="../src/speech_service.cpp" line="3495"/>
-        <location filename="../src/speech_service.cpp" line="3499"/>
-        <location filename="../src/speech_service.cpp" line="3561"/>
-        <location filename="../src/speech_service.cpp" line="3565"/>
-        <location filename="../src/speech_service.cpp" line="3586"/>
-        <location filename="../src/speech_service.cpp" line="3590"/>
-        <location filename="../src/speech_service.cpp" line="3654"/>
-        <location filename="../src/speech_service.cpp" line="3672"/>
-        <location filename="../src/speech_service.cpp" line="3686"/>
-        <location filename="../src/speech_service.cpp" line="3697"/>
+        <location filename="../src/speech_service.cpp" line="3431"/>
+        <location filename="../src/speech_service.cpp" line="3446"/>
+        <location filename="../src/speech_service.cpp" line="3450"/>
+        <location filename="../src/speech_service.cpp" line="3465"/>
+        <location filename="../src/speech_service.cpp" line="3469"/>
+        <location filename="../src/speech_service.cpp" line="3481"/>
+        <location filename="../src/speech_service.cpp" line="3484"/>
+        <location filename="../src/speech_service.cpp" line="3498"/>
+        <location filename="../src/speech_service.cpp" line="3502"/>
+        <location filename="../src/speech_service.cpp" line="3517"/>
+        <location filename="../src/speech_service.cpp" line="3521"/>
+        <location filename="../src/speech_service.cpp" line="3583"/>
+        <location filename="../src/speech_service.cpp" line="3587"/>
+        <location filename="../src/speech_service.cpp" line="3608"/>
+        <location filename="../src/speech_service.cpp" line="3612"/>
+        <location filename="../src/speech_service.cpp" line="3676"/>
+        <location filename="../src/speech_service.cpp" line="3694"/>
         <location filename="../src/speech_service.cpp" line="3708"/>
-        <location filename="../src/speech_service.cpp" line="3720"/>
+        <location filename="../src/speech_service.cpp" line="3719"/>
         <location filename="../src/speech_service.cpp" line="3730"/>
-        <location filename="../src/speech_service.cpp" line="3741"/>
+        <location filename="../src/speech_service.cpp" line="3742"/>
+        <location filename="../src/speech_service.cpp" line="3752"/>
+        <location filename="../src/speech_service.cpp" line="3763"/>
         <source>HW acceleration</source>
         <translation>硬件加速</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="3514"/>
+        <location filename="../src/speech_service.cpp" line="3536"/>
         <source>Korean</source>
         <translation>韩语</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="3520"/>
+        <location filename="../src/speech_service.cpp" line="3542"/>
         <source>German</source>
         <translation>德语</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="3524"/>
+        <location filename="../src/speech_service.cpp" line="3546"/>
         <source>Spanish</source>
         <translation>西班牙语</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="3528"/>
+        <location filename="../src/speech_service.cpp" line="3550"/>
         <source>French</source>
         <translation>法语</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="3532"/>
+        <location filename="../src/speech_service.cpp" line="3554"/>
         <source>Italian</source>
         <translation>意大利语</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="3536"/>
+        <location filename="../src/speech_service.cpp" line="3558"/>
         <source>Russian</source>
         <translation>俄语</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="3540"/>
+        <location filename="../src/speech_service.cpp" line="3562"/>
         <source>Swahili</source>
         <translation>斯瓦希里语</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="3544"/>
+        <location filename="../src/speech_service.cpp" line="3566"/>
         <source>Persian</source>
         <translation>波斯语</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="3548"/>
+        <location filename="../src/speech_service.cpp" line="3570"/>
         <source>Dutch</source>
         <translation>荷兰语</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="3604"/>
+        <location filename="../src/speech_service.cpp" line="3626"/>
         <source>Diacritics restoration for Hebrew</source>
         <translation>希伯来语的变音符号恢复</translation>
     </message>
@@ -6513,21 +6384,21 @@
         <translation type="vanished">未设置语言。</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="4997"/>
+        <location filename="../src/speech_service.cpp" line="5026"/>
         <source>No translator model has been set.</source>
         <translation>未设置翻译模型。</translation>
     </message>
     <message>
         <source>Say something...</source>
-        <translation type="vanished">说点什么吧…</translation>
+        <translation type="vanished">说点什么吧...</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="5013"/>
+        <location filename="../src/speech_service.cpp" line="5042"/>
         <source>Press and say something...</source>
         <translation>长按并说点什么...</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="5015"/>
+        <location filename="../src/speech_service.cpp" line="5044"/>
         <source>Click and say something...</source>
         <translation>点击并说点什么...</translation>
     </message>
@@ -6547,81 +6418,58 @@
         <source>Translating...</source>
         <translation type="vanished">正在翻译...</translation>
     </message>
-    <message>
-        <source>Speech to Text model</source>
-        <translation type="obsolete">语音转文本模型</translation>
-    </message>
-    <message>
-        <source>Text to Speech model</source>
-        <translation type="obsolete">文本转语音模型</translation>
-    </message>
-    <message>
-        <source>Close</source>
-        <comment>DialogPage</comment>
-        <translation type="obsolete">关闭</translation>
-    </message>
-    <message>
-        <source>Settings</source>
-        <comment>SettingsPage</comment>
-        <translation type="obsolete">设置</translation>
-    </message>
-    <message>
-        <source>Play tone when starting and stopping listening</source>
-        <comment>SettingsPage</comment>
-        <translation type="obsolete">启动和停止听写时，播放提示音</translation>
-    </message>
 </context>
 <context>
     <name>tray_icon</name>
     <message>
         <location filename="../src/tray_icon.cpp" line="99"/>
         <source>Reading is paused.</source>
-        <translation type="unfinished">朗读已暂停。</translation>
+        <translation>朗读已暂停。</translation>
     </message>
     <message>
         <location filename="../src/tray_icon.cpp" line="110"/>
         <source>Keep talking... (processing your last sentence while you talk)</source>
-        <translation type="unfinished"></translation>
+        <translation>继续说话...（在您说话的同时，正在处理您刚才说的那句话）</translation>
     </message>
     <message>
         <location filename="../src/tray_icon.cpp" line="118"/>
         <source>Processing, please wait...</source>
-        <translation type="unfinished">正在处理，请稍候...</translation>
+        <translation>正在处理，请稍候...</translation>
     </message>
     <message>
         <location filename="../src/tray_icon.cpp" line="123"/>
         <source>Getting ready, please wait...</source>
-        <translation type="unfinished">准备中，请稍候...</translation>
+        <translation>准备中，请稍候...</translation>
     </message>
     <message>
         <location filename="../src/tray_icon.cpp" line="126"/>
         <source>Cancelling, please wait...</source>
-        <translation type="unfinished">正在取消，请稍候...</translation>
+        <translation>正在取消，请稍候...</translation>
     </message>
     <message>
         <location filename="../src/tray_icon.cpp" line="135"/>
         <source>Busy...</source>
-        <translation type="unfinished">忙碌中...</translation>
+        <translation>忙碌中...</translation>
     </message>
     <message>
         <location filename="../src/tray_icon.cpp" line="138"/>
         <source>Say something...</source>
-        <translation type="unfinished">说点什么吧…</translation>
+        <translation>说点什么吧...</translation>
     </message>
     <message>
         <location filename="../src/tray_icon.cpp" line="141"/>
         <source>Transcribing audio file...</source>
-        <translation type="unfinished">正在转录音频文件...</translation>
+        <translation>正在转录音频文件...</translation>
     </message>
     <message>
         <location filename="../src/tray_icon.cpp" line="145"/>
         <source>Reading a note...</source>
-        <translation type="unfinished">正在朗读笔记...</translation>
+        <translation>正在朗读笔记...</translation>
     </message>
     <message>
         <location filename="../src/tray_icon.cpp" line="148"/>
         <source>Translating...</source>
-        <translation type="unfinished">正在翻译...</translation>
+        <translation>正在翻译...</translation>
     </message>
     <message>
         <location filename="../src/tray_icon.cpp" line="324"/>
@@ -6658,12 +6506,12 @@
         <location filename="../src/tray_icon.cpp" line="410"/>
         <location filename="../src/tray_icon.cpp" line="413"/>
         <source>Start listening, text to active window</source>
-        <translation>开始听写，并将文本插入活动窗口</translation>
+        <translation>开始听写，并将文本插入到活动窗口</translation>
     </message>
     <message>
         <location filename="../src/tray_icon.cpp" line="418"/>
         <source>Start listening, always translate, text to active window</source>
-        <translation>开始听写，并始终进行翻译，将文本插入活动窗口</translation>
+        <translation>开始听写，始终进行翻译，并将文本插入到活动窗口</translation>
     </message>
     <message>
         <location filename="../src/tray_icon.cpp" line="422"/>
@@ -6674,7 +6522,7 @@
     <message>
         <location filename="../src/tray_icon.cpp" line="429"/>
         <source>Start listening, always translate, text to clipboard</source>
-        <translation>开始听写，并始终进行翻译，将文本复制到剪贴板</translation>
+        <translation>开始听写，始终进行翻译，并将文本复制到剪贴板</translation>
     </message>
     <message>
         <location filename="../src/tray_icon.cpp" line="432"/>
