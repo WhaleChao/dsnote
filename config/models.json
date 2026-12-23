@@ -8314,7 +8314,7 @@
             "name": "Multilingual (Parakeet TDT 0.6b-v3)",
             "model_id": "multilang_parakeet_tdt06bv3_q40",
             "engine": "stt_parakeet",
-            "lang_id": "en",
+            "lang_id": "multilang",
             "checksum": "456f4dcd",
             "checksum_quick": "865f5b27",
             "size": "355615679",
@@ -8486,6 +8486,335 @@
             "model_id": "pl_parakeet_tdt06bv3_q40",
             "model_alias_of": "multilang_parakeet_tdt06bv3_q40",
             "lang_id": "pl"
+        },
+        {
+            "name": "Multilingual (Moondream Parakeet Ultra)",
+            "model_id": "multilang_parakeet_ultra_q40",
+            "engine": "stt_parakeet",
+            "lang_id": "multilang",
+            "checksum": "561bac0a",
+            "checksum_quick": "d90c720d",
+            "size": "355615679",
+            "info": "https://huggingface.co/moondream/parakeet-ultra",
+            "urls": [
+                "https://huggingface.co/mukowaty/ggml-whisper/resolve/c172fd89bf97f4fa1220e5c8f2342ce89fb88be4/multilang/ggml-parakeet-tdt-moondream-ultra-q4_0.bin"
+            ],
+            "license": {
+                "id": "CC BY 4.0",
+                "name": "Creative Commons Attribution 4.0 International",
+                "url": "https://creativecommons.org/licenses/by/4.0/legalcode.txt",
+                "accept_required": false
+            },
+            "score": 6,
+            "hidden": true
+        },
+        {
+            "name": "Auto (Moondream Parakeet Ultra)",
+            "model_id": "auto_parakeet_ultra_q40",
+            "model_alias_of": "multilang_parakeet_ultra_q40",
+            "lang_id": "auto"
+        },
+        {
+            "name": "English (Moondream Parakeet Ultra)",
+            "model_id": "en_parakeet_ultra_q40",
+            "model_alias_of": "multilang_parakeet_ultra_q40",
+            "lang_id": "en"
+        },
+        {
+            "name": "Español (Moondream Parakeet Ultra)",
+            "model_id": "es_parakeet_ultra_q40",
+            "model_alias_of": "multilang_parakeet_ultra_q40",
+            "lang_id": "es"
+        },
+        {
+            "name": "Italiano (Moondream Parakeet Ultra)",
+            "model_id": "it_parakeet_ultra_q40",
+            "model_alias_of": "multilang_parakeet_ultra_q40",
+            "lang_id": "it"
+        },
+        {
+            "name": "Português (Moondream Parakeet Ultra)",
+            "model_id": "pt_parakeet_ultra_q40",
+            "model_alias_of": "multilang_parakeet_ultra_q40",
+            "lang_id": "pt"
+        },
+        {
+            "name": "Deutsch (Moondream Parakeet Ultra)",
+            "model_id": "de_parakeet_ultra_q40",
+            "model_alias_of": "multilang_parakeet_ultra_q40",
+            "lang_id": "de"
+        },
+        {
+            "name": "Русский (Moondream Parakeet Ultra)",
+            "model_id": "ru_parakeet_ultra_q40",
+            "model_alias_of": "multilang_parakeet_ultra_q40",
+            "lang_id": "ru"
+        },
+        {
+            "name": "Nederlands (Moondream Parakeet Ultra)",
+            "model_id": "nl_parakeet_ultra_q40",
+            "model_alias_of": "multilang_parakeet_ultra_q40",
+            "lang_id": "nl"
+        },
+        {
+            "name": "Français (Moondream Parakeet Ultra)",
+            "model_id": "fr_parakeet_ultra_q40",
+            "model_alias_of": "multilang_parakeet_ultra_q40",
+            "lang_id": "fr"
+        },
+        {
+            "name": "Svenska (Moondream Parakeet Ultra)",
+            "model_id": "sv_parakeet_ultra_q40",
+            "model_alias_of": "multilang_parakeet_ultra_q40",
+            "lang_id": "sv"
+        },
+        {
+            "name": "Українська (Moondream Parakeet Ultra)",
+            "model_id": "uk_parakeet_ultra_q40",
+            "model_alias_of": "multilang_parakeet_ultra_q40",
+            "lang_id": "uk"
+        },
+        {
+            "name": "Suomi (Moondream Parakeet Ultra)",
+            "model_id": "fi_parakeet_ultra_q40",
+            "model_alias_of": "multilang_parakeet_ultra_q40",
+            "lang_id": "fi"
+        },
+        {
+            "name": "Čeština (Moondream Parakeet Ultra)",
+            "model_id": "cs_parakeet_ultra_q40",
+            "model_alias_of": "multilang_parakeet_ultra_q40",
+            "lang_id": "cs"
+        },
+        {
+            "name": "Slovenčina (Moondream Parakeet Ultra)",
+            "model_id": "sk_parakeet_ultra_q40",
+            "model_alias_of": "multilang_parakeet_ultra_q40",
+            "lang_id": "sk"
+        },
+        {
+            "name": "Ελληνικά (Moondream Parakeet Ultra)",
+            "model_id": "el_parakeet_ultra_q40",
+            "model_alias_of": "multilang_parakeet_ultra_q40",
+            "lang_id": "el"
+        },
+        {
+            "name": "Hrvatski (Moondream Parakeet Ultra)",
+            "model_id": "hr_parakeet_ultra_q40",
+            "model_alias_of": "multilang_parakeet_ultra_q40",
+            "lang_id": "hr"
+        },
+        {
+            "name": "Български (Moondream Parakeet Ultra)",
+            "model_id": "bg_parakeet_ultra_q40",
+            "model_alias_of": "multilang_parakeet_ultra_q40",
+            "lang_id": "bg"
+        },
+        {
+            "name": "Română (Moondream Parakeet Ultra)",
+            "model_id": "ro_parakeet_ultra_q40",
+            "model_alias_of": "multilang_parakeet_ultra_q40",
+            "lang_id": "ro"
+        },
+        {
+            "name": "Slovenščina (Moondream Parakeet Ultra)",
+            "model_id": "sl_parakeet_ultra_q40",
+            "model_alias_of": "multilang_parakeet_ultra_q40",
+            "lang_id": "sl"
+        },
+        {
+            "name": "Magyar (Moondream Parakeet Ultra)",
+            "model_id": "hu_parakeet_ultra_q40",
+            "model_alias_of": "multilang_parakeet_ultra_q40",
+            "lang_id": "hu"
+        },
+        {
+            "name": "Dansk (Moondream Parakeet Ultra)",
+            "model_id": "da_parakeet_ultra_q40",
+            "model_alias_of": "multilang_parakeet_ultra_q40",
+            "lang_id": "da"
+        },
+        {
+            "name": "Eesti (Moondream Parakeet Ultra)",
+            "model_id": "et_parakeet_ultra_q40",
+            "model_alias_of": "multilang_parakeet_ultra_q40",
+            "lang_id": "et"
+        },
+        {
+            "name": "Lietuvių (Moondream Parakeet Ultra)",
+            "model_id": "lt_parakeet_ultra_q40",
+            "model_alias_of": "multilang_parakeet_ultra_q40",
+            "lang_id": "lt"
+        },
+        {
+            "name": "Latviešu (Moondream Parakeet Ultra)",
+            "model_id": "lv_parakeet_ultra_q40",
+            "model_alias_of": "multilang_parakeet_ultra_q40",
+            "lang_id": "lv"
+        },
+        {
+            "name": "Malti (Moondream Parakeet Ultra)",
+            "model_id": "mt_parakeet_ultra_q40",
+            "model_alias_of": "multilang_parakeet_ultra_q40",
+            "lang_id": "mt"
+        },
+        {
+            "name": "Polski (Moondream Parakeet Ultra)",
+            "model_id": "pl_parakeet_ultra_q40",
+            "model_alias_of": "multilang_parakeet_ultra_q40",
+            "lang_id": "pl"
+        },
+        {
+            "name": "Dansk (KlangAI Parakeet Pianissimo)",
+            "model_id": "da_parakeet_pianissimo_q40",
+            "engine": "stt_parakeet",
+            "lang_id": "da",
+            "checksum": "710a226a",
+            "checksum_quick": "80b3bea0",
+            "size": "355615679",
+            "info": "https://huggingface.co/KlangAI/pianissimo-da",
+            "urls": [
+                "https://huggingface.co/mukowaty/ggml-whisper/resolve/c172fd89bf97f4fa1220e5c8f2342ce89fb88be4/da/ggml-parakeet-tdt-klangai-pianissimo-da-q4_0.bin"
+            ],
+            "license": {
+                "id": "CC BY 4.0",
+                "name": "Creative Commons Attribution 4.0 International",
+                "url": "https://creativecommons.org/licenses/by/4.0/legalcode.txt",
+                "accept_required": false
+            }
+        },
+        {
+            "name": "Svenska (KlangAI Parakeet Pianissimo)",
+            "model_id": "sv_parakeet_pianissimo_q40",
+            "engine": "stt_parakeet",
+            "lang_id": "sv",
+            "checksum": "f45774d1",
+            "checksum_quick": "6dc2783c",
+            "size": "355615679",
+            "info": "https://huggingface.co/KlangAI/pianissimo-sv",
+            "urls": [
+                "https://huggingface.co/mukowaty/ggml-whisper/resolve/c172fd89bf97f4fa1220e5c8f2342ce89fb88be4/sv/ggml-parakeet-tdt-klangai-pianissimo-sv-q4_0.bin"
+            ],
+            "license": {
+                "id": "CC BY 4.0",
+                "name": "Creative Commons Attribution 4.0 International",
+                "url": "https://creativecommons.org/licenses/by/4.0/legalcode.txt",
+                "accept_required": false
+            }
+        },
+        {
+            "name": "Deutsch (Parakeet Medical)",
+            "model_id": "de_parakeet_johannhartmann_med_q40",
+            "engine": "stt_parakeet",
+            "lang_id": "de",
+            "checksum": "ee58a1db",
+            "checksum_quick": "eb2ba931",
+            "size": "355615679",
+            "info": "https://huggingface.co/johannhartmann/parakeet_de_med",
+            "urls": [
+                "https://huggingface.co/mukowaty/ggml-whisper/resolve/c172fd89bf97f4fa1220e5c8f2342ce89fb88be4/de/ggml-parakeet-tdt-johannhartmann-med-de-q4_0.bin"
+            ],
+            "license": {
+                "id": "CC BY 4.0",
+                "name": "Creative Commons Attribution 4.0 International",
+                "url": "https://creativecommons.org/licenses/by/4.0/legalcode.txt",
+                "accept_required": false
+            }
+        },
+        {
+            "name": "Eesti (Parakeet fine-tuned Estonian)",
+            "model_id": "et_parakeet_yuriyvnv_q40",
+            "engine": "stt_parakeet",
+            "lang_id": "et",
+            "checksum": "1e769421",
+            "checksum_quick": "ed5dbab5",
+            "size": "355615679",
+            "info": "https://huggingface.co/yuriyvnv/parakeet-tdt-0.6b-estonian",
+            "urls": [
+                "https://huggingface.co/mukowaty/ggml-whisper/resolve/c172fd89bf97f4fa1220e5c8f2342ce89fb88be4/et/ggml-parakeet-tdt-yuriyvnv-et-q4_0.bin"
+            ],
+            "license": {
+                "id": "CC BY 4.0",
+                "name": "Creative Commons Attribution 4.0 International",
+                "url": "https://creativecommons.org/licenses/by/4.0/legalcode.txt",
+                "accept_required": false
+            }
+        },
+        {
+            "name": "Polski (Parakeet fine-tuned Polish)",
+            "model_id": "pl_parakeet_yuriyvnv_q40",
+            "engine": "stt_parakeet",
+            "lang_id": "pl",
+            "checksum": "1802a4ce",
+            "checksum_quick": "68fa5de9",
+            "size": "355615679",
+            "info": "https://huggingface.co/yuriyvnv/parakeet-tdt-0.6b-polish",
+            "urls": [
+                "https://huggingface.co/mukowaty/ggml-whisper/resolve/c172fd89bf97f4fa1220e5c8f2342ce89fb88be4/pl/ggml-parakeet-tdt-yuriyvnv-pl-q4_0.bin"
+            ],
+            "license": {
+                "id": "CC BY 4.0",
+                "name": "Creative Commons Attribution 4.0 International",
+                "url": "https://creativecommons.org/licenses/by/4.0/legalcode.txt",
+                "accept_required": false
+            }
+        },
+        {
+            "name": "Nederlands (Parakeet fine-tuned Dutch)",
+            "model_id": "nl_parakeet_yuriyvnv_q40",
+            "engine": "stt_parakeet",
+            "lang_id": "nl",
+            "checksum": "7142e3dc",
+            "checksum_quick": "86a37e9d",
+            "size": "355615679",
+            "info": "https://huggingface.co/yuriyvnv/parakeet-tdt-0.6b-dutch",
+            "urls": [
+                "https://huggingface.co/mukowaty/ggml-whisper/resolve/c172fd89bf97f4fa1220e5c8f2342ce89fb88be4/nl/ggml-parakeet-tdt-yuriyvnv-nl-q4_0.bin"
+            ],
+            "license": {
+                "id": "CC BY 4.0",
+                "name": "Creative Commons Attribution 4.0 International",
+                "url": "https://creativecommons.org/licenses/by/4.0/legalcode.txt",
+                "accept_required": false
+            }
+        },
+        {
+            "name": "Slovenščina (Parakeet fine-tuned Slovenian)",
+            "model_id": "sl_parakeet_yuriyvnv_q40",
+            "engine": "stt_parakeet",
+            "lang_id": "sl",
+            "checksum": "df52468b",
+            "checksum_quick": "6a57666e",
+            "size": "355615679",
+            "info": "https://huggingface.co/yuriyvnv/parakeet-tdt-0.6b-slovenian",
+            "urls": [
+                "https://huggingface.co/mukowaty/ggml-whisper/resolve/c172fd89bf97f4fa1220e5c8f2342ce89fb88be4/sl/ggml-parakeet-tdt-yuriyvnv-sl-q4_0.bin"
+            ],
+            "license": {
+                "id": "CC BY 4.0",
+                "name": "Creative Commons Attribution 4.0 International",
+                "url": "https://creativecommons.org/licenses/by/4.0/legalcode.txt",
+                "accept_required": false
+            }
+        },
+        {
+            "name": "Lietuvių (Parakeet Kmynas)",
+            "model_id": "lt_parakeet_kristijonas_kmynas_q40",
+            "engine": "stt_parakeet",
+            "lang_id": "lt",
+            "checksum": "2beeebf",
+            "checksum_quick": "9bba2d4",
+            "size": "355618606",
+            "info": "https://huggingface.co/kristijonas/kmynas-parakeet-lt-v4",
+            "urls": [
+                "https://huggingface.co/mukowaty/ggml-whisper/resolve/c172fd89bf97f4fa1220e5c8f2342ce89fb88be4/lt/ggml-parakeet-tdt-kristijonas-kmynas-lt-q4_0.bin"
+            ],
+            "license": {
+                "id": "CC BY 4.0",
+                "name": "Creative Commons Attribution 4.0 International",
+                "url": "https://creativecommons.org/licenses/by/4.0/legalcode.txt",
+                "accept_required": false
+            }
         },
         {
             "name": "Multilingual (Qwen3-ASR 0.6B)",
